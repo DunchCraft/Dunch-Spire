@@ -211,4 +211,4 @@ Plan: `SPIRE_UNITY_PLAN.md`. A step is ticked only after its gate has passed.
 - Co-op rooms admit only the same version; the lobby shows it top left. The save folder is now `%USERPROFILE%\AppData\LocalLow\DunchCraft\Dunch Spire`.
 - The Unity organisation id is left out of the repository (git filter) and of the released game (`publish.ps1`).
 
-**Checked:** 203 EditMode and 17 PlayMode tests pass. The release zip, unzipped into an empty folder, ran solo, as two local copies and in an online room with identical state. The launcher's own update check finds 1.0.0 and reports an update to an older install. Installing through the launcher app itself has not been tried.
+**Checked:** 203 EditMode and 17 PlayMode tests pass. The release zip, unzipped into an empty folder, ran solo, as two local copies and in an online room with identical state. The launcher's own update check finds 1.0.0 and reports an update to an older install. It was then installed through the Nwah Launcher app and launched from it (window up, no errors in the log). A real update from one release to the next has not happened yet.
