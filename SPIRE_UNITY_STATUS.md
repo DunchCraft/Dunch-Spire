@@ -181,7 +181,7 @@ Plan: `SPIRE_UNITY_PLAN.md`. A step is ticked only after its gate has passed.
 
 **Pictures:** `Builds/Screenshots/spire_lobby_1920.png`, `spire_lobby_room_1920.png`, `spire_lobby_coop_1920.png`, `spire_combat_coop_1920.png`, `spire_players_1920.png`; `Logs/flow/spire_settings_1920.png`, `spire_sandbox_1920.png`, `spire_late_join_1920.png`, `spire_host_lost_1920.png`.
 
-**To play:** run `Builds/Windows/SpireCoop.exe`. Host co-op shows a room code; friends type it and press Join. To share the game, send the `Builds/Windows` folder (2.4 GB) without `SpireCoop_BackUpThisFolder_ButDontShipItWithYourGame`. The font licences are in its `Licenses` folder.
+**To play:** see the release section below. (The game was renamed Dunch Spire and its program `DunchSpire.exe` after this gate.)
 
 **Changed in the project**
 - Package added (download approved): `com.unity.services.multiplayer` 2.6.0 and its dependencies.
@@ -201,4 +201,14 @@ Plan: `SPIRE_UNITY_PLAN.md`. A step is ticked only after its gate has passed.
 
 **Commands**
 - Build: `Unity.exe -batchmode -projectPath . -buildTarget Win64 -executeMethod Spire.EditorTools.SpireBuild.Windows`
-- Unattended run: `SpireCoop.exe -spireAuto solo|host|join -spireOut <folder> [-spireLocal] [-spireSeconds n] [-spireProfile name]`. It saves into that folder, not over your own run.
+- Unattended run: `DunchSpire.exe -spireAuto solo|host|join -spireOut <folder> [-spireLocal] [-spireSeconds n] [-spireProfile name]`. It saves into that folder, not over your own run.
+
+## Release on GitHub and Nwah Launcher (2026-12-23)
+
+- Source: https://github.com/DunchCraft/Dunch-Spire (public). Release 1.0.0 carries `DunchSpire-Windows.zip` (979 MB).
+- Listed in Nwah Launcher as `dunch-spire` (`games-manifest.json` in DunchCraft/Nwah-Launcher). It follows the newest release.
+- **To publish an update:** close the Unity editor and run `.\Tools\publish.ps1 -Notes "What changed."` (details in `README.md`).
+- Co-op rooms admit only the same version; the lobby shows it top left. The save folder is now `%USERPROFILE%\AppData\LocalLow\DunchCraft\Dunch Spire`.
+- The Unity organisation id is left out of the repository (git filter) and of the released game (`publish.ps1`).
+
+**Checked:** 203 EditMode and 17 PlayMode tests pass. The release zip, unzipped into an empty folder, ran solo, as two local copies and in an online room with identical state. The launcher's own update check finds 1.0.0 and reports an update to an older install. Installing through the launcher app itself has not been tried.
