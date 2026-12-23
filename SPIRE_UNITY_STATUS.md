@@ -206,9 +206,15 @@ Plan: `SPIRE_UNITY_PLAN.md`. A step is ticked only after its gate has passed.
 ## Release on GitHub and Nwah Launcher (2026-12-23)
 
 - Source: https://github.com/DunchCraft/Dunch-Spire (public). Release 1.0.0 carries `DunchSpire-Windows.zip` (979 MB).
+  Release 1.0.1 (992 MB) makes all twelve heroes the new 3D models (`SPIRE_CHARACTER_ROADMAP.md`); enemies,
+  totems and demons are unchanged.
 - Listed in Nwah Launcher as `dunch-spire` (`games-manifest.json` in DunchCraft/Nwah-Launcher). It follows the newest release.
 - **To publish an update:** close the Unity editor and run `.\Tools\publish.ps1 -Notes "What changed."` (details in `README.md`).
 - Co-op rooms admit only the same version; the lobby shows it top left. The save folder is now `%USERPROFILE%\AppData\LocalLow\DunchCraft\Dunch Spire`.
 - The Unity organisation id is left out of the repository (git filter) and of the released game (`publish.ps1`).
 
 **Checked:** 203 EditMode and 17 PlayMode tests pass. The release zip, unzipped into an empty folder, ran solo, as two local copies and in an online room with identical state. The launcher's own update check finds 1.0.0 and reports an update to an older install. It was then installed through the Nwah Launcher app and launched from it (window up, no errors in the log). A real update from one release to the next has not happened yet.
+
+**Checked before 1.0.1:** 203 EditMode and 29 PlayMode tests pass. The built game ran as a host and a guest in a
+local room with identical state, no resyncs and no errors, and the new Warrior and Priest models on screen. It was not
+run in an online room, and the other ten heroes were seen in the editor only.

@@ -133,7 +133,10 @@ namespace Spire.EditorTools
         private void Arms(Frame fr, float[] v, Func<int, float> jitter)
         {
             float f = _r.Facing;
-            if (_r.TwoHanded) return;
+            // A painted two-handed grip is drawn on the weapon, so only the body swings it. A modelled one can use its
+            // arms too: turned by the same amount about their own shoulders, both hands keep their places on the weapon.
+            bool together = _r.TwoHanded;
+            if (together && _r.Find("Facing") == null) return;
             foreach (var side in new[] { "R", "L" })
             {
                 var upper = _r.Find("Arm_" + side + "_Upper");
@@ -144,7 +147,12 @@ namespace Spire.EditorTools
                 bool both = _r.MainR && _r.MainL;
 
                 float raise, elbow, wrist;
-                if (main || both)
+                if (together)
+                {
+                    raise = v[(int)C.Main] * 0.6f;
+                    elbow = wrist = 0f;
+                }
+                else if (main || both)
                 {
                     raise = v[(int)C.Main];
                     elbow = v[(int)C.Elbow];
@@ -157,13 +165,28 @@ namespace Spire.EditorTools
                     wrist = v[(int)C.OffWrist];
                 }
 
-                float s = Sign(upper, f);
+                // The Monk's right fist is no idle free hand: it is folded at his chest and punches in turn with the left
+                // palm. Held that tight, it has to open far past what a hanging arm needs, or it goes nowhere. Only his
+                // jab bends the other elbow this far (casts and heals stay under 24 degrees).
+                float punch = side == "R" && !main && _r.Key == "hs_monk" && v[(int)C.Off] > 0f
+                    ? Mathf.Clamp01((-v[(int)C.OffElbow] - 24f) / 12f) : 0f;
+
+                // A modelled body is seen from its right. A free right hand raised as high as a painted one would come
+                // between the camera and the face.
+                if (side == "R" && !main && !both && !together && _r.Find("Facing") != null)
+                {
+                    // The elbow does most of the work: swung much farther, the shoulder pulls his sleeve off his side.
+                    raise *= Mathf.Lerp(0.55f, 0.75f, punch);
+                    elbow *= Mathf.Lerp(0.45f, 1.7f, punch);
+                }
+
+                float s = together ? 1f : Sign(upper, f);
                 var held = _r.Held(side) ?? hand;
                 float sw = Sign(held, f);
                 raise = Mathf.Clamp(raise, -62f, 68f);
-                elbow = Mathf.Clamp(elbow, -40f, 55f);
+                elbow = Mathf.Clamp(elbow, Mathf.Lerp(-40f, -90f, punch), 55f);
                 wrist = Mathf.Clamp(wrist, -70f, 62f);
-                if (_r.WeaponAngle.TryGetValue(side, out float rest))
+                if (!together && _r.WeaponAngle.TryGetValue(side, out float rest))
                 {
                     // A swing may carry a weapon from over the shoulder to down ahead, and no farther: a staff that
                     // already points up needs much less wrist than a sword that hangs low.
@@ -172,9 +195,33 @@ namespace Spire.EditorTools
                     float allowed = Mathf.Clamp(total, Mathf.Min(0f, -85f - rest), Mathf.Max(0f, back - rest));
                     wrist += (allowed - total) * sw;
                 }
-                fr.Turn(upper, raise * f * s + jitter(side == "R" ? 5 : 6));
-                fr.Turn(lower, elbow * f * s);
-                fr.Turn(hand, wrist * f * sw);
+                float shoulderZ = raise * f * s, elbowZ = elbow * f * s, wristZ = wrist * f * sw;
+
+                // Only the 3D rigs have a "Facing" bone. Knocked flat on its back, a modelled body lets its arms and gear
+                // fall along itself, where a painted one can keep them where they were drawn.
+                bool modelled = _r.Find("Facing") != null;
+                float limp = modelled ? Mathf.Clamp01((-v[(int)C.Tilt] - 30f) / 55f) : 0f;
+                if (limp > 0f && lower != null && hand != null)
+                {
+                    float down = -90f;
+                    float a = Mathf.DeltaAngle(Angle(lower.RestWorldPos - upper.RestWorldPos), down);
+                    float b = Mathf.DeltaAngle(Angle(hand.RestWorldPos - lower.RestWorldPos), down) - a;
+                    float c = _r.WeaponAngle.TryGetValue(side, out float point)
+                        ? Mathf.DeltaAngle(f > 0f ? point : 180f - point, down) - a - b
+                        : -a - b;
+                    shoulderZ = Mathf.Lerp(shoulderZ, a, limp);
+                    elbowZ = Mathf.Lerp(elbowZ, b, limp);
+                    wristZ = Mathf.Lerp(wristZ, c, limp);
+                }
+
+                fr.Turn(upper, shoulderZ + jitter(side == "R" || together ? 5 : 6));
+                fr.Turn(lower, elbowZ);
+                fr.Turn(hand, wristZ);
+
+                // A painted shield can turn with the arm. A modelled one would tip over like a lid, so it is turned
+                // most of the way back upright (and all the way once the body is down).
+                if (modelled)
+                    fr.Turn(_r.Find("Shield_" + side), -(shoulderZ + elbowZ + wristZ) * Mathf.Lerp(0.75f, 1f, limp));
             }
         }
 
@@ -281,6 +328,13 @@ namespace Spire.EditorTools
 
                 if (Starts("Cape")) fr.Turn(j, -Mathf.Clamp(cape, -30f, 40f) * f * (outer ? 1.25f : 0.8f) * 0.7f);
                 else if (Starts("Skirt") || Starts("Robe")) fr.Turn(j, -Mathf.Clamp(cape, -20f, 30f) * f * (outer ? 0.34f : 0.16f));
+                else if (n == "Book" && _r.Find("Facing") != null && _chest != null)
+                {
+                    // A modelled caster's book floats ahead of the chest. Once its owner is down on their back that would
+                    // leave it hanging in the air, so it drops beside them.
+                    float limp = Mathf.Clamp01((-v[(int)C.Tilt] - 30f) / 55f);
+                    fr.Shift(j, new Vector3((_chest.RestWorldPos.x - j.RestWorldPos.x) * limp, 0f, 0f));
+                }
                 else if (Starts("Wing")) fr.Turn(j, v[(int)C.Wing] * Side(j) * (outer ? 0.55f : 0.9f));
                 else if (Starts("Tail"))
                 {

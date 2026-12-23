@@ -1,0 +1,230 @@
+{
+  "characters": [
+    {
+      "key": "hs_warrior",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_warrior/hs_warrior.fbx",
+      "parts": [
+        {
+          "albedo": "hs_warrior/hs_warrior_Albedo.png",
+          "normal": "hs_warrior/hs_warrior_Normal.png",
+          "mask": "hs_warrior/hs_warrior_MaskMap.png"
+        },
+        {
+          "albedo": "hs_warrior/hs_warrior_Weapon_Albedo.png",
+          "normal": "hs_warrior/hs_warrior_Weapon_Normal.png",
+          "mask": "hs_warrior/hs_warrior_Weapon_MaskMap.png"
+        },
+        {
+          "albedo": "hs_warrior/hs_warrior_Shield_Albedo.png",
+          "normal": "hs_warrior/hs_warrior_Shield_Normal.png",
+          "mask": "hs_warrior/hs_warrior_Shield_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_mage",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_mage/hs_mage.fbx",
+      "parts": [
+        {
+          "albedo": "hs_mage/hs_mage_Albedo.png",
+          "normal": "hs_mage/hs_mage_Normal.png",
+          "mask": "hs_mage/hs_mage_MaskMap.png"
+        },
+        {
+          "albedo": "hs_mage/hs_mage_Weapon_Albedo.png",
+          "normal": "hs_mage/hs_mage_Weapon_Normal.png",
+          "mask": "hs_mage/hs_mage_Weapon_MaskMap.png"
+        },
+        {
+          "albedo": "hs_mage/hs_mage_Book_Albedo.png",
+          "normal": "hs_mage/hs_mage_Book_Normal.png",
+          "mask": "hs_mage/hs_mage_Book_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_rogue",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_rogue/hs_rogue.fbx",
+      "parts": [
+        {
+          "albedo": "hs_rogue/hs_rogue_Albedo.png",
+          "normal": "hs_rogue/hs_rogue_Normal.png",
+          "mask": "hs_rogue/hs_rogue_MaskMap.png"
+        },
+        {
+          "albedo": "hs_rogue/hs_rogue_Weapon_Albedo.png",
+          "normal": "hs_rogue/hs_rogue_Weapon_Normal.png",
+          "mask": "hs_rogue/hs_rogue_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_cleric",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_cleric/hs_cleric.fbx",
+      "parts": [
+        {
+          "albedo": "hs_cleric/hs_cleric_Albedo.png",
+          "normal": "hs_cleric/hs_cleric_Normal.png",
+          "mask": "hs_cleric/hs_cleric_MaskMap.png"
+        },
+        {
+          "albedo": "hs_cleric/hs_cleric_Weapon_Albedo.png",
+          "normal": "hs_cleric/hs_cleric_Weapon_Normal.png",
+          "mask": "hs_cleric/hs_cleric_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_shadow",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_shadow/hs_shadow.fbx",
+      "parts": [
+        {
+          "albedo": "hs_shadow/hs_shadow_Albedo.png",
+          "normal": "hs_shadow/hs_shadow_Normal.png",
+          "mask": "hs_shadow/hs_shadow_MaskMap.png"
+        },
+        {
+          "albedo": "hs_shadow/hs_shadow_Weapon_Albedo.png",
+          "normal": "hs_shadow/hs_shadow_Weapon_Normal.png",
+          "mask": "hs_shadow/hs_shadow_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_paladin",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_paladin/hs_paladin.fbx",
+      "parts": [
+        {
+          "albedo": "hs_paladin/hs_paladin_Albedo.png",
+          "normal": "hs_paladin/hs_paladin_Normal.png",
+          "mask": "hs_paladin/hs_paladin_MaskMap.png"
+        },
+        {
+          "albedo": "hs_paladin/hs_paladin_Weapon_Albedo.png",
+          "normal": "hs_paladin/hs_paladin_Weapon_Normal.png",
+          "mask": "hs_paladin/hs_paladin_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_dk",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_dk/hs_dk.fbx",
+      "parts": [
+        {
+          "albedo": "hs_dk/hs_dk_Albedo.png",
+          "normal": "hs_dk/hs_dk_Normal.png",
+          "mask": "hs_dk/hs_dk_MaskMap.png"
+        },
+        {
+          "albedo": "hs_dk/hs_dk_Weapon_Albedo.png",
+          "normal": "hs_dk/hs_dk_Weapon_Normal.png",
+          "mask": "hs_dk/hs_dk_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_barbarian",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_barbarian/hs_barbarian.fbx",
+      "parts": [
+        {
+          "albedo": "hs_barbarian/hs_barbarian_Albedo.png",
+          "normal": "hs_barbarian/hs_barbarian_Normal.png",
+          "mask": "hs_barbarian/hs_barbarian_MaskMap.png"
+        },
+        {
+          "albedo": "hs_barbarian/hs_barbarian_Weapon_Albedo.png",
+          "normal": "hs_barbarian/hs_barbarian_Weapon_Normal.png",
+          "mask": "hs_barbarian/hs_barbarian_Weapon_MaskMap.png"
+        },
+        {
+          "albedo": "hs_barbarian/hs_barbarian_Offhand_Albedo.png",
+          "normal": "hs_barbarian/hs_barbarian_Offhand_Normal.png",
+          "mask": "hs_barbarian/hs_barbarian_Offhand_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_spellblade",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_spellblade/hs_spellblade.fbx",
+      "parts": [
+        {
+          "albedo": "hs_spellblade/hs_spellblade_Albedo.png",
+          "normal": "hs_spellblade/hs_spellblade_Normal.png",
+          "mask": "hs_spellblade/hs_spellblade_MaskMap.png"
+        },
+        {
+          "albedo": "hs_spellblade/hs_spellblade_Weapon_Albedo.png",
+          "normal": "hs_spellblade/hs_spellblade_Weapon_Normal.png",
+          "mask": "hs_spellblade/hs_spellblade_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_shaman",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_shaman/hs_shaman.fbx",
+      "parts": [
+        {
+          "albedo": "hs_shaman/hs_shaman_Albedo.png",
+          "normal": "hs_shaman/hs_shaman_Normal.png",
+          "mask": "hs_shaman/hs_shaman_MaskMap.png"
+        },
+        {
+          "albedo": "hs_shaman/hs_shaman_Weapon_Albedo.png",
+          "normal": "hs_shaman/hs_shaman_Weapon_Normal.png",
+          "mask": "hs_shaman/hs_shaman_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_warlock",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_warlock/hs_warlock.fbx",
+      "parts": [
+        {
+          "albedo": "hs_warlock/hs_warlock_Albedo.png",
+          "normal": "hs_warlock/hs_warlock_Normal.png",
+          "mask": "hs_warlock/hs_warlock_MaskMap.png"
+        },
+        {
+          "albedo": "hs_warlock/hs_warlock_Weapon_Albedo.png",
+          "normal": "hs_warlock/hs_warlock_Weapon_Normal.png",
+          "mask": "hs_warlock/hs_warlock_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "hs_monk",
+      "live": true,
+      "yaw": 45,
+      "model": "hs_monk/hs_monk.fbx",
+      "parts": [
+        {
+          "albedo": "hs_monk/hs_monk_Albedo.png",
+          "normal": "hs_monk/hs_monk_Normal.png",
+          "mask": "hs_monk/hs_monk_MaskMap.png"
+        }
+      ]
+    }
+  ]
+}

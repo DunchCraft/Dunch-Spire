@@ -140,3 +140,7 @@ crashlytics-build.properties
 # Dunch Spire
 __pycache__/
 /Tools/BlenderSpireForge/_work/
+/Tools/CharacterRemake/_work/
+# remade models still on trial (look tests); they move into Art/ once approved
+/Assets/_Spire/Preview/
+/Assets/_Spire/Preview.meta

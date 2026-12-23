@@ -19,6 +19,7 @@ namespace Spire.EditorTools
     {
         public static void Run()
         {
+            ShaderUtil.allowAsyncCompilation = false;      // otherwise the first frames are drawn with stand-in shaders
             EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
             var library = AssetDatabase.LoadAssetAtPath<CharacterLibrary>(SpireAnimatorBuilder.LibraryPath);
             Directory.CreateDirectory("Logs/poses");
@@ -71,6 +72,7 @@ namespace Spire.EditorTools
                 cam.transform.position = new Vector3(def.facing * h * 0.12f, h * (0.62f + 0.2f * (zoom - 1f)), -20f);
 
                 var request = new UniversalRenderPipeline.SingleCameraRequest { destination = rt };
+                if (done == 0) RenderPipeline.SubmitRenderRequest(cam, request);      // the very first draw can be wrong
                 RenderPipeline.SubmitRenderRequest(cam, request);
                 RenderTexture.active = rt;
                 tex.ReadPixels(new Rect(0, 0, size, size), 0, 0);

@@ -125,6 +125,18 @@ namespace Spire.EditorTools
                 var hand = Find("Hand_" + side);
                 var second = Find("Hand_" + other);
                 if (second == null) continue;
+                // The test below is made side-on, which is all a painted rig has. A modelled one (it has a "Facing" bone)
+                // has depth, so it is made in three dimensions: fist to fist, against the line of the weapon's own bone.
+                if (Find("Facing") != null)
+                {
+                    var fist = Find(side + "_equip_joint");
+                    var free = Find(other + "_equip_joint");
+                    if (fist == null || free == null) continue;
+                    Vector3 apart = free.RestWorldPos - fist.RestWorldPos;
+                    float off = Vector3.Cross(apart, Held(side).Direction.normalized).magnitude;
+                    if (off < 0.07f * Height && apart.magnitude < 0.45f * Height) return true;
+                    continue;
+                }
                 float a = WeaponAngle[side] * Mathf.Deg2Rad;
                 var line = new Vector2(Mathf.Cos(a) * Facing, Mathf.Sin(a));
                 Vector2 p = second.RestWorldPos - hand.RestWorldPos;

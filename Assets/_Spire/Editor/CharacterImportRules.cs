@@ -3,16 +3,20 @@ using UnityEditor;
 
 namespace Spire.EditorTools
 {
-    /// <summary>Import settings for everything the Blender forge writes under Art/Characters.</summary>
+    /// <summary>Import settings for the character art: the forge's reliefs and the remade 3D models.</summary>
     public sealed class CharacterImportRules : AssetPostprocessor
     {
         private const string Root = "Assets/_Spire/Art/Characters/";
+        public const string Remade = "Assets/_Spire/Art/Characters3D/";
 
         public override uint GetVersion() => 1;
 
+        private bool Ours => assetPath.StartsWith(Root, StringComparison.Ordinal)
+                             || assetPath.StartsWith(Remade, StringComparison.Ordinal);
+
         private void OnPreprocessTexture()
         {
-            if (!assetPath.StartsWith(Root, StringComparison.Ordinal)) return;
+            if (!Ours) return;
             var t = (TextureImporter)assetImporter;
             bool normal = assetPath.EndsWith("_Normal.png", StringComparison.Ordinal);
             bool mask = assetPath.EndsWith("_MaskMap.png", StringComparison.Ordinal);
@@ -25,11 +29,17 @@ namespace Spire.EditorTools
             t.wrapMode = UnityEngine.TextureWrapMode.Clamp;
             t.mipmapEnabled = true;
             t.maxTextureSize = 2048;
+
+            // Texture budget for a remade character: it stands a few hundred pixels tall in a fight, so 1024 for the body
+            // and 512 for each piece of gear. The files keep their full size; this is what goes into the build.
+            if (assetPath.StartsWith(Remade, StringComparison.Ordinal))
+                t.maxTextureSize = assetPath.Contains("_Weapon_") || assetPath.Contains("_Shield_")
+                                   || assetPath.Contains("_Book_") || assetPath.Contains("_Offhand_") ? 512 : 1024;
         }
 
         private void OnPreprocessModel()
         {
-            if (!assetPath.StartsWith(Root, StringComparison.Ordinal)) return;
+            if (!Ours) return;
             var m = (ModelImporter)assetImporter;
             m.materialImportMode = ModelImporterMaterialImportMode.None; // materials are built from the catalog
             m.animationType = ModelImporterAnimationType.Generic;

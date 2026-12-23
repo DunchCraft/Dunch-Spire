@@ -17,6 +17,7 @@ namespace Spire.EditorTools
     {
         private const string Art = "Assets/_Spire/Art/";
         private const string Characters = Art + "Characters/";
+        private const string Remade = Art + "Characters3D/";
         public const string Definitions = Art + "Definitions/";
         private const string Prefabs = Art + "Prefabs/";
         private const string Materials = Art + "Materials/";
@@ -35,6 +36,49 @@ namespace Spire.EditorTools
         internal static Entry[] ReadCatalog() =>
             JsonUtility.FromJson<Catalog>(File.ReadAllText(Characters + "character-catalog.json")).characters;
 
+        [Serializable] internal sealed class RemakeList { public Remake[] characters; }
+        /// <summary>A 3D model that stands in for a painted relief under the same key, on the same bone names.</summary>
+        [Serializable] internal sealed class Remake
+        {
+            public string key, model;
+            public bool live;               // false: the game keeps the relief
+            public float yaw;               // degrees turned from side-on toward the camera
+            public Textures[] parts;        // one per sub-mesh
+        }
+
+        private static Dictionary<string, Remake> ReadRemakes()
+        {
+            string path = Remade + "remake-catalog.json";
+            var found = File.Exists(path)
+                ? JsonUtility.FromJson<RemakeList>(File.ReadAllText(path)).characters
+                : Array.Empty<Remake>();
+            return found.ToDictionary(r => r.key, StringComparer.Ordinal);
+        }
+
+        private static Remake Live(Dictionary<string, Remake> remakes, string key) =>
+            remakes.TryGetValue(key, out var r) && r.live ? r : null;
+
+        /// <summary>Rebuilds only the characters on the remake list, live or not, leaving every other one untouched.</summary>
+        [MenuItem("Spire/Build Remade Characters")]
+        public static void BuildRemakes()
+        {
+            AssetDatabase.Refresh();
+            // again from the files, so that a change to the import rules (the texture budget) takes effect
+            AssetDatabase.ImportAsset(CharacterImportRules.Remade.TrimEnd('/'),
+                                      ImportAssetOptions.ImportRecursive | ImportAssetOptions.ForceUpdate);
+            var remakes = ReadRemakes();
+            var built = new Dictionary<string, CharacterDefinition>(StringComparer.Ordinal);
+            foreach (var e in ReadCatalog().Where(x => remakes.ContainsKey(x.key)))
+            {
+                var remake = Live(remakes, e.key);
+                var prefab = Prefab(e, remake);
+                var def = Definition(e, prefab, built);
+                Link(prefab, def, remake);
+                Debug.Log($"SPIRE rebuilt {e.key} as {(remake != null ? "3D model" : "relief")} with {def.clips.Length} clips");
+            }
+            AssetDatabase.SaveAssets();
+        }
+
         [MenuItem("Spire/Build Characters and Animations")]
         public static void BuildAll()
         {
@@ -43,16 +87,18 @@ namespace Spire.EditorTools
             AssetDatabase.Refresh();
 
             var entries = ReadCatalog();
+            var remakes = ReadRemakes();
             var built = new Dictionary<string, CharacterDefinition>(StringComparer.Ordinal);
             int clips = 0;
             // Pets come last: they borrow the clips of the painting they share.
             foreach (var e in entries.OrderBy(x => x.group == "Pets" ? 1 : 0))
             {
-                var prefab = Prefab(e);
+                var remake = Live(remakes, e.key);
+                var prefab = Prefab(e, remake);
                 var def = Definition(e, prefab, built);
                 built[e.key] = def;
                 if (e.group != "Pets") clips += def.clips.Length;
-                Link(prefab, def);
+                Link(prefab, def, remake);
             }
 
             var library = AssetDatabase.LoadAssetAtPath<CharacterLibrary>(LibraryPath);
@@ -132,10 +178,26 @@ namespace Spire.EditorTools
 
         // ------------------------------------------------------------ prefabs
 
-        private static GameObject Prefab(Entry e)
+        /// <summary>The generator's own colour, bumps and metal, with nothing added: the look picked for the remake.</summary>
+        private static Material Modelled(Entry e, Textures t, int part)
         {
-            var model = AssetDatabase.LoadAssetAtPath<GameObject>(Characters + e.model);
-            if (model == null) throw new InvalidOperationException(e.key + ": no model at " + e.model);
+            Texture2D Load(string relative) => AssetDatabase.LoadAssetAtPath<Texture2D>(Remade + relative);
+            var m = new Material(Shader.Find("Universal Render Pipeline/Lit")) { name = $"{e.key}_3D{part}" };
+            m.SetTexture("_BaseMap", Load(t.albedo));
+            m.SetColor("_BaseColor", Color.white);
+            m.SetTexture("_BumpMap", Load(t.normal));
+            m.EnableKeyword("_NORMALMAP");
+            m.SetTexture("_MetallicGlossMap", Load(t.mask));
+            m.EnableKeyword("_METALLICSPECGLOSSMAP");
+            m.SetFloat("_Smoothness", 1f);
+            return Save(m, Materials + m.name + ".mat");
+        }
+
+        private static GameObject Prefab(Entry e, Remake remake)
+        {
+            string path = remake != null ? Remade + remake.model : Characters + e.model;
+            var model = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+            if (model == null) throw new InvalidOperationException(e.key + ": no model at " + path);
             var root = new GameObject("Actor_" + e.key);
             try
             {
@@ -153,10 +215,16 @@ namespace Spire.EditorTools
                 }
 
                 var skin = body.GetComponentInChildren<SkinnedMeshRenderer>();
-                bool painted = e.group != "Totems";
-                var mats = new List<Material> { Body(e, painted) };
-                if (skin.sharedMesh.subMeshCount > 1) mats.Add(Wisps(e));
-                skin.sharedMaterials = mats.ToArray();
+                if (remake != null)
+                {
+                    skin.sharedMaterials = remake.parts.Select((t, i) => Modelled(e, t, i)).ToArray();
+                }
+                else
+                {
+                    var mats = new List<Material> { Body(e, e.group != "Totems") };
+                    if (skin.sharedMesh.subMeshCount > 1) mats.Add(Wisps(e));
+                    skin.sharedMaterials = mats.ToArray();
+                }
                 skin.updateWhenOffscreen = true;     // bones swing well outside the rest bounds
                 actor.skin = skin;
 
@@ -168,10 +236,17 @@ namespace Spire.EditorTools
             }
         }
 
-        private static void Link(GameObject prefab, CharacterDefinition def)
+        private static void Link(GameObject prefab, CharacterDefinition def, Remake remake)
         {
             var actor = prefab.GetComponent<SpireActor>();
             actor.definition = def;
+            if (remake != null)
+            {
+                // The clips were baked with the figure side-on, as the recipes expect. No clip moves this bone, so it
+                // can now turn the finished body to its 3/4 view.
+                var facing = prefab.GetComponentsInChildren<Transform>(true).First(t => t.name == "Facing");
+                facing.rotation = Quaternion.AngleAxis(remake.yaw, Vector3.up) * facing.rotation;
+            }
             EditorUtility.SetDirty(prefab);
             PrefabUtility.SavePrefabAsset(prefab);
         }
