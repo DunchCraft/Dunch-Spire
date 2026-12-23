@@ -1,0 +1,816 @@
+{
+ "slots": [
+  {
+   "name": "frame",
+   "x": 0,
+   "y": 0,
+   "width": 1,
+   "height": 1
+  },
+  {
+   "name": "art",
+   "x": 0.13,
+   "y": 0.096,
+   "width": 0.74,
+   "height": 0.49
+  },
+  {
+   "name": "cost",
+   "x": 0.0423,
+   "y": 0.0368,
+   "width": 0.1614,
+   "height": 0.1614
+  },
+  {
+   "name": "pip",
+   "x": 0.8411,
+   "y": 0.06459999999999999,
+   "width": 0.0858,
+   "height": 0.0858
+  },
+  {
+   "name": "rune",
+   "x": 0.834,
+   "y": 0.0495,
+   "width": 0.086,
+   "height": 0.065
+  },
+  {
+   "name": "banner",
+   "x": 0.138,
+   "y": 0.505,
+   "width": 0.722,
+   "height": 0.232
+  },
+  {
+   "name": "tagLeft",
+   "x": 0.127,
+   "y": 0.8803,
+   "width": 0.393,
+   "height": 0.1264
+  },
+  {
+   "name": "tagRight",
+   "x": 0.479,
+   "y": 0.8803,
+   "width": 0.393,
+   "height": 0.1264
+  },
+  {
+   "name": "name",
+   "x": 0.212,
+   "y": 0.587,
+   "width": 0.576,
+   "height": 0.068
+  },
+  {
+   "name": "text",
+   "x": 0.135,
+   "y": 0.666,
+   "width": 0.73,
+   "height": 0.24
+  },
+  {
+   "name": "tagText",
+   "x": 0.521,
+   "y": 0.918,
+   "width": 0.309,
+   "height": 0.051
+  },
+  {
+   "name": "costNumber",
+   "x": 0.058,
+   "y": 0.049,
+   "width": 0.13,
+   "height": 0.137
+  },
+  {
+   "name": "pipNumber",
+   "x": 0.85,
+   "y": 0.076,
+   "width": 0.068,
+   "height": 0.063
+  }
+ ],
+ "pipCentres": [
+  0.1075,
+  0.2065,
+  0.3055,
+  0.4035,
+  0.5025
+ ],
+ "runeCentres": [
+  0.082,
+  0.158,
+  0.263,
+  0.338,
+  0.444,
+  0.52
+ ],
+ "pieces": [
+  {
+   "name": "banner_barbarian",
+   "slot": "banner",
+   "x": 0.03528,
+   "y": 0.29116,
+   "width": 0.92976,
+   "height": 0.43979
+  },
+  {
+   "name": "banner_cleric",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43902
+  },
+  {
+   "name": "banner_dk",
+   "slot": "banner",
+   "x": 0.03006,
+   "y": 0.28659,
+   "width": 0.93956,
+   "height": 0.42607
+  },
+  {
+   "name": "banner_mage",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "banner_monk",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "banner_neutral",
+   "slot": "banner",
+   "x": 0.03528,
+   "y": 0.29116,
+   "width": 0.92976,
+   "height": 0.43979
+  },
+  {
+   "name": "banner_paladin",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "banner_rogue",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "banner_shadow",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "banner_shaman",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "banner_spellblade",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "banner_warlock",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "banner_warrior",
+   "slot": "banner",
+   "x": 0.03561,
+   "y": 0.29192,
+   "width": 0.92943,
+   "height": 0.43826
+  },
+  {
+   "name": "frame_barbarian",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_cleric",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_dk",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_mage",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_monk",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_neutral",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_paladin",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_rogue",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_shadow",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_shaman",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_spellblade",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_warlock",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "frame_warrior",
+   "slot": "frame",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 1.0,
+   "height": 1.0
+  },
+  {
+   "name": "mana_0",
+   "slot": "cost",
+   "x": 0.05422,
+   "y": 0.0518,
+   "width": 0.88756,
+   "height": 0.89812
+  },
+  {
+   "name": "mana_1",
+   "slot": "cost",
+   "x": 0.05422,
+   "y": 0.0518,
+   "width": 0.88756,
+   "height": 0.89812
+  },
+  {
+   "name": "mana_2",
+   "slot": "cost",
+   "x": 0.05422,
+   "y": 0.0518,
+   "width": 0.88756,
+   "height": 0.89812
+  },
+  {
+   "name": "mana_3",
+   "slot": "cost",
+   "x": 0.05422,
+   "y": 0.0518,
+   "width": 0.88756,
+   "height": 0.89812
+  },
+  {
+   "name": "mana_4",
+   "slot": "cost",
+   "x": 0.05422,
+   "y": 0.0518,
+   "width": 0.88756,
+   "height": 0.89812
+  },
+  {
+   "name": "mana_5",
+   "slot": "cost",
+   "x": 0.05422,
+   "y": 0.0518,
+   "width": 0.88756,
+   "height": 0.89812
+  },
+  {
+   "name": "mana_blank",
+   "slot": "cost",
+   "x": 0.05422,
+   "y": 0.0518,
+   "width": 0.88813,
+   "height": 0.89812
+  },
+  {
+   "name": "pearl_charges",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "pearl_chi",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "pearl_combo",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "pearl_crystals",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.94521,
+   "height": 0.94863
+  },
+  {
+   "name": "pearl_faith",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.94463,
+   "height": 0.94863
+  },
+  {
+   "name": "pearl_fury",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "pearl_insanity",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "pearl_maelstrom",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "pearl_rb",
+   "slot": "rune",
+   "x": 0.05029,
+   "y": 0.05029,
+   "width": 0.94971,
+   "height": 0.94971
+  },
+  {
+   "name": "pearl_rd",
+   "slot": "rune",
+   "x": 0.05078,
+   "y": 0.05029,
+   "width": 0.89893,
+   "height": 0.89893
+  },
+  {
+   "name": "pearl_resolve",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05094,
+   "width": 0.88699,
+   "height": 0.89897
+  },
+  {
+   "name": "pearl_rf",
+   "slot": "rune",
+   "x": 0.05029,
+   "y": 0.05029,
+   "width": 0.94971,
+   "height": 0.94873
+  },
+  {
+   "name": "pearl_seals",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "pearl_souls",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "socket_barbarian",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "socket_cleric",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "socket_dk",
+   "slot": "rune",
+   "x": 0.05078,
+   "y": 0.05029,
+   "width": 0.89893,
+   "height": 0.89893
+  },
+  {
+   "name": "socket_mage",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05094,
+   "width": 0.88699,
+   "height": 0.89897
+  },
+  {
+   "name": "socket_monk",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05094,
+   "width": 0.88699,
+   "height": 0.89897
+  },
+  {
+   "name": "socket_neutral",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "socket_paladin",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "socket_rogue",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "socket_shadow",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05094,
+   "width": 0.88699,
+   "height": 0.89897
+  },
+  {
+   "name": "socket_shaman",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05094,
+   "width": 0.88699,
+   "height": 0.89897
+  },
+  {
+   "name": "socket_spellblade",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05094,
+   "width": 0.88699,
+   "height": 0.89897
+  },
+  {
+   "name": "socket_warlock",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "socket_warrior",
+   "slot": "pip",
+   "x": 0.05479,
+   "y": 0.05137,
+   "width": 0.88699,
+   "height": 0.89854
+  },
+  {
+   "name": "sub_arcane",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29345,
+   "width": 0.92782,
+   "height": 0.43521
+  },
+  {
+   "name": "sub_blank",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_bleed",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_blood",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_cantrip",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_chi",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_combo",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_curse",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29345,
+   "width": 0.92782,
+   "height": 0.43521
+  },
+  {
+   "name": "sub_death",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43598
+  },
+  {
+   "name": "sub_demon",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43598
+  },
+  {
+   "name": "sub_earth",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29345,
+   "width": 0.92782,
+   "height": 0.43521
+  },
+  {
+   "name": "sub_fire",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43598
+  },
+  {
+   "name": "sub_flow",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_frost",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43674
+  },
+  {
+   "name": "sub_holy",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29345,
+   "width": 0.92782,
+   "height": 0.43521
+  },
+  {
+   "name": "sub_knife",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_nature",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43598
+  },
+  {
+   "name": "sub_poison",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29345,
+   "width": 0.92782,
+   "height": 0.43674
+  },
+  {
+   "name": "sub_scry",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_seal",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_shadow",
+   "slot": "tagRight",
+   "x": 0.03625,
+   "y": 0.29345,
+   "width": 0.92782,
+   "height": 0.43521
+  },
+  {
+   "name": "sub_stance",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_totem",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "sub_ward",
+   "slot": "tagRight",
+   "x": 0.03038,
+   "y": 0.29268,
+   "width": 0.93956,
+   "height": 0.47561
+  },
+  {
+   "name": "type_Attack",
+   "slot": "tagLeft",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43674
+  },
+  {
+   "name": "type_Buff",
+   "slot": "tagLeft",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43598
+  },
+  {
+   "name": "type_Skill",
+   "slot": "tagLeft",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43598
+  },
+  {
+   "name": "type_Spell",
+   "slot": "tagLeft",
+   "x": 0.03625,
+   "y": 0.29268,
+   "width": 0.92782,
+   "height": 0.43598
+  }
+ ]
+}

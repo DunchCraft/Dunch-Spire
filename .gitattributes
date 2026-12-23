@@ -1,0 +1,4 @@
+# Keep every file byte for byte as Unity wrote it.
+* -text
+# The Unity organisation id is an account name: a filter (set up by Tools/publish.ps1) leaves it out of the public copy.
+ProjectSettings/ProjectSettings.asset filter=private-org

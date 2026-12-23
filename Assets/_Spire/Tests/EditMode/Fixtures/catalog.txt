@@ -1,0 +1,1388 @@
+card warrior/w_slam;Shield Slam;1;-1;Ae;;0;5,12;9,16;resolve1;;0;0;;;;0;Deal {0} damage plus half your Armor (max +{1}).;
+card warrior/w_guard;Raise Shield;1;-1;K;;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card warrior/w_strike;Iron Slash;1;-1;Ae;;0;6;9;;;0;0;;;;0;Deal {0} damage.;
+card warrior/w_bstance;Battle Stance;1;-1;K;stance;0;2,4,1;2,7,1;;;0;0;;;;;Enter Battle Stance (+{0} Attack dmg). Gain {1} Armor and {2} Resolve.;
+card warrior/w_clap;Thunderclap;1;-1;A;;1;4,1;6,2;;;0;0;;;;0;Deal {0} damage and apply {1} Weak to all enemies.;
+card warrior/w_cleave;Cleave;1;-1;A;;1;5;8;;;0;0;;;;0;Deal {0} damage to all enemies.;
+card warrior/w_gash;Deep Gash;1;-1;Ae;bleed;1;7,5,1;9,7,1;;;0;0;;;;0;Deal {0} damage (+{1} and +{2} Resolve if the enemy is Bleeding).;
+card warrior/w_hamstr;Hamstring;1;-1;Ae;bleed;1;5,3,1;7,4,2;;;0;0;;;;0;Deal {0} damage, apply {1} Bleed and {2} Weak.;
+card warrior/w_heavy;Heavy Cleaver;2;-1;Ae;;1;14;19;;;0;0;;;;0;Deal {0} damage.;
+card warrior/w_keen;Sharpen Blade;1;-1;K;bleed;1;30,2;40,2;;;0;0;;;;;Gain +{0}% Crit this turn and {1} Resolve.;
+card warrior/w_rend;Rend;1;-1;Ae;bleed;1;4,4;6,6;;;0;0;;;;0;Deal {0} damage and apply {1} Bleed.;
+card warrior/w_sunder;Sunder Armor;1;-1;Ae;;1;6,2,1;8,3,1;;;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable. Gain {2} Resolve if enemy had Armor.;
+card warrior/w_sweepb;Sweeping Strikes;2;-1;A;bleed;1;7,3;10,4;;;0;0;;;;0;Deal {0} damage and apply {1} Bleed to all enemies.;
+card warrior/w_bash;Concussive Bash;2;-1;Ae;;2;10,2;14,2;;x;0;0;;;;0;Deal {0} damage and Stun the enemy (Elites & Bosses: {1} Weak). Exhaust.;
+card warrior/w_bloodiron;Blood and Iron;1;-1;Ae;bleed;2;8,14;11,14;;;0;0;;;;0;Deal {0} damage. Gain Armor equal to the enemy's Bleed (up to {1}).;
+card warrior/w_colossus;Colossus Smash;2;-1;Ae;;2;14,3;18,4;resolve2;;0;0;;;;0;Remove an enemy's Armor, deal {0} damage, and apply {1} Vulnerable.;
+card warrior/w_deepw;Deep Wounds;1;0;P;bleed;2;4;4;;;0;0;w_deepw;;;;Buff: your Crits apply {0} Bleed.;
+card warrior/w_execute;Execute;2;-1;Ae;;2;12;16;;ret+hl;0;0;;;;0;Deal {0} damage. Deals double damage if enemy is below half health. Retain.;
+card warrior/w_impale;Impale;1;-1;Ae;bleed;2;10,25,4;14,25,6;resolve1;;0;0;;;;0;Deal {0} damage with +{1}% Crit and apply {2} Bleed.;
+card warrior/w_momentum;Momentum Slash;1;-1;Ae;;2;4;5;;;0;0;;;;0;Deal {0} damage for each Attack played this turn, including this one.;
+card warrior/w_mortal;Mortal Strike;2;-1;Ae;bleed;2;16,2;21,3;resolve1;;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable.;
+card warrior/w_rampage;Rampage;1;-1;Ae;;2;7,4;8,6;;;0;0;;;;0;Deal {0} damage. Deals +{1} more each time you play it this fight.;
+card warrior/w_rupturew;Crimson Rupture;1;-1;Ae;bleed;2;6;9;resolve1;;0;0;;;;0;Deal {0} damage and trigger the enemy's Bleed immediately.;
+card warrior/w_taste;Taste for Blood;1;0;P;bleed;2;2;2;;;0;0;w_taste;;;;Buff: whenever you Crit or an enemy takes Bleed damage, gain {0} Armor.;
+card warrior/w_vengeance;Vengeful Cleave;2;-1;A;stance;2;9,1,3;12,1,3;;;0;0;;;;0;Deal {0} damage to all enemies. Gain {1} Resolve per Bleeding enemy (up to {2}).;
+card warrior/w_warcry;Warcry;1;-1;K;;2;3,1;4,2;;x;0;0;;;;;Draw {0} cards and gain {1} Resolve. Exhaust.;
+card warrior/w_whirl;Whirlwind;2;-1;A;;2;4;6;;;0;0;;;;0;Deal {0} damage to all enemies twice.;
+card warrior/w_avatar;Avatar of War;2;1;P;;3;15,1,1;15,1,1;;;0;0;w_avatar;;;;Buff: start each turn with +{0}% Crit, {1} Strength, and {2} Resolve.;
+card warrior/w_bladest;Ravager;2;-1;A;bleed;3;5,3,3;7,3,4;resolve3;;0;0;;;;0;Deal {0} damage to all enemies {1} times and apply {2} Bleed to each.;
+card warrior/w_cleaveking;Sundering Cleave;2;-1;A;;3;13;18;resolve2;;0;0;;;;0;Remove all enemy Armor and deal {0} damage to all enemies.;
+card warrior/w_decap;Decapitate;2;-1;Ae;bleed;3;20,25;27,25;resolve3;;0;0;;;;0;Deal {0} damage plus twice the enemy's Bleed, with +{1}% Crit.;
+card warrior/w_exsang;Exsanguinate;1;-1;Ae;bleed;3;12;16;resolve2;x;0;0;;;;0;Deal {0} damage and double the enemy's Bleed. Exhaust.;
+card warrior/w_quake;Earthshaker;3;-1;A;;3;18,2,2;24,3,3;resolve2;;0;0;;;;0;Deal {0} damage to all enemies and apply {1} Weak and {2} Vulnerable.;
+card warrior/w_bcharge;Shield Charge;1;-1;Ae;;1;5,5;7,7;;;0;0;;;;0;Deal {0} damage and gain {1} Armor.;
+card warrior/w_brace;Brace for Impact;1;-1;K;;1;8;11;;ret;0;0;;;;;Gain {0} Armor. Retain.;
+card warrior/w_buckle;Buckle Down;1;-1;K;;1;9;12;resolve1;;0;0;;;;;Gain {0} Armor.;
+card warrior/w_counter;Counterstrike;1;-1;Ae;;1;7,5,10;10,7,10;;;0;0;;;;0;Deal {0} damage, +{1} if you have {2}+ Armor.;
+card warrior/w_digin;Dig In;1;-1;K;stance;1;3,7;3,10;;;0;0;;;;;Enter Defensive Stance (+{0} Armor from cards). Gain {1} Armor.;
+card warrior/w_inter;Intercept;1;-1;Ka;;1;6;9;;;0;0;;;;;Give a hero {0} Armor and Intercept single-target attacks aimed at them this round.;
+card warrior/w_ram;Battering Ram;2;-1;Ae;;1;18,1;24,2;resolve2;;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable.;
+card warrior/w_rebound;Iron Rebound;1;-1;K;;1;5,3;7,4;;;0;0;;;;;Gain {0} Armor and {1} Thorns.;
+card warrior/w_shove;Heavy Shove;1;-1;Ae;;1;6,1,1;8,2,1;;;0;0;;;;0;Deal {0} damage and apply {1} Weak. Gain {2} Resolve if you have Armor.;
+card warrior/w_stead;Steadfast;1;-1;K;;1;9,1;12,1;resolve1;;0;0;;;;;Gain {0} Armor and draw {1} card.;
+card warrior/w_taunt;Challenging Shout;1;-1;K;;1;7,1;10,1;;;0;0;;;;;Taunt this turn. Gain {0} Armor and {1} Resolve.;
+card warrior/w_wall;Shield Wall;2;-1;K;;1;13,1;17,1;;;0;0;;;;;Gain {0} Armor and {1} Resolve.;
+card warrior/w_wardally;Vanguard Cover;1;-1;Ka;;1;8,1;11,1;;;0;0;;;;;Give a hero {0} Armor and gain {1} Resolve.;
+card warrior/w_anvil;Hammer and Anvil;2;-1;Ae;;2;14,8;18,11;resolve1;;0;0;;;;0;Deal {0} damage and gain {1} Armor.;
+card warrior/w_avalanche;Shield Avalanche;2;-1;A;;2;6,14;9,18;resolve2;;0;0;;;;0;Deal {0} damage plus half your Armor (max +{1}) to all enemies.;
+card warrior/w_bodyguard;Sworn Bodyguard;1;-1;Ka;;2;10,2;14,2;;;0;0;;;;;Give another hero {0} Armor and Intercept single-target attacks aimed at them this round. Gain {1} Resolve.;
+card warrior/w_fort;Bastion;2;-1;K;;2;18,4;24,6;resolve2;;0;0;;;;;Gain {0} Armor and {1} Thorns.;
+card warrior/w_phalanx;Phalanx;2;-1;K;;2;12,4;16,6;;;0;0;;;;;Taunt this turn. Gain {0} Armor and {1} Thorns.;
+card warrior/w_rally;Rallying Guard;1;-1;Ka;;2;8,4;11,6;resolve1;hl;0;0;;;;;Give a hero {0} Armor and heal yourself for {1}.;
+card warrior/w_redoubt;Iron Redoubt;1;-1;K;;2;2,6;3,6;;x;0;0;;;;;Gain {0} Resolve and {1} Armor. Exhaust.;
+card warrior/w_riposte;Riposte;1;0;P;;2;5,1;5,1;;;0;0;w_riposte;;;0;Buff: when your Armor fully blocks an attack, deal {0} damage back and gain {1} Resolve.;
+card warrior/w_spiked;Spiked Bulwark;1;0;P;;2;3;3;;;0;0;w_spiked;;;;Buff: at the start of your turn gain {0} Thorns.;
+card warrior/w_stand;Last Stand;1;-1;K;;2;8,16;11,21;;hl;0;0;;;;;Gain {0} Armor, or {1} if you are below half health.;
+card warrior/w_unshake;Unshakable;1;-1;K;;2;8;11;resolve1;;0;0;;;;;Cleanse Weak, Vulnerable, Poison, and Burn from yourself. Gain {0} Armor.;Cleanse debuffs from yourself. Gain 11 Armor.
+card warrior/w_vanguard;Vanguard;1;0;P;;2;2;2;;;0;0;w_vanguard;;;;Buff: each Attack you play gives {0} Armor.;
+card warrior/w_citadel;Living Citadel;2;-1;K;;3;24;32;resolve3;x;0;0;;;;;Gain {0} Armor and Taunt this turn. Exhaust.;
+card warrior/w_crushw;Crushing Fortress;2;-1;Ae;;3;12,24;16,30;resolve3;;0;0;;;;0;Deal {0} damage plus your Armor (max +{1}).;
+card warrior/w_ironwall;Iron Wall;3;2;P;;3;25;35;;;0;0;w_ironwall;;;;Buff: you keep up to {0} Armor at the start of your turn.;
+card warrior/w_jugg;Juggernaut;2;1;P;;3;3;3;;;0;0;w_jugg;;;0;Buff: whenever you gain Armor, deal {0} damage to a random enemy.;
+card warrior/w_unbreak;Unbreakable Will;1;-1;K;;3;12,25;16,25;resolve3;x+hl;0;0;;;;;Heal {0} and gain Armor equal to missing health (up to {1}). Exhaust.;
+card warrior/w_disarm;Disarming Blow;1;-1;Ae;;1;5,2;7,3;;;0;0;;;;0;Deal {0} damage and apply {1} Weak.;
+card warrior/w_feintw;Measured Feint;1;-1;Ae;stance;1;6,5;8,7;;;0;0;;;;0;Deal {0} damage. Enter Defensive Stance and gain {1} Armor.;
+card warrior/w_fstrike;Flowing Slash;1;-1;Ae;stance;1;7,5,1;10,7,1;;;0;0;;;;0;Deal {0} damage. If you changed Stances this turn, gain {1} Armor and {2} Resolve.;
+card warrior/w_lungew;Aggressor Lunge;1;-1;Ae;stance;1;6;8;;;0;0;;;;0;Enter Battle Stance and deal {0} damage.;
+card warrior/w_opening;Opening Gambit;1;-1;Ae;;1;1,9,1;1,12,1;;;0;0;;ok;;1;Only as your {0}st Attack this turn: deal {1} damage and draw {2} card.;
+card warrior/w_pommel;Pommel Strike;1;-1;Ae;;1;7,1;9,2;;;0;0;;;;0;Deal {0} damage and draw {1} card.;
+card warrior/w_press;Press the Attack;1;-1;Ae;stance;1;5,5;7,5;;;0;0;;;;0;Deal {0} damage twice if in Battle or Berserker Stance; else once and gain {1} Armor.;
+card warrior/w_shift;Tactical Shift;1;-1;K;stance;1;7;10;;;0;0;;;;;Switch between Defensive and Battle Stance. Gain {0} Armor.;
+card warrior/w_shout;Battle Shout;1;-1;K;;1;2,1;3,1;;;0;0;;;;;Gain {0} Strength and {1} Resolve.;
+card warrior/w_zstance;Berserker Stance;1;-1;K;stance;1;20,3,2,1;20,4,15,2;;;0;0;;;;;Enter Berserker Stance (+{0}% Crit, +{1} Attack dmg, enemy hits on you +{2}). Draw {3} card.;Enter Berserker Stance. Draw 2 cards.
+card warrior/w_adrenw;Second Wind;1;-1;K;;2;7,7;10,10;resolve2;hl;0;0;;;;;Heal {0} and gain {1} Armor.;
+card warrior/w_chall;Challenger;2;1;P;;2;4,1;4,1;;;0;0;w_chall;;;;Buff: at the start of your turn gain {0} Armor and {1} Resolve.;
+card warrior/w_command;Field Command;1;-1;Ka;;2;6,1;9,2;resolve1;;0;0;;;;;Give a hero {0} Armor and they draw {1} card.;
+card warrior/w_disc;Measured Fury;1;0;P;;2;2;2;;;0;0;w_disc;;;;Buff: your Strength cannot fade below {0}.;
+card warrior/w_drill;Weaponmaster;1;0;P;stance;2;3,1;3,1;;;0;0;w_drill;;;;Buff: whenever you change Stances, gain {0} Armor and {1} Strength (Strength gain max once per turn).;
+card warrior/w_guardturn;Iron Pivot;1;-1;K;stance;2;10,1;13,2;resolve1;;0;0;;;;;Enter Defensive Stance, gain {0} Armor, and draw {1} card.;
+card warrior/w_overpower;Overpower;1;-1;Ae;stance;2;8;11;;;0;0;;;;0;Deal {0} damage. Guaranteed Crit if you changed Stances this turn.;
+card warrior/w_reckcharge;Furious Rush;1;-1;Ae;stance;2;6,20;9,20;;;0;0;;;;0;Enter Berserker Stance and deal {0} damage with +{1}% Crit.;
+card warrior/w_reflex;Battle Reflexes;1;-1;K;;2;5;7;resolve2;x;0;0;;;;;Your next Attack this turn has Echo. Gain {0} Armor. Exhaust.;
+card warrior/w_tempo;Combat Tempo;1;-1;K;stance;2;2,1,1;3,1,1;;;0;0;;;;;Draw {0} cards and gain {1} Resolve (+{2} more Resolve if in a Stance).;
+card warrior/w_twinsw;Twin Blade Echo;2;-1;Ae;;2;8;11;;echo;0;0;;;;0;Deal {0} damage. Echo.;
+card warrior/w_champ;Champion's Resolve;2;1;P;;3;2,5,4;2,5,4;;;0;0;w_champ;;;2;Buff: whenever you spend {0}+ Resolve on a card, gain {1} Armor and +{2} damage on your next Attack this turn.;
+card warrior/w_grand;Grandmaster Strike;3;-1;Ae;stance;3;21,35,1;29,35,1;;;0;0;;;;0;Deal {0} damage with +{1}% Crit. Costs {2} less Energy per Stance change this turn.;
+card warrior/w_perfect;Perfect Form;1;-1;K;stance;3;2,2,2;3,3,2;;x;0;0;;;;;Gain {0} Energy, draw {1} cards, and gain {2} Resolve. Exhaust.;
+card warrior/w_relent;Relentless Assault;2;-1;Ae;stance;3;6,3;8,3;resolve2;;0;0;;;;0;Enter Battle Stance and deal {0} damage {1} times.;
+card warrior/w_warlord;Warlord Stance;2;1;P;stance;3;1,1;1,1;;;0;0;w_warlord;;;;Buff: every Stance bonus is {0} bigger and changing Stances draws {1} card.;
+card mage/m_crybolt;Crystal Lance;1;-1;Se;arcane;0;11,25;15,25;crystals1;;0;0;;;;0;Deal {0} damage (+{1}% Crit if the enemy is Chilled).;
+card mage/m_scry0;Foresight;1;-1;K;scry;0;2,1,4;3,1,6;;;0;0;;;;;Scry {0} (+{1} Mana Crystal) and gain {2} Armor.;
+card mage/m_frostbolt;Frostbolt;1;-1;Se;frost;0;7,1;10,2;;;0;0;;;;0;Deal {0} damage and Chill for {1} turn.;
+card mage/m_bolt;Arcane Bolt;1;-1;Se;arcane;0;6;9;;;0;0;;;;0;Deal {0} damage.;
+card mage/m_ward;Mana Ward;1;-1;K;arcane;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card mage/m_aegisw;Prismatic Shield;1;-1;K;arcane;1;11;15;crystals1;;0;0;;;;;Gain {0} Armor.;
+card mage/m_blink;Blink;1;-1;K;arcane;1;7,2;9,2;;;0;0;;;;;Gain {0} Armor and Scry {1}.;
+card mage/m_crystal;Conjure Crystal;1;-1;K;arcane;1;2,1;2,2;;;0;0;;;;;Gain {0} Mana Crystals and {1} Focus.;
+card mage/m_divine;Divination;1;-1;K;scry;1;4;6;;ret;0;0;;;;;Scry {0}. Retain.;
+card mage/m_explosion;Arcane Pulse;1;-1;S;arcane;1;5;8;;;0;0;;;;0;Deal {0} damage to all enemies.;
+card mage/m_feedback;Spell Feedback;1;-1;Se;arcane;1;8,4;11,4;;;0;0;;;;0;Deal {0} damage. Gain {1} Armor if enemy is Weak, Vulnerable, or Chilled.;
+card mage/m_glimpse;Glimpse Fate;1;-1;K;scry;1;3,25;4,35;;;0;0;;;;;Scry {0} and gain +{1}% Crit this turn.;
+card mage/m_intellect;Arcane Intellect;1;-1;K;arcane;1;2;3;;;0;0;;;;;Draw {0} cards.;
+card mage/m_leyward;Leyline Barrier;1;-1;Ka;arcane;1;7,2;10,2;;;0;0;;;;;Give a hero {0} Armor and Scry {1}.;
+card mage/m_missiles;Arcane Missiles;1;-1;S;arcane;1;3,4;4,4;crystals1;;0;0;;;;0;Deal {0} damage to a random enemy {1} times.;
+card mage/m_orb;Arcane Orb;1;-1;Se;arcane;1;11,2;15,2;crystals1;;0;0;;;;0;Deal {0} damage and Scry {1}.;
+card mage/m_scrydraw;Astral Sight;1;-1;K;scry;1;3,1;4,2;;;0;0;;;;;Scry {0}, then draw {1} card.;
+card mage/m_spellweave;Runic Convergence;1;-1;Se;arcane;1;14,2;19,3;crystals2;;0;0;;;;0;Deal {0} damage and Scry {1}.;
+card mage/m_barrage;Arcane Barrage;2;-1;Se;arcane;2;7;10;;;0;0;;;;0;Deal {0} damage for each Spell played this turn, including this one.;
+card mage/m_clarity;Clarity of Thought;1;-1;K;scry;2;4,2;5,2;crystals1;;0;0;;;;;Scry {0}, then draw {1} cards.;
+card mage/m_echoarc;Leyline Echo;1;-1;K;arcane;2;1;2;crystals2;;0;0;;;;;Your next Spell this turn has Echo. Draw {0} card.;
+card mage/m_evoke;Evocation;1;-1;K;arcane;2;3,2;4,2;;x;0;0;;;;;Gain {0} Energy and {1} Mana Crystals. Exhaust.;
+card mage/m_manaflood;Mana Flood;1;-1;K;scry;2;3,1;4,1;;;0;0;;;;;Scry {0} and gain {1} extra Mana Crystal.;
+card mage/m_mirror;Mirror Image;1;0;P;arcane;2;4;4;;;0;0;m_mirror;;;;Buff: at the start of your turn gain {0} Armor.;
+card mage/m_poly;Polymorph;2;1;Ke;arcane;2;1,2;1,2;;x;0;0;;;;;Stun an enemy for {0} turn (Elites & Bosses: {1} Weak). Exhaust.;
+card mage/m_presence;Presence of Mind;1;-1;K;arcane;2;0,30;0,45;;x;0;0;;;;;Your next Spell this turn costs {0} Energy and has +{1}% Crit. Exhaust.;
+card mage/m_prism;Prismatic Volley;2;-1;S;arcane;2;3,5,1,1,2,2;3,7,1,1,2,2;crystals1;;0;0;;;;1;Hit {0} random foes for {1} dmg each, applying {2} Chill to the {3}st and {4} Burn to the {5}nd.;
+card mage/m_refractions;Refracting Beam;1;-1;Se;arcane;2;9,20;12,20;crystals1;;0;0;;;;0;Deal {0} damage (+{1}% Crit). If this Crits, bounce to another random enemy.;
+card mage/m_resonancew;Crystal Resonance;1;0;P;arcane;2;3;3;;;0;0;m_resonancew;;;0;Buff: whenever you spend Mana Crystals, deal {0} damage to a random enemy per Crystal.;
+card mage/m_seer;Oracle;1;0;P;scry;2;3,5;3,5;;;0;0;m_seer;;;;Buff: whenever you Scry, gain {0} Armor and +{1}% Crit this turn.;
+card mage/m_steal;Spellsteal;1;-1;Ke;arcane;2;3;5;;;0;0;;;;;Remove an enemy's Armor and Strength, gaining Focus equal to Strength (up to {0}).;
+card mage/m_supernova;Supernova;2;-1;S;arcane;2;13,1;17,1;crystals2;;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable to all enemies.;
+card mage/m_surge;Crystal Surge;1;-1;Se;arcane;2;3,4;4,4;crystals2;;0;0;;;;0;Deal {0} damage {1} times.;
+card mage/m_archmage;Archmage Form;3;2;P;arcane;3;1,1;1,1;;;0;0;m_archmage;;;;Buff: gain {0} Mana Crystal and {1} Focus at the start of every turn.;
+card mage/m_disintegrate;Disintegrate;2;-1;Se;arcane;3;26;33;crystals3;;0;0;;;;0;Deal {0} damage. Ignores enemy Armor and Plating.;
+card mage/m_nexus;Ley Nexus;2;1;P;scry;3;12,2;12,2;;;0;0;m_nexus;;;;Buff: your Spells have +{0}% Crit, and Crits grant {1} Armor.;
+card mage/m_omniscry;Omniscience;1;-1;K;scry;3;5,2;5,3;crystals2;x;0;0;;;;;Scry {0}, draw {1} cards, and your next Spell has Echo. Exhaust.;
+card mage/m_power;Arcane Power;2;1;P;arcane;3;2;2;;;0;0;m_power;;;;Buff: your Spells deal {0} more damage.;
+card mage/m_starfall;Astral Tempest;2;-1;S;arcane;3;6,5;8,5;crystals4;;0;0;;;;0;Deal {0} damage to a random enemy {1} times.;
+card mage/m_timewarp;Chronoshift;2;-1;K;arcane;3;3,2;3,3;crystals3;x;0;0;;;;;Gain {0} Energy and draw {1} cards. Exhaust.;
+card mage/m_ashshield;Ashen Veil;1;-1;K;fire;1;6,3,1;9,4,1;;;0;0;;;;;Gain {0} Armor, apply {1} Burn to a random enemy, and gain {2} Mana Crystal.;
+card mage/m_bomb;Living Bomb;1;-1;Se;fire;1;6,1;9,1;;;0;0;;;;;Apply {0} Burn and gain {1} Mana Crystal.;
+card mage/m_cinder;Cinder Shield;1;-1;K;fire;1;7,2;10,3;;;0;0;;;;;Gain {0} Armor and apply {1} Burn to all enemies.;
+card mage/m_fblast;Fire Blast;1;-1;Se;fire;1;8,1;11,1;;;0;0;;;;0;Deal {0} damage. Guaranteed Crit and +{1} Mana Crystal if enemy is Burning.;
+card mage/m_fireball;Fireball;2;-1;Se;fire;1;13,4;17,6;;;0;0;;;;0;Deal {0} damage and apply {1} Burn.;
+card mage/m_flamewave;Blast Wave;1;-1;S;fire;1;5,2;7,3;crystals1;;0;0;;;;0;Deal {0} damage and apply {1} Burn to all enemies.;
+card mage/m_ignite;Ignite;1;-1;Se;fire;1;5,4;7,6;;ret;0;0;;;;0;Deal {0} damage and apply {1} Burn. Retain.;
+card mage/m_kindling;Kindling;1;-1;K;fire;1;2,2;3,2;;x;0;0;;;;;Gain {0} Mana Crystal and {1} Focus. Exhaust.;
+card mage/m_scorch;Scorch;1;-1;Se;fire;1;7,3;10,4;;;0;0;;;;0;Deal {0} damage and apply {1} Burn.;
+card mage/m_searingray;Searing Ray;1;-1;Se;fire;1;3,3,1;4,3,1;;;0;0;;;;0;Deal {0} damage {1} times. Each hit applies {2} Burn.;
+card mage/m_cauterize;Cauterize;1;-1;K;fire;2;9;13;;x+hl;0;0;;;;;Heal yourself for {0} and remove Poison and Bleed. Exhaust.;
+card mage/m_conflag;Conflagrate;1;-1;Se;fire;2;7;10;crystals1;;0;0;;;;0;Deal {0} damage and trigger the enemy's Burn immediately.;
+card mage/m_dbreath;Dragon's Breath;2;-1;S;fire;2;8,3,1;11,3,2;;;0;0;;;;0;Deal {0} damage, apply {1} Burn and {2} Weak to all enemies.;
+card mage/m_frostfire;Frostfire Bolt;1;-1;Se;frost;2;9,3,1;12,4,1;crystals1;;0;0;;;;0;Deal {0} damage, apply {1} Burn, and Chill for {2} turn.;
+card mage/m_fstrike;Flamestrike;2;-1;S;fire;2;10,4;13,6;crystals1;;0;0;;;;0;Deal {0} damage and apply {1} Burn to all enemies.;
+card mage/m_hotstreak;Hot Streak;1;-1;Se;fire;2;8;11;;;0;0;;;;0;Deal {0} damage. Echo if you scored a Crit this turn.;
+card mage/m_molten;Molten Armor;1;0;P;fire;2;10,3;10,3;;;0;0;m_molten;;;;Buff: gain +{0}% Crit and attackers take {1} Burn.;
+card mage/m_pyromaniac;Pyromaniac;1;0;P;fire;2;1;1;;;0;0;m_pyromaniac;;;;Buff: the first time you apply Burn each turn, gain {0} Mana Crystal.;
+card mage/m_thermal;Thermal Shock;1;-1;Se;fire;2;8,4,2;11,6,2;;;0;0;;;;0;Deal {0} damage. If Chilled, apply {1} Burn; if Burning, Chill {2} turns.;
+card mage/m_wildfire;Wildfire;1;-1;Ke;fire;2;3;5;crystals2;;0;0;;;;;Apply {0} Burn to an enemy, then spread its Burn to all other enemies.;
+card mage/m_combust;Combustion;2;1;P;fire;3;2;2;;;0;0;m_combust;;;;Buff: Burn you apply is increased by {0}.;
+card mage/m_inferno;Inferno Core;2;1;K;fire;3;;;crystals3;x;0;0;;;;;Double every enemy's Burn. Exhaust.;
+card mage/m_meteor;Meteor;3;-1;S;fire;3;18,6;24,8;crystals3;;0;0;;;;0;Deal {0} damage and apply {1} Burn to all enemies.;
+card mage/m_phoenix;Phoenix Flames;1;-1;Se;fire;3;9,4;12,6;crystals2;;0;0;;;;0;Deal {0} damage (guaranteed Crit) and apply {1} Burn to all enemies.;
+card mage/m_pyro;Pyroblast;3;-1;Se;fire;3;30,8;38,11;crystals3;ret;0;0;;;;0;Deal {0} damage and apply {1} Burn. Retain.;
+card mage/m_barrier;Ice Barrier;1;-1;K;frost;1;8;11;;;0;0;;;;;Gain {0} Armor. Attackers this round are Chilled.;
+card mage/m_chilltouch;Permafrost;1;-1;Ke;frost;1;2,1,1;3,2,1;;;0;0;;;;;Chill an enemy for {0} turns and apply {1} Weak. Gain {2} Mana Crystal.;
+card mage/m_cone;Cone of Cold;1;-1;S;frost;1;5,50;8,50;;;0;0;;;;0;Deal {0} damage to all enemies. {1}% chance to Chill each.;
+card mage/m_flurry;Flurry;1;-1;Se;frost;1;4,3,1;5,3,1;;;0;0;;;;0;Deal {0} damage twice ({1} times and +{2} Mana Crystal if Chilled).;
+card mage/m_fward;Glacial Ward;1;-1;Ka;frost;1;9,1;12,2;crystals1;;0;0;;;;;Give a hero {0} Armor and Chill a random enemy for {1} turn.;
+card mage/m_hail;Hailstone;1;-1;Se;frost;1;11,1;15,1;crystals1;;0;0;;;;0;Deal {0} damage and Chill for {1} turn.;
+card mage/m_lance;Ice Lance;1;-1;Se;frost;1;6,6,25;8,9,25;;;0;0;;;;0;Deal {0} damage, +{1} and +{2}% Crit if enemy is Chilled.;
+card mage/m_nova;Frost Nova;1;-1;S;frost;1;4,1;6,2;;;0;0;;;;0;Deal {0} damage to all enemies and Chill them for {1} turn.;
+card mage/m_rime;Rime Spike;1;-1;Se;frost;1;8,1;11,1;;ret;0;0;;;;0;Deal {0} damage. Retain. Gain {1} Mana Crystal if this Crits.;
+card mage/m_shards;Ice Shards;1;-1;S;frost;1;3,3,35;4,3,35;;;0;0;;;;0;Deal {0} damage to a random enemy {1} times. {2}% chance to Chill each.;
+card mage/m_arctic;Arctic Gale;1;-1;K;frost;2;2,15,1;2,25,1;;;0;0;;;;;Chill all enemies for {0} turns. Gain +{1}% Crit this turn and {2} Mana Crystal.;
+card mage/m_blizzard;Blizzard;2;-1;S;frost;2;9,2;12,2;crystals1;;0;0;;;;0;Deal {0} damage to all enemies and Chill them for {1} turns.;
+card mage/m_brain;Brain Freeze;1;0;P;frost;2;1,1;1,1;;;0;0;m_brain;;;;Buff: the first time you Chill an enemy each turn, gain {0} Focus and {1} Mana Crystal.;
+card mage/m_deep;Deep Freeze;2;-1;Ke;frost;2;3,2;3,3;;;0;0;;;;;Chill an enemy for {0} turns and apply {1} Vulnerable.;
+card mage/m_frostburn;Rimefire;2;-1;S;frost;2;7,3;10,4;;;0;0;;;;0;Deal {0} damage to all enemies. Chilled enemies also take {1} Burn.;
+card mage/m_frostorb;Frozen Orb;2;-1;S;frost;2;6,1;8,1;crystals2;;0;0;;;;0;Deal {0} damage to all enemies twice and Chill them for {1} turn.;
+card mage/m_iceblock;Ice Block;2;-1;K;frost;2;18,2;24,2;;x;0;0;;;;;Gain {0} Armor. Attackers this round are Chilled for {1} turns. Exhaust.;
+card mage/m_icecrown;Crown of Frost;1;-1;K;frost;2;2,1;3,2;crystals1;;0;0;;;;;Gain {0} Focus and Chill a random enemy for {1} turn.;
+card mage/m_ray;Ray of Frost;2;-1;Se;frost;2;5,3,2;7,3,2;crystals1;;0;0;;;;0;Deal {0} damage {1} times and Chill for {2} turns.;
+card mage/m_shatter;Shatter;1;-1;Se;frost;2;11;15;crystals1;;0;0;;;;0;Deal {0} damage. Guaranteed Crit against a Chilled enemy.;
+card mage/m_winter;Winter's Grasp;1;0;P;frost;2;15;15;;;0;0;m_winter;;;;Buff: your Spells have +{0}% more Crit against Chilled enemies.;
+card mage/m_abszero;Absolute Zero;3;-1;S;frost;3;3,18,25;3,24,25;crystals3;;0;0;;;;1;Chill all enemies for {0} turns, then deal {1} damage to all enemies with +{2}% Crit.;
+card mage/m_comet;Comet Storm;2;-1;S;frost;3;5,4,25,1;7,4,25,1;crystals2;;0;0;;;;0;Deal {0} damage to a random enemy {1} times (+{2}% Crit). Each hit Chills {3} turn.;
+card mage/m_cryoclasm;Cryoclasm;1;-1;Se;frost;3;14;19;crystals2;;0;0;;;;0;Deal {0} damage. Echo if the enemy is Chilled.;
+card mage/m_glacial;Glacial Spike;2;-1;Se;frost;3;22,30,1,2;29,30,1,2;crystals3;x;0;0;;;;0;Deal {0} damage (+{1}% Crit). If Chilled, also Stun for {2} turn (Elites & Bosses: {3} Weak). Exhaust.;
+card mage/m_veins;Icy Veins;2;1;P;frost;3;1,10;1,10;;;0;0;m_veins;;;;Buff: draw {0} extra card and gain +{1}% Crit at the start of each turn.;
+card rogue/r_knife;Throwing Knife;0;-1;Ae;knife;0;3,6,1;5,6,1;;tok+eth+kn;0;0;;;;0;Deal {0} damage (+{1}% Crit this turn) and gain {2} Combo Point. Vanishes at end of turn.;
+card rogue/r_evis;Eviscerate;1;-1;Ae;combo;0;14,15;19,15;combo2;;0;0;;;;0;Deal {0} damage with +{1}% Crit.;
+card rogue/r_fan;Quick Knives;1;-1;K;knife;0;2;3;;;0;0;;;;;Add {0} Throwing Knives to your hand.;
+card rogue/r_dodge;Evasion;1;-1;K;;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card rogue/r_stab;Sinister Stab;1;-1;Ae;combo;0;6,1;9,1;;;0;0;;;;0;Deal {0} damage and gain {1} Combo Point.;
+card rogue/r_aim;Deadly Precision;0;-1;K;;1;20,1;30,1;;;0;0;;;;;Gain +{0}% Crit this turn and {1} Combo Point.;
+card rogue/r_artery;Tendon Jab;1;-1;Ae;knife;1;6,1,1;9,2,1;;;0;0;;;;0;Deal {0} damage, apply {1} Vulnerable, and gain {2} Combo Point.;
+card rogue/r_caltrops;Caltrops;1;-1;K;knife;1;4,4;6,6;;;0;0;;;;1;Gain {0} Thorns and deal {1} damage to all enemies.;
+card rogue/r_flurryk;Blade Flurry;1;-1;A;knife;1;7;10;combo1;;0;0;;;;0;Deal {0} damage to all enemies.;
+card rogue/r_hidden;Sleeve Blades;1;-1;Ke;knife;1;2,1;3,1;;;0;0;;;;;Add {0} Throwing Knives to your hand (+{1} if enemy is Vulnerable or Poisoned).;
+card rogue/r_parryr;Riposting Dagger;1;-1;K;knife;1;6;9;;;0;0;;;;;Gain {0} Armor and add a Throwing Knife to your hand.;
+card rogue/r_puncture;Heartseeker;1;-1;Ae;combo;1;11,30;15,30;combo1;;0;0;;;;0;Deal {0} damage with +{1}% Crit.;
+card rogue/r_quick;Quick Draw;1;-1;K;knife;1;2,1;2,2;;;0;0;;;;;Add {0} Throwing Knives to your hand and draw {1} card.;
+card rogue/r_ricochet;Ricochet Blade;1;-1;Ae;knife;1;4,1;5,1;;;0;0;;;;0;Deal {0} damage to target and another random enemy. Gain {1} Combo Point.;
+card rogue/r_shivs;Shiv Volley;1;-1;A;knife;1;3,3,1;4,3,1;;;0;0;;;;0;Deal {0} damage to a random enemy {1} times. Gain {2} Combo Point.;
+card rogue/r_sinister;Twin Daggers;1;-1;Ae;knife;1;5;7;;;0;0;;;;0;Deal {0} damage and add a Throwing Knife to your hand.;
+card rogue/r_twist;Twist the Knife;1;-1;Ae;combo;1;13,1;17,2;combo2;;0;0;;;;0;Deal {0} damage and apply {1} Weak.;
+card rogue/r_ambidex;Ambidexterity;1;-1;K;knife;2;2,15;3,20;;;0;0;;;;;Add {0} Throwing Knives to your hand and gain +{1}% Crit this turn.;
+card rogue/r_between;Between the Eyes;1;-1;Ae;combo;2;13,30,1;17,35,2;combo2;;0;0;;;;0;Deal {0} damage (+{1}% Crit) and apply {2} Weak.;
+card rogue/r_crimsonv;Shrapnel Tempest;2;-1;A;knife;2;13,20;17,25;combo3;;0;0;;;;0;Deal {0} damage to all enemies (+{1}% Crit).;
+card rogue/r_cutthroat;Cutthroat;1;-1;Ae;shadow;2;8,25;11,30;;ret;0;0;;;;0;Deal {0} damage (+{1}% Crit). Retain.;
+card rogue/r_dance;Blade Dance;1;0;P;knife;2;1;1;;;0;0;r_dance;;;;Buff: at the start of your turn add {0} Throwing Knife to your hand.;
+card rogue/r_dispatch;Dispatch;1;-1;Ae;combo;2;17,20;22,20;combo3;;0;0;;;;0;Deal {0} damage (+{1}% Crit).;
+card rogue/r_juggler;Knife Juggler;1;-1;K;knife;2;3;4;;ret;0;0;;;;;Add {0} Throwing Knives to your hand. Retain.;
+card rogue/r_lacerate;Razor Volley;1;-1;A;knife;2;7,1;10,1;combo1;;0;0;;;;0;Deal {0} damage to all enemies and add {1} Throwing Knife to your hand.;
+card rogue/r_relentb;Relentless Blades;1;0;P;combo;2;3,1;3,1;;;0;0;r_relentb;;;;Buff: whenever you spend {0}+ Combo Points, gain {1} Energy (once per turn).;
+card rogue/r_slice;Slice and Dice;1;0;P;combo;2;2,8;2,8;;;0;0;r_slice;;;;Buff: your Attacks deal {0} more damage and have +{1}% Crit.;
+card rogue/r_steel;Storm of Steel;2;-1;Ae;knife;2;7,5;10,7;;;0;0;;;;0;Deal {0} damage plus {1} for each Knife thrown this turn.;
+card rogue/r_vital;Vital Strike;1;-1;Ae;combo;2;8,20,4,2;11,25,6,2;;;0;0;;;;0,2;Deal {0} damage (+{1}% Crit). If this Crits, deal +{2} bonus damage and gain {3} Combo Points.;
+card rogue/r_deathmark;Deathmark;2;-1;Ae;knife;3;16,2,30;22,2,30;combo3;;0;0;;;;0;Deal {0} damage plus {1} per Knife thrown this fight (up to {2}).;
+card rogue/r_grandfin;Coup de Grace;2;-1;Ae;combo;3;28,25;36,25;combo5;;0;0;;;;0;Deal {0} damage (+{1}% Crit).;
+card rogue/r_killing;Killing Spree;2;-1;A;combo;3;6,5,25;8,5,25;combo4;;0;0;;;;0;Deal {0} damage to a random enemy {1} times with +{2}% Crit.;
+card rogue/r_thousand;Thousand Cuts;2;1;P;knife;3;0,3;0,3;;;0;0;r_thousand;;;1;Buff: whenever you play a {0}-Energy card, deal {1} damage to a random enemy.;
+card rogue/r_brew;Deadly Brew;1;-1;Ke;poison;1;6,1;8,1;;;0;0;;;;;Apply {0} Poison and gain {1} Combo Point.;
+card rogue/r_coat;Venom Coating;1;-1;Ke;poison;1;2,3;2,5;;;0;0;;;;;Add {0} Throwing Knives to your hand and apply {1} Poison to an enemy.;
+card rogue/r_fangs;Twin Fangs;1;-1;Ae;poison;1;4,2;5,2;;;0;0;;;;0;Deal {0} damage twice. Each hit applies {1} Poison.;
+card rogue/r_garrote;Garrote;1;-1;Ae;poison;1;4,3,1,1;6,4,1,1;;;0;0;;;;0;Deal {0} damage, apply {1} Poison and {2} Vulnerable. Gain {3} Combo Point.;
+card rogue/r_leechv;Leeching Poison;1;-1;Ae;poison;1;7,4;10,4;combo1;hl;0;0;;;;0;Deal {0} damage. If the enemy is Poisoned, heal yourself for {1}.;
+card rogue/r_neuro;Neurotoxin;1;-1;Ke;poison;1;4,5;6,7;;;0;0;;;;;Apply {0} Poison and gain {1} Armor.;
+card rogue/r_pblade;Poisoned Blade;1;-1;Ae;poison;1;5,4,1;7,6,1;;;0;0;;;;0;Deal {0} damage, apply {1} Poison, and gain {2} Combo Point.;
+card rogue/r_spores;Choking Gas;1;-1;K;poison;1;3,1;4,2;;;0;0;;;;;Apply {0} Poison and {1} Weak to all enemies.;
+card rogue/r_vial;Vial Toss;1;-1;Ke;poison;1;5,1,1;7,2,1;;;0;0;;;;;Apply {0} Poison, {1} Weak, and gain {2} Combo Point.;
+card rogue/r_viperstrike;Viper Strike;1;-1;Ae;poison;1;5,3,1;8,5,1;combo1;;0;0;;;;0;Deal {0} damage, apply {1} Poison, and draw {2} card.;
+card rogue/r_wound;Venomous Wound;1;-1;Ae;poison;1;6,6;8,8;;;0;0;;;;0;Deal {0} damage, +{1} if the enemy is Poisoned.;
+card rogue/r_alchshield;Alchemist Shroud;1;-1;K;poison;2;7,3;10,3;;;0;0;;;;;Gain {0} Armor plus {1} per Poisoned enemy.;
+card rogue/r_cloud;Noxious Cloud;2;-1;K;poison;2;5,2;7,2;;;0;0;;;;;Apply {0} Poison to all enemies and gain {1} Combo Points.;
+card rogue/r_contagion;Vile Contagion;1;-1;Ke;poison;2;3;5;combo2;;0;0;;;;;Apply {0} Poison to an enemy, then copy its Poison to all other enemies.;
+card rogue/r_corrode;Corrosive Toxin;1;-1;Ke;poison;2;5,2;7,3;;;0;0;;;;;Remove an enemy's Armor, apply {0} Poison and {1} Vulnerable.;
+card rogue/r_envenom;Envenom;1;0;P;poison;2;2;2;;;0;0;r_envenom;;;;Buff: your Throwing Knives apply {0} Poison.;
+card rogue/r_envenomstrike;Envenomed Finisher;1;-1;Ae;poison;2;12,6;16,8;combo2;;0;0;;;;0;Deal {0} damage and apply {1} Poison.;
+card rogue/r_rupture;Venom Rupture;1;-1;Ae;poison;2;8;11;combo2;;0;0;;;;0;Deal {0} damage and trigger the enemy's Poison immediately.;
+card rogue/r_serpentk;Serpent Kiss;1;-1;Ae;poison;2;7,3;9,4;combo2;echo;0;0;;;;0;Deal {0} damage and apply {1} Poison. Echo.;
+card rogue/r_toxic;Toxic Edge;1;0;P;poison;2;3;3;;;0;0;r_toxic;;;;Buff: at the start of your turn apply {0} Poison to a random enemy.;
+card rogue/r_toxinburst;Toxin Detonation;2;-1;A;poison;2;7,5;10,5;combo2;;0;0;;;;0;Deal {0} damage to all enemies, +{1} to Poisoned enemies.;
+card rogue/r_assassinate;Kingsbane;2;-1;Ae;poison;3;18;24;combo4;;0;0;;;;0;Deal {0} damage plus twice the enemy's Poison.;
+card rogue/r_catalyst;Catalyst;1;-1;Ke;poison;3;;;combo2;x;0;0;;;;;Double an enemy's Poison. Exhaust.;Triple an enemy's Poison. Exhaust.
+card rogue/r_lethal;Master Poisoner;2;1;P;poison;3;2;2;;;0;0;r_lethal;;;;Buff: Poison you apply is increased by {0}.;
+card rogue/r_plagueb;Black Lotus Bomb;2;-1;K;poison;3;10,2;14,3;combo3;x;0;0;;;;;Apply {0} Poison and {1} Vulnerable to all enemies. Exhaust.;
+card rogue/r_backstab;Ambush Strike;0;-1;Ae;shadow;1;1,7,2;1,9,2;;;0;0;;ok;;1;Only as your {0}st card of the turn: deal {1} damage and gain {2} Combo Points.;
+card rogue/r_blur;Blur;1;-1;K;shadow;1;9,15;12,20;combo1;;0;0;;;;;Gain {0} Armor and +{1}% Crit this turn.;
+card rogue/r_cheap;Cheap Shot;1;-1;Ae;shadow;1;5,1,1;7,2,1;;;0;0;;;;0;Deal {0} damage, apply {1} Weak, and gain {2} Combo Point.;
+card rogue/r_expose;Expose Armor;1;-1;Ke;;1;2,1;3,1;;;0;0;;;;;Apply {0} Vulnerable and gain {1} Combo Point.;
+card rogue/r_feint;Feint;0;-1;K;;1;4;6;;;0;0;;;;;Gain {0} Armor.;
+card rogue/r_flashp;Flash Powder;1;-1;K;shadow;1;5,1;7,2;;;0;0;;;;;Gain {0} Armor and apply {1} Weak to all enemies.;
+card rogue/r_ghostly;Ghostly Slash;1;-1;Ae;shadow;1;6,5,1;8,7,1;;;0;0;;;;0;Deal {0} damage, gain {1} Armor, and gain {2} Combo Point.;
+card rogue/r_gouge;Gouge;1;-1;Ae;combo;1;6,1,1;8,2,2;combo1;;0;0;;;;0;Deal {0} damage, apply {1} Weak and {2} Vulnerable.;
+card rogue/r_pick;Mug;1;-1;Ae;;1;7,10,1;10,14,1;;x;0;0;;;;0;Deal {0} damage, steal {1} gold, and gain {2} Combo Point. Exhaust.;
+card rogue/r_shstrike;Shadowstrike;1;-1;Ae;shadow;1;12,5;16,7;combo2;;0;0;;;;0;Deal {0} damage (+{1} if the enemy is Weak or Vulnerable).;
+card rogue/r_sprint;Sprint;1;-1;K;;1;3;4;;x;0;0;;;;;Draw {0} cards. Exhaust.;
+card rogue/r_step;Shadowstep;0;-1;K;shadow;1;5,1;8,2;;x;0;0;;;;;Gain {0} Armor and draw {1} card. Exhaust.;
+card rogue/r_ambusher;From the Shadows;1;-1;Ae;shadow;2;8,30;10,30;;ret;0;0;;;;0;Deal {0} damage with +{1}% Crit. Retain.;
+card rogue/r_cloak;Cloak of Shadows;1;-1;K;shadow;2;13;18;;x;0;0;;;;;Cleanse debuffs from yourself and gain {0} Armor. Exhaust.;
+card rogue/r_echoblade;Phantom Twin;1;-1;K;shadow;2;1;2;combo2;;0;0;;;;;Your next Attack this turn has Echo. Draw {0} card.;
+card rogue/r_kidney;Kidney Shot;1;-1;Ae;combo;2;9,2;13,2;combo2;x;0;0;;;;0;Deal {0} damage and Stun the enemy (Elites & Bosses: {1} Weak). Exhaust.;
+card rogue/r_mark;Marked for Death;0;-1;Ke;shadow;2;2,3;3,4;;x;0;0;;;;;Apply {0} Vulnerable and gain {1} Combo Points. Exhaust.;
+card rogue/r_nightblade;Nightblade;2;-1;Ae;shadow;2;10;13;combo2;echo;0;0;;;;0;Deal {0} damage. Echo.;
+card rogue/r_opportunist;Opportunist;1;0;P;combo;2;1;1;;;0;0;r_opportunist;;;;Buff: whenever you Crit, draw {0} card (up to twice per turn).;
+card rogue/r_prep;Preparation;0;-1;K;shadow;2;1,2,1;1,2,2;;x;0;0;;;;;Gain {0} Energy, {1} Combo Points, and draw {2} card. Exhaust.;
+card rogue/r_shadowvial;Shadow Tincture;1;-1;K;shadow;2;6,2;9,3;;x+hl;0;0;;;;;Heal yourself for {0} and gain {1} Combo Points. Exhaust.;
+card rogue/r_shclone;Shadow Clone;2;1;P;shadow;2;0,3;0,3;;;0;0;r_shclone;;;;Buff: the first {0}-Energy card you play each turn grants {1} Armor.;
+card rogue/r_trick;Tricks of the Trade;1;-1;Ka;shadow;2;9,1;12,2;;;0;0;;;;;Give a hero {0} Armor and draw {1} card.;
+card rogue/r_crimsonc;Shadowmantle;1;0;P;shadow;3;2;2;;;0;0;r_crimsonc;;;;Buff: whenever you spend Combo Points, gain {0} Armor per Point spent.;
+card rogue/r_executioner;Silent Execution;2;-1;Ae;shadow;3;16;22;combo3;hl;0;0;;;;0;Deal {0} damage. Deals double damage if enemy is below half health.;
+card rogue/r_phantomf;Phantom Finale;2;-1;Ae;shadow;3;14;18;combo4;echo;0;0;;;;0;Deal {0} damage. Echo.;
+card rogue/r_shdance;Shadow Dance;2;1;P;shadow;3;3,1;3,1;;;0;0;r_shdance;;;0;Buff: your first non-Combo-spending Attack each turn deals +{0} Shadow damage and grants {1} extra Combo Point.;
+card rogue/r_smoke;Smoke Bomb;2;-1;K;shadow;3;14,2;18,3;combo2;;0;0;;;;;Gain {0} Armor and apply {1} Weak to all enemies.;
+card rogue/r_vanish;Vanish;2;-1;K;shadow;3;16,2,8;20,3,10;;x;0;0;;;;2;Gain {0} Armor, draw {1} cards, and your next Attack this turn deals +{2} damage. Exhaust.;
+card rogue/r_vendetta;Vendetta;2;-1;Ke;shadow;3;2,20,2;3,25,3;;x;0;0;;;;;Apply {0} Vulnerable, gain +{1}% Crit this turn, and gain {2} Combo Points. Exhaust.;
+card shaman/s_lash;Lava Lash;1;-1;Ae;fire;0;6,2,1;9,3,1;;;0;0;;;;0;Deal {0} damage and apply {1} Burn (+{2} Maelstrom from Passive).;
+card shaman/s_skin;Stone Skin;1;-1;K;earth;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card shaman/s_strike;Stormstrike;1;-1;Ae;;0;6,1;9,1;;;0;0;;;;0;Deal {0} damage (Passive: Attacks grant +{1} Maelstrom).;Deal 9 damage.
+card shaman/s_bolt;Lightning Bolt;1;-1;Se;nature;0;15;20;maelstrom3;;0;0;;;;0;Deal {0} damage.;
+card shaman/s_totem0;Searing Totem;1;-1;K;totem;0;3,4;3,6;;;0;0;;;;1;Summon a Searing Totem ({0} turns): deals {1} damage to a random enemy each turn.;
+card shaman/s_embers;Molten Earth;1;-1;S;fire;1;6,3;9,4;maelstrom2;;0;0;;;;0;Deal {0} damage and apply {1} Burn to all enemies.;
+card shaman/s_eshock;Earth Shock;1;-1;Se;earth;1;13,2;18,2;maelstrom3;;0;0;;;;0;Deal {0} damage and apply {1} Weak.;
+card shaman/s_fbrand;Frostbrand Strike;1;-1;Ae;frost;1;6,1;9,2;;;0;0;;;;0;Deal {0} damage and Chill for {1} turn.;
+card shaman/s_frostarmor;Frostplate;1;-1;K;frost;1;8;11;;;0;0;;;;;Gain {0} Armor. Attackers this round are Chilled.;
+card shaman/s_frshock;Frost Shock;1;-1;Se;frost;1;11,2;15,2;maelstrom2;;0;0;;;;0;Deal {0} damage and Chill for {1} turns.;
+card shaman/s_fshock;Flame Shock;1;-1;Se;fire;1;8,6;11,8;maelstrom2;;0;0;;;;0;Deal {0} damage and apply {1} Burn.;
+card shaman/s_ftongue;Flametongue Strike;1;-1;Ae;fire;1;5,3;7,5;;;0;0;;;;0;Deal {0} damage and apply {1} Burn.;
+card shaman/s_glacier;Icefury;1;-1;Se;frost;1;10,25;14,25;maelstrom2;;0;0;;;;0;Deal {0} damage (+{1}% Crit if enemy is Chilled or Burning).;
+card shaman/s_magmaslash;Magma Cleave;1;-1;A;fire;1;4,2;6,3;;;0;0;;;;0;Deal {0} damage and apply {1} Burn to all enemies.;
+card shaman/s_rbiter;Rockbiter Strike;1;-1;Ae;earth;1;5,5;7,7;;;0;0;;;;0;Deal {0} damage and gain {1} Armor.;
+card shaman/s_ashfall;Volcanic Surge;1;-1;S;fire;2;8,4;11,6;maelstrom3;ret;0;0;;;;0;Deal {0} damage and apply {1} Burn to all enemies. Retain.;
+card shaman/s_capacitor;Elemental Capacitor;1;-1;K;earth;2;14;18;maelstrom2;;0;0;;;;;Gain {0} Armor.;
+card shaman/s_dualstrike;Elemental Twinblade;2;-1;Ae;fire;2;7,1,3,2,2;10,1,4,2,2;;;0;0;;;;0;Deal {0} damage twice: {1}st hit applies {2} Burn, {3}nd hit Chills {4} turns.;
+card shaman/s_equil;Elemental Equilibrium;1;0;P;fire;2;2,1;2,1;;;0;0;s_equil;;;;Buff: playing Fire and Frost in the same turn grants {0} Maelstrom and {1} Focus.;
+card shaman/s_firenova;Fire Nova;1;-1;S;fire;2;5;8;maelstrom3;;0;0;;;;0;Trigger Burn immediately on all Burning enemies, then deal {0} damage to all.;
+card shaman/s_hailstorm;Hailstorm;2;-1;S;frost;2;8,2,6;11,2,9;maelstrom3;;0;0;;;;0;Deal {0} damage to all enemies, Chill {1} turns, and gain {2} Armor.;
+card shaman/s_hoarfrost;Hoarfrost Axe;1;-1;Ae;frost;2;8,6;11,9;;;0;0;;;;0;Deal {0} damage. Gain {1} Armor if the enemy is Chilled.;
+card shaman/s_lava;Lava Burst;2;-1;Se;fire;2;20,6;26,8;maelstrom4;;0;0;;;;0;Deal {0} damage and apply {1} Burn. Guaranteed Crit if enemy is Burning.;
+card shaman/s_quake;Earthquake;2;-1;S;earth;2;12,2;16,2;maelstrom4;;0;0;;;;0;Deal {0} damage and apply {1} Weak to all enemies.;
+card shaman/s_steam;Scalding Steam;1;-1;Se;fire;2;11;15;maelstrom2;;0;0;;;;0;Deal {0} damage. If enemy has both Burn and Chill, deal double damage.;
+card shaman/s_frostfire_sh;Cinderfrost;2;1;P;fire;3;2,3;2,3;;;0;0;s_frostfire_sh;;;;Buff: your Fire cards apply +{0} Burn and your Frost cards grant {1} Armor.;
+card shaman/s_glaciersh;Glacial Shatter;2;-1;S;frost;3;14;19;maelstrom4;;0;0;;;;0;Deal {0} damage to all enemies. Guaranteed Crit against Chilled enemies.;
+card shaman/s_obsidian;Obsidian Bulwark;2;-1;K;earth;3;18,6;24,8;maelstrom3;;0;0;;;;;Gain {0} Armor and {1} Thorns.;
+card shaman/s_primordial;Primordial Wave;1;-1;Se;fire;3;6,2;8,2;maelstrom3;x;0;0;;;;;Apply {0} Burn, Chill {1} turns, and your next Fire/Frost Spell has Echo. Exhaust.;
+card shaman/s_sundering;Sundering Earth;2;-1;A;earth;3;16,2;22,3;maelstrom4;;0;0;;;;0;Deal {0} damage to all enemies and apply {1} Vulnerable.;
+card shaman/s_volcano;Eruption;2;-1;Se;fire;3;24,10,20;32,14,20;maelstrom5;;0;0;;;;0;Deal {0} damage and apply {1} Burn. +{2}% Crit.;
+card shaman/s_arcbolt;Static Shock;1;-1;Se;nature;1;8,1;11,1;maelstrom1;;0;0;;;;0;Deal {0} damage and draw {1} card.;
+card shaman/s_bringer;Stormbringer;1;-1;Se;nature;1;14;18;maelstrom2;;0;0;;;;0;Deal {0} damage.;
+card shaman/s_chain;Chain Lightning;1;-1;S;nature;1;9;13;maelstrom3;;0;0;;;;0;Deal {0} damage to all enemies.;
+card shaman/s_crash;Crash Lightning;1;-1;A;nature;1;5,1;8,1;;;0;0;;;;0;Deal {0} damage to all enemies (+{1} Maelstrom).;
+card shaman/s_guidance;Ancestral Guidance;1;-1;K;earth;1;2;3;;;0;0;;;;;Draw {0} cards.;
+card shaman/s_purge;Purge;1;0;Ke;nature;1;1;1;;;0;0;;;;;Remove an enemy's Strength and Armor. Gain {0} Maelstrom.;
+card shaman/s_sparkaxe;Crackling Cleave;1;-1;Ae;nature;1;7,1;10,1;;;0;0;;;;0;Deal {0} damage. Gain {1} extra Maelstrom if you have a Totem.;
+card shaman/s_tempest;Tempest Strike;2;-1;Ae;;1;6,1;8,1;;;0;0;;;;0;Deal {0} damage twice and gain {1} extra Maelstrom.;
+card shaman/s_tfocus;Thunder Focus;1;-1;K;nature;1;3,1;4,1;;;0;0;;;;;Gain {0} Maelstrom and {1} Focus.;
+card shaman/s_thunderstrike;Thunderclap Axe;1;-1;Se;nature;1;13,20;17,25;maelstrom2;;0;0;;;;0;Deal {0} damage (+{1}% Crit).;
+card shaman/s_doom;Doom Winds;1;-1;Ae;;2;6,1,2;9,2,3;;;0;0;;;;0;Deal {0} damage and gain {1} extra Maelstrom ({2} total).;
+card shaman/s_eye;Eye of the Storm;1;-1;K;nature;2;11,2;15,2;maelstrom2;;0;0;;;;;Gain {0} Armor and {1} Focus.;
+card shaman/s_forked;Forked Lightning;1;-1;Se;nature;2;8,25,6;11,25,8;maelstrom3;;0;0;;;;0;Deal {0} damage (+{1}% Crit) to target and {2} to all other enemies.;
+card shaman/s_lshield;Lightning Shield;1;0;P;nature;2;4,1;4,1;;;0;0;s_lshield;;;0;Buff: when an enemy attacks you, it takes {0} damage and you gain {1} Maelstrom.;
+card shaman/s_mastery;Elemental Mastery;1;0;P;nature;2;2;2;;;0;0;s_mastery;;;;Buff: your Spells deal {0} more damage.;
+card shaman/s_mweapon;Maelstrom Weapon;1;0;P;nature;2;1;1;;;0;0;s_mweapon;;;;Buff: each Attack you play grants {0} extra Maelstrom.;
+card shaman/s_primal;Primal Strike;2;-1;Ae;;2;20,2;26,2;maelstrom3;;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable.;
+card shaman/s_slash;Stormlash;1;-1;Ae;nature;2;5,3;6,5;;;0;0;;;;0,1;Deal {0} damage. Lightning arcs {1} damage to another enemy.;
+card shaman/s_stormkeeper;Stormkeeper;1;-1;K;nature;2;1;2;maelstrom2;;0;0;;;;;Your next Lightning Spell this turn has Echo. Draw {0} card.;
+card shaman/s_tide;Mana Tide;1;-1;K;nature;2;2,3;2,5;;x;0;0;;;;;Gain {0} Energy and {1} Maelstrom. Exhaust.;
+card shaman/s_tstorm;Thunderstorm;2;-1;S;nature;2;6,5;8,5;maelstrom4;;0;0;;;;0;Deal {0} damage to a random enemy {1} times.;
+card shaman/s_unleash;Windfury Strike;1;-1;Ae;;2;5;7;;echo;0;0;;;;0;Deal {0} damage and gain 1 Maelstrom. Echo.;
+card shaman/s_ascend;Ascendance;3;2;P;nature;3;1,2;1,2;;;0;0;s_ascend;;;1;Buff: Attacks give +{0} Maelstrom and Spells deal +{1} damage.;
+card shaman/s_blast;Elemental Blast;2;-1;Se;nature;3;28,25,2,2;36,25,2,2;maelstrom5;;0;0;;;;0;Deal {0} damage (+{1}% Crit). Gain {2} Strength and {3} Focus.;
+card shaman/s_cataclysm;Cataclysm;3;-1;S;nature;3;24,2;32,2;maelstrom5;;0;0;;;;0;Deal {0} damage to all enemies and apply {1} Vulnerable.;
+card shaman/s_feral;Feral Spirits;2;1;P;earth;3;5,1;5,1;;;0;0;s_feral;;;0;Buff: at start of turn deal {0} damage to a random enemy and gain {1} Maelstrom.;
+card shaman/s_overload;Overload;2;1;P;nature;3;3,7;3,7;;;0;0;s_overload;;;1;Buff: whenever you spend {0}+ Maelstrom on a Lightning Spell, arc {1} damage to a random enemy.;
+card shaman/s_sunderbolt;Skyfall;2;-1;Se;nature;3;20,2;26,2;maelstrom4;x;0;0;;;;0;Deal {0} damage and Stun the enemy (Elites & Bosses: {1} Weak). Exhaust.;
+card shaman/s_carve;Carve Runewood;1;-1;K;totem;1;1,5,1;2,7,1;;;0;0;;;;;Extend all your active Totems by {0} turn, gain {1} Armor, and gain {2} Maelstrom.;
+card shaman/s_eliving;Earthliving Strike;1;-1;Ae;earth;1;5,4;7,6;;hl;0;0;;;;0;Deal {0} damage and heal the most wounded hero for {1}.;
+card shaman/s_spiritdraw;Spirit Sight;1;-1;K;totem;1;1,1,3;2,1,4;;;0;0;;;;;Draw {0} card, plus {1} for each active Totem (up to {2}).;
+card shaman/s_surge;Healing Surge;1;-1;Ka;earth;1;7,1;10,2;;hl;0;0;;;;;Heal a hero for {0} and gain {1} Maelstrom.;
+card shaman/s_tfrost;Frostbind Totem;1;-1;K;totem;1;3,1;4,2;;;0;0;;;;;Summon a Frostbind Totem ({0} turns): Chills a random enemy for {1} turn each round.;
+card shaman/s_theal;Healing Stream Totem;1;-1;K;totem;1;3,4;3,6;;hl;0;0;;;;;Summon a Healing Stream Totem ({0} turns): heals the most wounded hero for {1} each turn.;
+card shaman/s_tstone;Stoneclaw Totem;1;-1;K;totem;1;3,5;3,7;;;0;0;;;;;Summon a Stoneclaw Totem ({0} turns): gives you {1} Armor at end of turn.;
+card shaman/s_tstorm_t;Storm Totem;1;-1;K;totem;1;3,2;4,2;;;0;0;;;;;Summon a Storm Totem ({0} turns): gives you {1} Maelstrom at end of turn.;
+card shaman/s_tstrike;Totemic Smash;1;-1;Ae;totem;1;6,4;9,5;;;0;0;;;;0;Deal {0} damage plus {1} for each active Totem you have.;
+card shaman/s_tward;Earthen Shield;1;-1;Ka;earth;1;8,2;11,3;;;0;0;;;;;Give a hero {0} Armor and {1} Renew.;
+card shaman/s_ancestral;Ancestral Protection;1;-1;Ka;earth;2;13,5;17,7;maelstrom2;hl;0;0;;;;;Give a hero {0} Armor and heal them for {1}.;
+card shaman/s_cleanse_s;Purify Spirit;1;-1;Ka;earth;2;5,1;8,2;;hl;0;0;;;;;Cleanse debuffs from a hero, heal them for {0}, and gain {1} Maelstrom.;
+card shaman/s_pulse;Totemic Pulse;1;0;K;totem;2;;;maelstrom2;;0;0;;ok;;;Trigger all your active Totems immediately.;
+card shaman/s_recall;Totemic Recall;1;-1;K;totem;2;3,1;4,1;;x;0;0;;ok;;;Dismiss all your Totems. Gain {0} Maelstrom and {1} Energy per Totem recalled. Exhaust.;
+card shaman/s_riptide;Riptide;1;-1;Ka;earth;2;6,3;9,4;maelstrom2;hl;0;0;;;;;Heal a hero for {0} and give them {1} Renew.;
+card shaman/s_shattert;Shatter Totem;1;-1;Ae;totem;2;14,2;19,2;;;0;0;;ok;;0;Destroy your oldest Totem to deal {0} damage and apply {1} Vulnerable.;
+card shaman/s_spiritguard;Spirit Guard;1;-1;K;totem;2;5,4;7,5;;;0;0;;;;;Gain {0} Armor plus {1} for each active Totem.;
+card shaman/s_tcap;Capacitor Totem;1;-1;K;totem;2;2,7,1;3,9,1;maelstrom2;;0;0;;;;1;Summon a Capacitor Totem ({0} turns): deals {1} damage and {2} Weak to all enemies each turn.;
+card shaman/s_tmagma;Magma Totem;2;-1;K;totem;2;3,4,2;3,6,3;maelstrom2;;0;0;;;;1;Summon a Magma Totem ({0} turns): deals {1} damage and {2} Burn to all enemies each turn.;
+card shaman/s_tmastery;Totem Mastery;1;0;P;totem;2;2,3;2,3;;;0;0;s_tmastery;;;;Buff: whenever you summon a Totem, gain {0} Maelstrom and {1} Armor.;
+card shaman/s_totemicward;Grounding Totem;1;-1;K;totem;2;5,2,5,1;7,3,6,1;;;0;0;;;;;Gain {0} Armor and summon a Grounding Totem ({1} turns: grants you {2} Armor & {3} Maelstrom each turn).;
+card shaman/s_tresonance;Resonant Wood;2;1;P;totem;2;3,2;3,2;;;0;0;s_tresonance;;;0;Buff: your Totems deal +{0} damage and heal +{1} more.;
+card shaman/s_cloudburst;Cloudburst Totem;2;-1;K;totem;3;3,2,6;4,2,8;maelstrom3;hl;0;0;;;;;Summon a Cloudburst Totem ({0} turns): heals the {1} most wounded heroes for {2} each turn.;
+card shaman/s_fireelem;Fire Elemental Totem;2;-1;K;totem;3;3,10,4;4,14,5;maelstrom4;;0;0;;;;1;Summon a Fire Elemental Totem ({0} turns): deals {1} damage & {2} Burn to a random foe each turn.;
+card shaman/s_link;Spirit Link;2;-1;Ka;earth;3;16,12;22,16;maelstrom2;x+hl;0;0;;;;;Give a hero {0} Armor and heal them for {1}. Exhaust.;
+card shaman/s_overcharge_t;Totemic Overcharge;2;1;K;totem;3;;;maelstrom3;x;0;0;;ok;;;Trigger all your active Totems twice. Exhaust.;
+card shaman/s_reincarn;Ancestral Vigor;2;-1;Ka;earth;3;10;18;maelstrom3;x;0;0;;;;;Give a hero Guardian Spirit (prevents falling once, staying at {0} HP). Exhaust.;Give a hero Guardian Spirit (staying at 18 HP). Exhaust.
+card shaman/s_tcall;Call of the Elements;2;-1;K;totem;3;2;3;maelstrom3;x;0;0;;;;;Summon a Searing, Storm, and Stoneclaw Totem ({0} turns each). Exhaust.;
+card shaman/s_tidal;Tidal Wave;2;-1;S;earth;3;12,8;16,12;maelstrom4;hl;0;0;;;;0;Deal {0} damage to all enemies and heal yourself for {1}.;
+card cleric/c_flip;Embrace the Shadow;1;-1;K;holy;0;3,1;3,2;;ret+inn+stay;0;0;;ok;You can only embrace the Shadow once a turn.;;INNATE, RETAIN. Once per turn: gain {0} Insanity and draw {1} card.;
+card cleric/c_flip$s;Return to the Light;1;-1;K;shadow;0;1,4;1,5;;ret+inn+stay;0;0;;ok;Only in Voidform, and you need at least 1 Faith.;;Voidform only. Spend all your Faith (at least {0}): leave Voidform without being drained and heal yourself {1} per Faith.;
+card cleric/c_mend;Mend;1;-1;Sa;holy;0;7,1;10,1;;hl;0;0;;;;;Heal a hero for {0} and gain {1} Faith.;
+card cleric/c_mend$s;Mind Flay;1;-1;Se;shadow;0;7,1,2;10,1,3;;hl;0;0;;;;0;Deal {0} Shadow dmg, gain {1} Insanity, and heal the most wounded hero for {2}.;
+card cleric/c_renew;Renew;1;-1;Sa;holy;0;3,1;4,1;;;0;0;;;;;Give a hero {0} Renew and gain {1} Faith.;
+card cleric/c_renew$s;Shadow Word: Pain;1;-1;Se;shadow;0;4,1;6,1;;;0;0;;;;;Apply {0} Shadow Pain and gain {1} Insanity.;
+card cleric/c_smite;Smite;1;-1;Se;holy;0;6,1;9,1;;;0;0;;;;0;Deal {0} Holy damage and gain {1} Faith.;
+card cleric/c_smite$s;Mind Spike;1;-1;Se;shadow;0;8,1;11,1;;;0;0;;;;0;Deal {0} Shadow damage and gain {1} Insanity.;
+card cleric/c_word;Power Word: Shield;1;-1;Ka;holy;0;6,1;9,1;;;0;0;;;;;Give a hero {0} Armor and gain {1} Faith.;
+card cleric/c_word$s;Shadow Ward;1;-1;K;shadow;0;5,4,1;8,6,1;;;0;0;;;;1;Gain {0} Armor, deal {1} Shadow dmg to a random foe, and gain {2} Insanity.;
+card cleric/c_bolt;Penance Bolt;1;-1;Se;holy;1;6,3,1;9,4,1;;hl;0;0;;;;0;Deal {0} Holy dmg, heal most wounded ally {1}, and gain {2} Faith.;
+card cleric/c_bolt$s;Dark Penance;1;-1;Se;shadow;1;8,2,1;12,3,1;;hl;0;0;;;;0;Deal {0} Shadow dmg, heal most wounded ally {1}, and gain {2} Insanity.;
+card cleric/c_confess;Confession;1;-1;Se;holy;1;5,1,1;8,2,1;;;0;0;;;;0;Deal {0} Holy dmg, apply {1} Vulnerable, and gain {2} Faith.;
+card cleric/c_confess$s;Guilt Trip;1;-1;Se;shadow;1;7,1,1;10,2,1;;;0;0;;;;0;Deal {0} Shadow dmg, apply {1} Weak, and gain {2} Insanity.;
+card cleric/c_fortitude;Power Word: Fortitude;1;-1;Ka;holy;1;8,2,1;12,3,1;;;0;0;;;;;Give one hero {0} Armor, {1} Renew, and gain {2} Faith.;
+card cleric/c_fortitude$s;Dark Fortitude;1;-1;K;shadow;1;8,2,1;12,3,1;;;0;0;;;;;Gain {0} Armor, {1} Focus, and gain {2} Insanity.;
+card cleric/c_nova;Holy Nova;2;-1;S;holy;1;6,5;9,7;faith1;hl;0;0;;;;0;Deal {0} dmg to all foes and heal yourself {1}.;
+card cleric/c_nova$s;Void Nova;2;-1;S;shadow;1;10;14;insanity1;;0;0;;;;0;Deal {0} Shadow dmg to all foes.;
+card cleric/c_scry_c;Prophecy;1;-1;K;holy;1;3,2;4,2;;;0;0;;;;;Scry {0} and gain {1} Faith.;
+card cleric/c_scry_c$s;Omen of Doom;0;-1;K;shadow;1;2,1;3,1;;;0;0;;;;;Scry {0} and gain {1} Insanity.;
+card cleric/c_shieldword;Luminous Ward;1;-1;Ka;holy;1;6,1,1;9,1,1;;;0;0;;;;;Give a hero {0} Armor, draw {1} card, and gain {2} Faith.;
+card cleric/c_shieldword$s;Umbral Veil;1;-1;K;shadow;1;6,15,1,1;9,15,1,1;;;0;0;;;;;Gain {0} Armor, +{1}% Crit this turn, draw {2} card, and gain {3} Insanity.;
+card cleric/c_smiteecho;Twin Smite;1;-1;Se;holy;1;5;7;faith1;echo;0;0;;;;0;Deal {0} Holy dmg. Echo.;
+card cleric/c_smiteecho$s;Twin Mind Spike;1;-1;Se;shadow;1;7;9;insanity1;echo;0;0;;;;0;Deal {0} Shadow dmg. Echo.;
+card cleric/c_solace;Power Word: Solace;1;-1;Se;holy;1;7,2,1;10,3,1;;;0;0;;;;0;Deal {0} Holy dmg, Scry {1}, and gain {2} Faith.;
+card cleric/c_solace$s;Mindbender;1;-1;Se;shadow;1;8,2,1;11,3,1;;;0;0;;;;0;Deal {0} Shadow dmg, Scry {1}, and gain {2} Insanity.;
+card cleric/c_absolution;Absolution;1;-1;Ka;holy;2;6,2;9,2;;hl;0;0;;;;;Cleanse debuffs from a hero, heal {0}, and gain {1} Faith.;
+card cleric/c_absolution$s;Condemnation;1;-1;Se;shadow;2;8,2;11,2;;;0;0;;;;0;Deal {0} Shadow dmg, remove enemy Armor, and gain {1} Insanity.;
+card cleric/c_atone;Atonement;2;-1;S;holy;2;10,6;14,9;faith2;hl;0;0;;;;0;Deal {0} Holy dmg to all foes and heal most wounded ally {1}.;
+card cleric/c_atone$s;Dark Atonement;2;-1;S;shadow;2;13,3;17,4;insanity2;hl;0;0;;;;0;Deal {0} Shadow dmg to all foes and heal most wounded ally {1}.;
+card cleric/c_contrition;Contrition;1;0;P;holy;2;2;2;;;0;0;c_contrition;;;;Buff: your Armor-granting Skills also heal the target for {0}.;
+card cleric/c_contrition$s;Masochism;1;0;P;shadow;2;12;12;;;0;0;c_contrition_s;;;;Buff: your Shadow Spells have +{0}% Crit.;
+card cleric/c_painsup;Pain Suppression;1;-1;Ka;holy;2;10,2;14,2;faith2;;0;0;;;;;Give a hero {0} Armor and {1} Ward.;
+card cleric/c_painsup$s;Dread Suppression;1;-1;Ke;shadow;2;3,10;4,14;insanity2;;0;0;;;;1;Apply {0} Weak and deal {1} Shadow dmg.;
+card cleric/c_penance;Penance;2;-1;Se;holy;2;5,3,4;7,3,6;faith1;hl;0;0;;;;0;Deal {0} Holy dmg {1} times; heal most wounded ally {2}.;
+card cleric/c_penance$s;Dark Reprimand;2;-1;Se;shadow;2;6,3;8,3;insanity1;;0;0;;;;0;Deal {0} Shadow dmg {1} times.;
+card cleric/c_radiance;Radiance;1;0;P;holy;2;4;4;;;0;0;c_radiance;;;0;Buff: whenever you play a healing card, deal {0} dmg to a random foe.;
+card cleric/c_radiance$s;Dark Radiance;1;0;P;shadow;2;1;1;;;0;0;c_radiance_s;;;;Buff: whenever you play a Shadow Spell, heal most wounded ally {0}.;
+card cleric/c_rapture;Rapture;1;-1;Ka;holy;2;14,1;19,2;faith2;;0;0;;;;;Give a hero {0} Armor and draw {1} card(s).;
+card cleric/c_rapture$s;Void Rapture;1;-1;K;shadow;2;1;2;insanity2;;0;0;;;;;Your next Shadow Spell has Echo. Draw {0} card(s).;
+card cleric/c_schism;Schism;1;-1;Se;holy;2;9,2;13,3;faith1;;0;0;;;;0;Deal {0} Holy dmg and apply {1} Vulnerable.;
+card cleric/c_schism$s;Shattered Mind;1;-1;Se;shadow;2;11,2;15,3;insanity1;;0;0;;;;0;Deal {0} Shadow dmg and apply {1} Vulnerable.;
+card cleric/c_archangel;Archangel;2;-1;K;holy;3;3,10;4,14;faith3;x;0;0;;;;;Gain {0} Focus, {1} Armor, and next Spell has Echo. Exhaust.;
+card cleric/c_archangel$s;Dark Archangel;2;-1;K;shadow;3;3,30;4,30;insanity3;x;0;0;;;;;Gain {0} Focus, +{1}% Crit, and next Spell has Echo. Exhaust.;
+card cleric/c_eclipse;Solar Eclipse;1;-1;Se;holy;3;14,8;19,11;faith2;hl;0;0;;;;0;Deal {0} Holy dmg, heal most wounded ally {1}, and lose 2 Insanity.;
+card cleric/c_eclipse$s;Lunar Eclipse;1;-1;Se;shadow;3;14,25,3;18,25,4;insanity2;hl;0;0;;;;0;Deal {0} Shadow dmg (+{1}% Crit) and heal yourself {2}.;
+card cleric/c_evangelism;Evangelism;2;-1;Sa;holy;3;14,1,2;19,1,2;faith2;hl;0;0;;;;;Heal a hero for {0}, give {1} Ward, and draw {2} cards.;
+card cleric/c_evangelism$s;Heresy;2;-1;Se;shadow;3;22,25,2;29,25,2;insanity2;;0;0;;;;0;Deal {0} Shadow dmg (+{1}% Crit) and draw {2} cards.;
+card cleric/c_infusion;Power Infusion;1;-1;Ka;holy;3;1,2;1,3;faith2;x;0;0;;;;;Give one hero +{0} Energy and they draw {1} cards. Exhaust.;
+card cleric/c_infusion$s;Dark Infusion;1;-1;K;shadow;3;2,2;2,3;insanity2;x;0;0;;;;;Gain +{0} Energy and draw {1} cards. Exhaust.;
+card cleric/c_luminous;Luminous Barrier;2;-1;Ka;holy;3;22,1;30,1;faith3;ret;0;0;;;;;Give a hero {0} Armor and {1} Ward. Retain.;
+card cleric/c_luminous$s;Event Horizon;2;-1;S;shadow;3;16,25;22,25;insanity3;ret;0;0;;;;0;Deal {0} Shadow dmg to all foes (+{1}% Crit). Retain.;
+card cleric/c_twilight;Twilight Equilibrium;2;1;P;holy;3;8,2;8,2;;;0;0;c_twilight;;;;Buff: entering or leaving Voidform grants {0} Armor and {1} Focus.;
+card cleric/c_twilight$s;Twilight Equilibrium;2;1;P;shadow;3;8,2;8,2;;;0;0;c_twilight_s;;;;Buff: entering or leaving Voidform grants {0} Armor and {1} Focus.;
+card cleric/c_barrier;Divine Barrier;2;-1;Ka;holy;1;14,1;19,1;faith1;;0;0;;;;;Give a hero {0} Armor and {1} Ward.;
+card cleric/c_barrier$s;Void Shell;2;-1;K;shadow;1;10,8;14,11;insanity1;;0;0;;;;1;Gain {0} Armor and deal {1} Shadow dmg to all foes.;
+card cleric/c_binding;Binding Heal;1;-1;Sa;holy;1;7;10;faith1;hl;0;0;;;;;Heal a hero and yourself for {0}.;
+card cleric/c_binding$s;Vampiric Link;1;-1;Se;shadow;1;10,3;14,4;insanity1;hl;0;0;;;;0;Deal {0} Shadow dmg and heal yourself for {1}.;
+card cleric/c_desperate;Desperate Prayer;1;-1;S;holy;1;9,1;13,1;;x+hl;0;0;;;;;Heal yourself for {0} and gain {1} Faith. Exhaust.;
+card cleric/c_desperate$s;Shadow Word: Death;0;-1;Se;shadow;1;4,50,4;6,50,6;;x;0;0;;;;0;Deal {0} Shadow dmg, +{2} more if the foe is below half health. Exhaust.;
+card cleric/c_flash;Flash Heal;1;-1;Sa;holy;1;6,1;9,1;;hl;0;0;;;;;Heal a hero for {0} and gain {1} Faith.;
+card cleric/c_flash$s;Mind Lash;0;-1;Se;shadow;1;4,1;6,1;;;0;0;;;;0;Deal {0} Shadow dmg and gain {1} Insanity.;
+card cleric/c_greater;Greater Heal;2;-1;Sa;holy;1;16;22;faith1;hl;0;0;;;;;Heal a hero for {0}.;
+card cleric/c_greater$s;Void Bolt;2;-1;Se;shadow;1;17;23;insanity1;;0;0;;;;0;Deal {0} Shadow dmg.;
+card cleric/c_meditate;Meditation;1;-1;K;holy;1;2,1;3,1;;;0;0;;;;;Draw {0} cards and gain {1} Faith.;
+card cleric/c_meditate$s;Dark Visions;1;-1;K;shadow;1;2,1;3,1;;;0;0;;;;;Draw {0} cards and gain {1} Insanity.;
+card cleric/c_pom;Prayer of Mending;2;-1;S;holy;1;2,8;2,11;faith1;hl;0;0;;;;;Heal the {0} most wounded heroes for {1}.;
+card cleric/c_pom$s;Mind Sear;1;-1;S;shadow;1;7;10;insanity1;;0;0;;;;0;Deal {0} Shadow dmg to all enemies.;
+card cleric/c_prayerbead;Beads of Light;1;-1;Ka;holy;1;5,4,1;8,6,1;;hl;0;0;;;;;Heal a hero for {0}, give {1} Armor, and gain {2} Faith.;
+card cleric/c_prayerbead$s;Beads of Agony;1;-1;Se;shadow;1;6,3,1;9,4,1;;;0;0;;;;0;Deal {0} Shadow dmg, apply {1} Shadow Pain, and gain {2} Insanity.;
+card cleric/c_purify;Purify;1;-1;Ka;holy;1;5,2;8,2;;;0;0;;;;;Cleanse debuffs from a hero and give {0} Armor. Spend up to {1} Faith: lose 2 Insanity for each.;
+card cleric/c_purify$s;Dispel Essence;1;-1;Ke;shadow;1;1,1;2,1;;;0;0;;;;;Remove enemy Armor, apply {0} Vulnerable, +{1} Insanity.;
+card cleric/c_sanctify;Sanctify;1;-1;Ka;holy;1;7;10;;ret;0;0;;;;;Give a hero {0} Armor. Retain.;
+card cleric/c_sanctify$s;Dread Whisper;1;-1;Ke;shadow;1;2,3;3,5;;ret;0;0;;;;;Apply {0} Weak and {1} Shadow Pain. Retain.;
+card cleric/c_soothe;Soothing Light;1;-1;Sa;holy;1;5,1,1;8,1,1;;hl;0;0;;;;;Heal a hero for {0}, draw {1} card, and gain {2} Faith.;
+card cleric/c_soothe$s;Mind Siphon;1;-1;Se;shadow;1;6,1,1;9,1,1;;;0;0;;;;0;Deal {0} Shadow dmg, draw {1} card, and gain {2} Insanity.;
+card cleric/c_wardgrace;Ward of Grace;1;-1;Ka;holy;1;5,1,1;8,1,1;;;0;0;;;;;Give a hero {0} Armor and {1} Ward. +{2} Faith.;
+card cleric/c_wardgrace$s;Dark Aegis;1;-1;K;shadow;1;6,1,1;9,1,1;;;0;0;;;;;Gain {0} Armor, {1} Ward, and +{2} Insanity.;
+card cleric/c_aegis;Divine Aegis;1;0;P;holy;2;2;2;;;0;0;c_aegis;;;;Buff: whenever you heal a hero, they gain {0} Armor.;
+card cleric/c_aegis$s;Psychic Armor;1;0;P;shadow;2;2;2;;;0;0;c_aegis_s;;;;Buff: whenever you play a Shadow Spell, gain {0} Armor.;
+card cleric/c_benediction;Benediction;1;-1;Ka;holy;2;8,1,2;11,1,3;faith1;ret;0;0;;;;;Give a hero {0} Armor, {1} Ward, and {2} Renew. Retain.;
+card cleric/c_benediction$s;Malediction Veil;1;-1;Se;shadow;2;11,2;15,3;insanity1;ret;0;0;;;;0;Deal {0} Shadow dmg and apply {1} Vulnerable. Retain.;
+card cleric/c_blessed;Blessed Recovery;1;-1;Sa;holy;2;11,1;15,1;faith2;hl;0;0;;;;;Heal a hero for {0} and draw {1} card.;
+card cleric/c_blessed$s;Siphoning Void;1;-1;Se;shadow;2;14,3,1;18,4,1;insanity2;hl;0;0;;;;0;Deal {0} Shadow dmg, heal most wounded ally {1}, draw {2}.;
+card cleric/c_bulwark;Barrier of Light;2;-1;Ka;holy;2;16,3;22,4;faith2;;0;0;;;;;Give a hero {0} Armor and {1} Renew.;
+card cleric/c_bulwark$s;Abyssal Fortress;2;-1;K;shadow;2;14,4;19,6;insanity2;;0;0;;;;;Gain {0} Armor and apply {1} Shadow Pain to all foes.;
+card cleric/c_circle;Circle of Healing;3;-1;S;holy;2;3,8;3,11;faith2;hl;0;0;;;;;Heal the {0} most wounded heroes for {1}.;
+card cleric/c_circle$s;Shadow Crash;2;-1;S;shadow;2;7,3;9,3;insanity2;;0;0;;;;0;Deal {0} Shadow dmg to a random foe {1} times.;
+card cleric/c_hymn;Hymn of Hope;2;-1;S;holy;2;2,4;2,6;faith2;;0;0;;;;;Give the {0} most wounded heroes {1} Renew.;
+card cleric/c_hymn$s;Shadow Plague;2;-1;S;shadow;2;5;7;insanity2;;0;0;;;;;Apply {0} Shadow Pain to all enemies.;
+card cleric/c_leapfaith;Leap of Faith;1;-1;Ka;holy;2;8,1;12,1;faith1;;0;0;;;;;Give a hero {0} Armor, {1} Ward, and cleanse debuffs.;
+card cleric/c_leapfaith$s;Void Shift;1;-1;Ke;shadow;2;12,2;16,3;insanity1;;0;0;;;;0;Deal {0} Shadow dmg and apply {1} Weak.;
+card cleric/c_lightwell;Lightwell;1;0;P;holy;2;4;4;;;0;0;c_lightwell;;;;Buff: at start of turn heal most wounded hero for {0}.;
+card cleric/c_lightwell$s;Void Tendril;1;0;P;shadow;2;5;5;;;0;0;c_lightwell_s;;;0;Buff: at start of turn deal {0} Shadow dmg to a random foe.;
+card cleric/c_divine;Divine Hymn;3;-1;S;holy;3;3,14;3,19;faith4;x+hl;0;0;;;;;Heal {0} most wounded heroes for {1} and cleanse debuffs. Exhaust.;
+card cleric/c_divine$s;Void Torrent;3;-1;S;shadow;3;20;27;insanity3;x;0;0;;;;0;Deal {0} Shadow dmg to all enemies. Exhaust.;
+card cleric/c_resurrect;Miracle of Dawn;2;-1;Ka;holy;3;20,1,4;26,1,5;faith3;x;0;0;;;;;Give a hero {0} Armor, {1} Ward, and {2} Renew. Exhaust.;
+card cleric/c_resurrect$s;Eclipse of Sanity;2;-1;S;shadow;3;14,2;19,3;insanity3;x;0;0;;;;0;Deal {0} Shadow dmg and apply {1} Vulnerable to all foes. Exhaust.;
+card cleric/c_salvation;Holy Word: Salvation;2;-1;Sa;holy;3;26,1;35,1;faith4;x+hl;0;0;;;;;Heal a hero for {0} and give {1} Ward. Exhaust.;
+card cleric/c_salvation$s;Shadow Word: Oblivion;2;-1;Se;shadow;3;26,4;34,6;insanity4;x;0;0;;;;0;Deal {0} Shadow dmg and apply {1} Shadow Pain. Exhaust.;
+card cleric/c_serenity;Serenity;2;1;P;holy;3;3,1,1;3,1,1;;;0;0;c_serenity;;;;Buff: your Holy Spells heal +{0} more and grant +{1} Faith ({2}/turn).;
+card cleric/c_serenity$s;Surrender to Madness;2;1;P;shadow;3;2,1,1;2,1,1;;;0;0;c_serenity_s;;;0;Buff: your Shadow Spells deal +{0} dmg and grant +{1} Insanity ({2}/turn).;
+card cleric/c_spirit;Guardian Spirit;2;-1;Ka;holy;3;12,18;12,18;faith2;x;0;0;;;;;Hero cannot fall once this fight (stays at {0}/{1} HP). Exhaust.;
+card cleric/c_spirit$s;Void Execution;2;-1;Se;shadow;3;26,30;34,30;insanity3;x;0;0;;;;0;Deal {0} Shadow dmg (+{1}% Crit). Exhaust.;
+card cleric/c_censure_c;Radiant Censure;1;-1;Se;holy;1;5,2,1;7,3,1;;;0;0;;;;0;Deal {0} Holy dmg, apply {1} Vulnerable, and gain {2} Faith.;
+card cleric/c_censure_c$s;Psychic Horror;1;-1;Se;shadow;1;6,2,1;9,3,1;;;0;0;;;;0;Deal {0} Shadow dmg, apply {1} Vulnerable, and gain {2} Insanity.;
+card cleric/c_chastise;Chastise;1;-1;Se;holy;1;6,1,1;8,2,1;;;0;0;;;;0;Deal {0} Holy dmg, apply {1} Weak, and gain {2} Faith.;
+card cleric/c_chastise$s;Mind Numb;1;-1;Se;shadow;1;7,2,1;10,3,1;;;0;0;;;;0;Deal {0} Shadow dmg, apply {1} Weak, and gain {2} Insanity.;
+card cleric/c_darkmend;Cleansing Ray;1;-1;Se;holy;1;7,2,1;10,3,1;;hl;0;0;;;;0;Deal {0} Holy dmg, heal most wounded ally {1}, and gain {2} Faith.;
+card cleric/c_darkmend$s;Siphon Sanity;1;-1;Se;shadow;1;7,2,1;10,3,1;;hl;0;0;;;;0;Deal {0} Shadow dmg, heal yourself {1}, and gain {2} Insanity.;
+card cleric/c_holyfire;Chastising Light;1;-1;Se;holy;1;8,1;11,1;;;0;0;;;;0;Deal {0} Holy dmg and gain {1} Faith.;
+card cleric/c_holyfire$s;Vampiric Touch;1;-1;Se;shadow;1;5,4,1;7,6,1;;;0;0;;;;0;Deal {0} dmg, apply {1} Shadow Pain, +{2} Insanity.;
+card cleric/c_inner;Inner Fire;1;-1;K;holy;1;2,1;3,1;;;0;0;;;;;Gain {0} Focus and {1} Faith.;
+card cleric/c_inner$s;Inner Madness;1;-1;K;shadow;1;2,2;3,2;;;0;0;;;;;Gain {0} Focus and {1} Insanity.;
+card cleric/c_mindblast;Searing Light;2;-1;Se;holy;1;13,3;18,4;faith1;hl;0;0;;;;0;Deal {0} Holy dmg and heal most wounded ally {1}.;
+card cleric/c_mindblast$s;Mind Blast;2;-1;Se;shadow;1;17,20;23,20;insanity1;;0;0;;;;0;Deal {0} Shadow dmg (+{1}% Crit).;
+card cleric/c_painspike;Purging Light;1;-1;Se;holy;1;10,4;14,4;faith1;;0;0;;;;0;Deal {0} Holy dmg (+{1} if foe is Weak or Vulnerable).;
+card cleric/c_painspike$s;Agonizing Spike;1;-1;Se;shadow;1;9,7;13,7;insanity1;;0;0;;;;0;Deal {0} dmg (+{1} if foe has Shadow Pain).;
+card cleric/c_searlight;Radiant Wave;1;-1;S;holy;1;5,1;8,1;;;0;0;;;;0;Deal {0} Holy dmg to all foes and gain {1} Faith.;
+card cleric/c_searlight$s;Shadow Wave;1;-1;S;shadow;1;5,2,1;7,3,1;;;0;0;;;;0;Deal {0} dmg, apply {1} Shadow Pain to all foes, and gain {2} Insanity.;
+card cleric/c_whisper;Prayer of Peace;1;-1;K;holy;1;6,1;9,1;;;0;0;;;;;Gain {0} Armor and {1} Faith.;
+card cleric/c_whisper$s;Dark Whisper;0;-1;Ke;shadow;1;3,1;5,1;;;0;0;;;;;Apply {0} Shadow Pain and gain {1} Insanity.;
+card cleric/c_dispersion;Sanctuary Veil;1;-1;K;holy;2;9,1;13,1;;;0;0;;;;;Gain {0} Armor and draw {1} card.;
+card cleric/c_dispersion$s;Dispersion;1;-1;K;shadow;2;10,1,2;14,1,2;;;0;0;;;;;Gain {0} Armor, {1} Ward, and draw {2} cards.;
+card cleric/c_insanity_s;Devout Chant;1;-1;K;holy;2;2,2;3,2;;;0;0;;;;;Gain {0} Faith and Scry {1}.;
+card cleric/c_insanity_s$s;Maddening Chant;1;-1;K;shadow;2;2,2;3,2;;;0;0;;;;;Gain {0} Insanity and Scry {1}.;
+card cleric/c_mindmelt;Pillar of Light;1;-1;Se;holy;2;14,1;19,2;faith2;;0;0;;;;0;Deal {0} Holy dmg and apply {1} Vulnerable.;
+card cleric/c_mindmelt$s;Mind Melt;1;-1;Se;shadow;2;12;16;insanity2;;0;0;;;;0;Deal {0} dmg and trigger Shadow Pain immediately.;
+card cleric/c_misery;Sanctity;1;0;P;holy;2;2,1;2,1;;;0;0;c_misery;;;0;Buff: your Holy Spells deal +{0} dmg and heal +{1} more.;
+card cleric/c_misery$s;Misery;1;0;P;shadow;2;2;2;;;0;0;c_misery_s;;;;Buff: Shadow Pain you apply is +{0}.;
+card cleric/c_scream;Blinding Light;1;-1;K;holy;2;2;3;faith1;x;0;0;;;;;Apply {0} Weak to all foes. Exhaust.;
+card cleric/c_scream$s;Psychic Scream;1;-1;K;shadow;2;2,2;3,3;insanity1;x;0;0;;;;;Apply {0} Weak and {1} Vulnerable to all foes. Exhaust.;
+card cleric/c_shadowfiend;Lightspawn;2;-1;S;holy;2;6,6;8,8;faith2;hl;0;0;;;;0;Deal {0} Holy dmg twice and heal most wounded ally {1}.;
+card cleric/c_shadowfiend$s;Shadowfiend;2;-1;S;shadow;2;7,3,1;10,3,1;insanity2;;0;0;;;;0;Deal {0} Shadow dmg {1} times and gain {2} Energy.;
+card cleric/c_silence_c;Hush;1;0;Ke;holy;2;2;2;faith1;x;0;0;;;;;Stun an enemy (Elites & Bosses: {0} Weak). Exhaust.;
+card cleric/c_silence_c$s;Silence;1;0;Ke;shadow;2;2,4;2,4;insanity1;x;0;0;;;;;Stun an enemy (Elites & Bosses: {0} Weak) and apply {1} Shadow Pain. Exhaust.;
+card cleric/c_vampemb;Light of Mercy;1;-1;Sa;holy;2;9,4;13,6;faith1;hl;0;0;;;;;Heal a hero for {0} and gain {1} Armor.;
+card cleric/c_vampemb$s;Vampiric Embrace;1;-1;Se;shadow;2;12,4;16,6;insanity2;hl;0;0;;;;0;Deal {0} Shadow dmg; heal most wounded ally for {1}.;
+card cleric/c_voidpulse;Radiant Pulse;1;-1;S;holy;2;5,2;8,2;;;0;0;;;;0;Deal {0} Holy dmg to all foes and gain {1} Faith.;
+card cleric/c_voidpulse$s;Psychic Pulse;1;-1;S;shadow;2;5,2;7,2;;;0;0;;;;0;Deal {0} Shadow dmg to all foes and gain {1} Insanity.;
+card cleric/c_appar;Angelic Choir;2;1;P;holy;3;2;2;;;0;0;c_appar;;;;Buff: whenever you play a Holy Spell, heal most wounded hero {0}.;
+card cleric/c_appar$s;Shadowy Apparitions;2;1;P;shadow;3;4;4;;;0;0;c_appar_s;;;0;Buff: whenever you play a Shadow Spell, deal {0} dmg to a random foe.;
+card cleric/c_devour;Purifying Radiance;2;-1;Se;holy;3;18,6;24,8;faith2;hl;0;0;;;;0;Deal {0} Holy dmg and heal most wounded ally {1}.;
+card cleric/c_devour$s;Devouring Plague;2;-1;Se;shadow;3;14,5;19,7;insanity2;hl;0;0;;;;0;Deal {0} dmg plus twice enemy Shadow Pain; heal self {1}.;
+card cleric/c_mindflay_ins;Beam of Dawn;2;-1;Se;holy;3;8,3,6;11,3,8;faith3;hl;0;0;;;;0;Deal {0} Holy dmg {1} times; heal most wounded ally {2}.;
+card cleric/c_mindflay_ins$s;Insane Torrent;2;-1;Se;shadow;3;9,3,25;12,3,25;insanity3;;0;0;;;;0;Deal {0} Shadow dmg {1} times (+{2}% Crit).;
+card cleric/c_void;Sunburst;3;-1;S;holy;3;17,2;22,2;faith3;;0;0;;;;0;Deal {0} Holy dmg and apply {1} Weak to all foes.;
+card cleric/c_void$s;Void Eruption;3;-1;S;shadow;3;18,5;24,7;insanity3;;0;0;;;;0;Deal {0} dmg and apply {1} Shadow Pain to all foes.;
+card cleric/c_voidform;Apotheosis;2;1;P;holy;3;1,2;1,2;;;0;0;c_voidform;;;;Buff: start each turn with +{0} Faith and +{1} Focus.;
+card cleric/c_voidform$s;Voidform;2;1;P;shadow;3;1,15;1,15;;;0;0;c_voidform_s;;;;Buff: start each turn with +{0} Insanity and +{1}% Crit.;
+card barbarian/b_mend0;Blood Recovery;1;-1;K;blood;0;8;12;fury2;hl;0;0;;;;;Heal yourself for {0}.;
+card barbarian/b_reckless;Reckless Swing;1;-1;Ae;blood;0;3,1,8;3,1,11;;;0;0;;;;0,2;Take {0} damage (+{1} Fury) and deal {2} damage.;
+card barbarian/b_chop;Chop;1;-1;Ae;;0;6;9;;;0;0;;;;0;Deal {0} damage.;
+card barbarian/b_hide;Hide Brace;1;-1;K;;0;4,1;6,1;;;0;0;;;;;Gain {0} Armor and {1} Fury.;
+card barbarian/b_barbed;Barbed Hide;1;-1;K;bleed;1;5,4;7,6;;;0;0;;;;;Gain {0} Armor and {1} Thorns.;
+card barbarian/b_bloodscent;Scent of Blood;1;-1;K;bleed;1;1,1,1;2,1,1;;;0;0;;;;;Gain {0} Fury and draw {1} card (+{2} more Fury if any enemy is Bleeding).;
+card barbarian/b_carve;Carve Meat;1;-1;Ae;bleed;1;7,3,4;10,4,6;fury1;hl;0;0;;;;0;Deal {0} damage, apply {1} Bleed, and heal yourself for {2}.;
+card barbarian/b_gash;Ragged Slash;1;-1;Ae;bleed;1;6,6;8,9;;;0;0;;;;0;Deal {0} damage, +{1} if the enemy is Bleeding.;
+card barbarian/b_hamstring;Tendon Slice;1;-1;Ae;bleed;1;5,3,1,1;7,5,2,1;;;0;0;;;;0;Deal {0} damage, apply {1} Bleed and {2} Weak (+{3} Fury if enemy was already Bleeding).;
+card barbarian/b_jagged;Jagged Edge;1;-1;Ae;bleed;1;2,1,7,3;2,1,9,5;;;0;0;;;;0,2;Take {0} damage (+{1} Fury), deal {2} damage, and apply {3} Bleed.;
+card barbarian/b_lacerate;Savage Rend;1;-1;Ae;bleed;1;5,4;7,6;;;0;0;;;;0;Deal {0} damage and apply {1} Bleed.;
+card barbarian/b_maul;Maul;1;-1;Ae;bleed;1;8,5;11,7;fury1;;0;0;;;;0;Deal {0} damage and apply {1} Bleed.;
+card barbarian/b_spray;Spray of Gore;1;-1;A;bleed;1;2,1,4,3;2,1,6,4;;;0;0;;;;0,2;Take {0} damage (+{1} Fury), deal {2} damage and apply {3} Bleed to all enemies.;
+card barbarian/b_artery;Sever Artery;2;-1;Ae;bleed;2;14,25,7;18,25,9;fury2;;0;0;;;;0;Deal {0} damage (+{1}% Crit) and apply {2} Bleed.;
+card barbarian/b_bloodfrenzy;Blood Frenzy;1;0;P;bleed;2;2;2;;;0;0;b_bloodfrenzy;;;;Buff: Bleed you apply is increased by {0}.;
+card barbarian/b_butcher;Butcher Cleave;2;-1;Ae;bleed;2;3,1,7,3;3,1,9,4;;echo;0;0;;;;0,2;Take {0} damage (+{1} Fury), deal {2} damage and apply {3} Bleed. Echo.;
+card barbarian/b_carnage;Carnage;2;-1;A;bleed;2;10,6;13,8;fury3;;0;0;;;;0;Deal {0} damage and apply {1} Bleed to all enemies.;
+card barbarian/b_fester_b;Rancid Wounds;1;-1;Ke;bleed;2;5,2;7,3;;;0;0;;;;;Apply {0} Bleed and {1} Vulnerable.;
+card barbarian/b_gory;Gory Impact;1;-1;Ae;bleed;2;9,6,5;12,8,7;fury1;hl;0;0;;;;0;Deal {0} damage. If enemy is below half HP, apply {1} Bleed and heal {2}.;
+card barbarian/b_hemorrhage;Hemorrhage;1;-1;Ae;bleed;2;8;11;fury2;;0;0;;;;0;Deal {0} damage and trigger the enemy's Bleed immediately.;
+card barbarian/b_rip;Rip and Tear;1;-1;Ae;bleed;2;6,3;8,4;fury2;;0;0;;;;0;Deal {0} damage twice. Each hit applies {1} Bleed.;
+card barbarian/b_thirstblade;Ravenous Axe;1;0;P;bleed;2;2;2;;;0;0;b_thirstblade;;;;Buff: whenever you attack a Bleeding enemy, heal {0}.;
+card barbarian/b_wildroar;Primal Howl;1;-1;K;bleed;2;4,1;6,2;fury1;;0;0;;;;;Apply {0} Bleed and {1} Weak to all enemies.;
+card barbarian/b_bloodstorm;Whirlwind of Gore;3;-1;A;bleed;3;8,3,2;10,3,3;fury4;;0;0;;;;0;Deal {0} damage to all enemies {1} times. Each hit applies {2} Bleed.;
+card barbarian/b_eviscerate_b;Eviscerating Roar;2;-1;Ae;bleed;3;18;24;fury4;;0;0;;;;0;Deal {0} damage plus twice the enemy's Bleed.;
+card barbarian/b_furiousblood;Boiling Blood;1;0;P;blood;3;3;3;;;0;0;b_furiousblood;;;;Buff: whenever you spend Fury on an Attack, apply {0} Bleed to each enemy hit.;
+card barbarian/b_gorehowl;Gorehowl;2;-1;Ae;bleed;3;24,30,8,8;31,30,10,12;fury4;hl;0;0;;;;0;Deal {0} damage (+{1}% Crit), apply {2} Bleed, and heal yourself for {3}.;
+card barbarian/b_juggernaut_b;Unstoppable Savage;2;-1;Ae;bleed;3;18,6,2;24,8,2;fury3;x;0;0;;;;0;Deal {0} damage, apply {1} Bleed, and Stun the enemy (Elites & Bosses: {2} Weak). Exhaust.;
+card barbarian/b_redmist;Red Mist;2;1;K;bleed;3;3;3;fury3;x;0;0;;;;;Double every enemy's Bleed and gain {0} Fury. Exhaust.;
+card barbarian/b_slaughter;Slaughterhouse;2;1;P;bleed;3;20;20;;;0;0;b_slaughter;;;;Buff: your Attacks have +{0}% Crit against Bleeding enemies.;
+card barbarian/b_adrenaline;Adrenaline Surge;1;-1;K;blood;1;2,8,1;2,11,1;;hl;0;0;;;;;If you took damage since your last turn, gain {0} Fury, heal {1}, and draw {2} card.;
+card barbarian/b_bloodlet;Bloodletting;1;-1;K;blood;1;3,2,3;2,2,4;;x;0;0;;;;0;Take {0} damage (+{1} Fury) and draw {2} cards. Exhaust.;
+card barbarian/b_flesh;Knit Flesh;1;-1;K;blood;1;8;11;fury2;ret+hl;0;0;;;;;Heal yourself for {0}. Retain.;
+card barbarian/b_leechaxe;Crimson Cleaver;2;-1;A;blood;1;9,3;12,4;fury2;hl;0;0;;;;0;Deal {0} damage to all enemies. Heal {1} per enemy hit.;
+card barbarian/b_painfuel;Feed on Pain;1;-1;K;blood;1;4,2,2;3,2,3;;x;0;0;;;;0;Take {0} damage (+{1} Fury) and gain {2} Energy. Exhaust.;
+card barbarian/b_scars;Battle Scars;1;-1;K;;1;12,3;16,5;fury2;hl;0;0;;;;;Gain {0} Armor and heal yourself for {1}.;
+card barbarian/b_secondbreath;Iron Lung;1;-1;K;blood;1;12;16;fury3;hl;0;0;;;;;Heal yourself for {0}.;
+card barbarian/b_shrug;Shrug It Off;1;-1;K;;1;6,6;9,8;fury1;hl;0;0;;;;;Heal yourself for {0} and gain {1} Armor.;
+card barbarian/b_sip;Drink Deep;1;-1;Ae;blood;1;8,6;11,9;fury2;hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}.;
+card barbarian/b_thirst;Bloodthirst;1;-1;Ae;blood;1;9;12;fury1;hl;0;0;;;;0;Deal {0} damage. Heal for half the unblocked damage dealt.;
+card barbarian/b_victory;Victory Rush;1;-1;Ae;;1;8,25,10;11,25,14;;hl;0;0;;;;0;Deal {0} damage. If you dealt {1}+ damage this turn, heal {2}.;
+card barbarian/b_vitality;Tribal Vigor;1;-1;K;;1;6;9;fury2;hl;0;0;;;;;Heal {0} and cleanse Weak, Poison, and Burn.;
+card barbarian/b_bloodbath;Bloodbath;2;-1;A;blood;2;11,11;15,15;fury4;hl;0;0;;;;0;Deal {0} damage to all enemies and heal {1}.;
+card barbarian/b_bloodshield;Sanguine Guard;1;-1;K;blood;2;10,11;14,15;fury3;hl;0;0;;;;;Heal {0} and gain {1} Armor.;
+card barbarian/b_bloodwell;Well of Blood;1;0;P;blood;2;2,3;2,3;;;0;0;b_bloodwell;;;;Buff: the first time each turn you spend {0}+ Fury, heal yourself for {1}.;
+card barbarian/b_feast;Savagery Feast;2;-1;Ae;blood;2;13,10;17,14;fury3;hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}.;
+card barbarian/b_howl;Taunting Howl;1;-1;K;;2;2,6;3,9;;;0;0;;;;;Taunt this turn, gain {0} Fury, and gain {1} Armor.;
+card barbarian/b_regenb;Troll Blood;1;-1;K;blood;2;5,5,4,3,2,1;7,7,6,5,4,3;fury2;hl;0;0;;;;;Gain {0} Renew (heals {1}, then {2}, {3}, {4}, {5} each turn).;Gain 7 Renew.
+card barbarian/b_scartissue;Scar Tissue;1;0;P;;2;3;3;;;0;0;b_scartissue;;;;Buff: whenever you take damage, gain {0} Armor.;
+card barbarian/b_shareblood;Blood Oath;1;-1;K;blood;2;8,6;12,8;fury2;hl;0;0;;;;;Taunt this turn, heal yourself for {0}, and gain {1} Armor.;
+card barbarian/b_siphonb;Gorging Strike;1;-1;Ae;blood;2;10,2,14;13,2,18;fury2;hl;0;0;;;;0;Deal {0} damage. Heal {1} for each Bleed on the enemy (up to {2}).;
+card barbarian/b_thickskull;Thick Skull;1;0;P;;2;2,1;2,1;;;0;0;b_thickskull;;;;Buff: self-damage from your own cards is reduced by {0} (min {1}) and still grants Fury.;
+card barbarian/b_bloodlord;Heart of the Berserker;2;1;P;blood;3;50,2;50,2;;;0;0;b_bloodlord;;;;Buff: your Fury-spending healing Skills also grant {0}% of the healing as Armor, and overhealing grants {1} Strength.;
+card barbarian/b_defiance;Death Defiance;1;-1;K;blood;3;1,10;1,15;fury3;x+hl;0;0;;;;;Attacks cannot drop you below {0} HP this round. Heal {1}. Exhaust.;
+card barbarian/b_immortal;Immortal Flesh;2;1;P;blood;3;6;6;;;0;0;b_immortal;;;;Buff: while below half health, heal {0} at the start of every turn.;
+card barbarian/b_lifeburst;Blood Nova;1;-1;A;blood;3;10,24;14,30;fury4;hl;0;0;;;;;Heal {0} and deal damage equal to half your missing health (max {1}) to all enemies.;
+card barbarian/b_redtide;Crimson Tide;2;-1;A;blood;3;12,4,20;16,5,25;fury4;hl;0;0;;;;0;Deal {0} damage to all enemies. Heal {1} per enemy hit (max {2}).;
+card barbarian/b_undying;Undying Rage;2;-1;K;blood;3;24,3;32,4;fury5;x+hl;0;0;;;;;Heal yourself for {0} and gain {1} Strength. Exhaust.;
+card barbarian/b_bloodrage;Blood Rage;1;-1;K;blood;1;4,2,3;4,2,4;;x;0;0;;;;0;Take {0} damage (+{1} Fury) and gain {2} Energy. Exhaust.;
+card barbarian/b_cleaver;Cleaver Toss;1;-1;Ae;;1;10,1;13,1;fury1;;0;0;;;;0;Deal {0} damage and draw {1} card.;
+card barbarian/b_cripple;Crippling Blow;2;-1;Ae;;1;12,2;16,3;;;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable.;
+card barbarian/b_frenzy;Frenzy;1;-1;Ae;blood;1;2,1,8;2,1,11;;;0;0;;;;0,2;Take {0} damage (+{1} Fury) and deal {2} damage.;
+card barbarian/b_furyblow;Furious Blow;1;-1;Ae;;1;14;19;fury2;;0;0;;;;0;Deal {0} damage.;
+card barbarian/b_headbutt;Headbutt;1;-1;Ae;;1;8,1,1;11,2,1;;;0;0;;;;0;Deal {0} damage and apply {1} Weak. Gain {2} Fury.;
+card barbarian/b_openvein;Open Vein;1;-1;K;blood;1;2,2,2;2,3,3;;;0;0;;;;0;Take {0} damage twice (+{1} Fury) and draw {2} cards.;
+card barbarian/b_overhead;Overhead Smash;2;-1;Ae;blood;1;4,2,14;4,2,19;;;0;0;;;;0,2;Take {0} damage (+{1} Fury) and deal {2} damage.;
+card barbarian/b_roar;War Roar;1;-1;K;;1;2,1;3,1;;;0;0;;;;;Apply {0} Vulnerable to all enemies and gain {1} Fury.;
+card barbarian/b_stomp;Ground Stomp;2;-1;A;;1;9,1;13,2;;;0;0;;;;0;Deal {0} damage and apply {1} Weak to all enemies.;
+card barbarian/b_wild;Wild Swing;1;-1;A;blood;1;3,1,5;3,1,7;;;0;0;;;;0,2;Take {0} damage (+{1} Fury) and deal {2} damage to all enemies.;
+card barbarian/b_berserk;Berserker Frenzy;1;0;P;blood;2;2,1,1;2,1,1;;;0;0;b_berserk;;;0;Buff: at start of turn take {0} damage (+{1} Fury) and draw {2} card.;
+card barbarian/b_bladestorm;Bladestorm;2;-1;A;;2;5,3;7,3;fury3;;0;0;;;;0;Deal {0} damage to all enemies {1} times.;
+card barbarian/b_deathwish;Death Wish;1;0;P;;2;3,15;3,15;;;0;0;b_deathwish;;;0;Buff: while below half health, your Attacks deal +{0} damage and +{1}% Crit.;
+card barbarian/b_desperation;Desperation;1;-1;Ae;;2;8,1,5;10,1,4;;hl;0;0;;;;0;Deal {0} damage plus {1} for every {2} health you are missing.;
+card barbarian/b_enrage;Enrage;1;-1;K;;2;4,30;5,40;;x;0;0;;;;;Gain {0} Fury and +{1}% Crit this turn. Exhaust.;
+card barbarian/b_flurry;Axe Flurry;1;-1;Ae;;2;5,3;7,3;fury2;;0;0;;;;0;Deal {0} damage {1} times.;
+card barbarian/b_price;Blood Price;1;-1;K;blood;2;4,2;2,2;;;0;0;;;;0;Take {0} damage (+{1} Fury). Your next Attack this turn has Echo.;
+card barbarian/b_rampage;Furious Thrash;2;-1;Ae;;2;7,3;9,3;fury3;;0;0;;;;0;Deal {0} damage {1} times.;
+card barbarian/b_reckless_cr;Recklessness;1;-1;K;;2;40,1;50,2;fury2;;0;0;;;;;Gain +{0}% Crit this turn and draw {1} card.;
+card barbarian/b_seismic;Seismic Slam;2;-1;A;;2;13;18;fury2;ret;0;0;;;;0;Deal {0} damage to all enemies. Retain.;
+card barbarian/b_skull;Skullsplitter;2;-1;Ae;;2;22,30;28,30;fury3;;0;0;;;;0;Deal {0} damage with +{1}% Crit.;
+card barbarian/b_cataclysm_b;Worldbreaker;3;-1;A;;3;27,2;35,3;fury5;;0;0;;;;0;Deal {0} damage to all enemies and apply {1} Vulnerable.;
+card barbarian/b_final;Final Fury;2;-1;Ae;;3;28,25;36,25;fury5;;0;0;;;;0;Deal {0} damage (+{1}% Crit).;
+card barbarian/b_titan;Titan's Grip;2;1;P;;3;2,4,1;2,4,1;;;0;0;b_titan;;;1;Buff: your Attacks that spend {0}+ Fury deal +{1} damage and apply {2} Vulnerable.;
+card barbarian/b_unending;Unending Rage;2;1;P;;3;;;;;0;0;b_unending;;;;Buff: you no longer lose any Fury at the end of your turn.;
+card barbarian/b_warpath;Warpath;2;1;P;;3;2,1;2,1;;;0;0;b_warpath;;;;Buff: at start of turn gain {0} Fury and {1} Strength.;
+card barbarian/b_wrath;Ancestral Wrath;1;0;P;;3;6,1,1;6,1,1;;;0;0;b_wrath;;;;Buff: the first time you reach {0} Fury each turn, gain {1} Energy and draw {2} card.;
+card warlock/wl_imp;Summon Fel Imp;1;-1;K;demon;0;3,4,2;3,6,2;souls1;;0;0;;;;1;Summon a Fel Imp ({0} turns): zaps a random enemy for {1} damage each turn. Sacrificing it gives {2} Souls.;
+card warlock/wl_bolt;Shadow Bolt;1;-1;Se;shadow;0;6;9;;;0;0;;;;0;Deal {0} damage.;
+card warlock/wl_skin;Demon Skin;1;-1;K;demon;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card warlock/wl_drain;Drain Soul;1;-1;Se;shadow;0;5,1;7,2;;;0;0;;;;0;Deal {0} damage and gain {1} Soul.;
+card warlock/wl_agonybolt;Agony;1;-1;Se;curse;1;4,4,2;6,6,3;;;0;0;;;;0;Deal {0} damage and apply {1} Poison (+{2} if already Cursed).;
+card warlock/wl_blightward;Blighted Ward;1;-1;K;poison;1;6,3;9,3;;;0;0;;;;;Gain {0} Armor plus {1} per Cursed or Poisoned enemy.;
+card warlock/wl_charvest;Curse of Harvest;1;-1;Ke;curse;1;3,1;4,1;;;0;0;;;;;Curse for {0} turns: your Attacks/Spells aimed at it give +{1} Soul.;
+card warlock/wl_corrupt;Corruption;1;-1;Ke;poison;1;6,1;8,1;;;0;0;;;;;Apply {0} Poison and gain {1} Soul.;
+card warlock/wl_cursedharvest;Reap Affliction;1;-1;Se;curse;1;6,2;9,2;;;0;0;;;;0;Deal {0} damage. Gain {1} Souls if the enemy is Cursed or Poisoned.;
+card warlock/wl_hex;Hex;1;-1;Ke;curse;1;1,1,1;2,2,1;;;0;0;;;;;Apply {0} Weak and {1} Vulnerable. Gain {2} Soul.;
+card warlock/wl_hexbolt;Hexfire Bolt;1;-1;Se;curse;1;5,3,1;7,5,1;;;0;0;;;;0;Deal {0} damage, apply {1} Poison, and gain {2} Soul.;
+card warlock/wl_jinx;Malicious Jinx;1;-1;Se;curse;1;9,2;13,2;souls1;;0;0;;;;0;Deal {0} damage and apply {1} Weak.;
+card warlock/wl_rot;Creeping Rot;1;-1;K;poison;1;3;5;;;0;0;;;;;Apply {0} Poison to all enemies.;
+card warlock/wl_torment;Curse of Torment;1;-1;Ke;curse;1;3,3;4,4;;;0;0;;;;1;Curse for {0} turns: Soul-spending cards deal +{1} damage to it.;
+card warlock/wl_wither;Wither;1;-1;Ke;curse;1;4,2;6,2;;;0;0;;;;;Apply {0} Poison and {1} Weak.;
+card warlock/wl_agony_p;Lingering Agony;1;0;P;curse;2;1,1;1,1;;;0;0;wl_agony_p;;;;Buff: your Curses last +{0} turn and Poison you apply is +{1}.;
+card warlock/wl_cursedearth;Desecrated Ground;2;-1;K;curse;2;2,4;3,6;souls2;;0;0;;;;;Curse all enemies with Torment ({0} turns) and apply {1} Poison.;
+card warlock/wl_demoncurse;Sacrificial Hex;1;-1;K;curse;2;2,4,1,2;3,6,2,2;;;0;0;;ok;;;Sacrifice a Demon: apply Torment ({0} turns), {1} Poison, and {2} Weak to all enemies. Gain {3} Souls.;
+card warlock/wl_drainrot;Siphon Blight;1;-1;Se;poison;2;8,1,2,12;11,1,2,16;souls1;hl;0;0;;;;0;Deal {0} damage. Heal {1} for every {2} Poison on the enemy (max {3}).;
+card warlock/wl_fear;Howl of Terror;1;0;Ke;shadow;2;1,2;1,2;souls1;x;0;0;;;;;Stun an enemy for {0} turn (Elites & Bosses: {1} Weak). Exhaust.;
+card warlock/wl_haunt;Haunt;2;-1;Se;shadow;2;12,3,1;16,3,1;;;0;0;;;;0;Deal {0} damage. If the enemy is Cursed, gain {1} Souls and draw {2} card.;
+card warlock/wl_leech;Curse of Leeching;1;-1;Ke;curse;2;3,25;4,25;;hl;0;0;;;;;Curse for {0} turns: any hero who damages it heals for {1}% of that damage.;
+card warlock/wl_malediction;Malediction;1;0;P;curse;2;3;3;;;0;0;wl_malediction;;;0;Buff: your Spells deal +{0} damage to Cursed enemies.;
+card warlock/wl_rupture_wl;Malefic Rapture;1;-1;S;curse;2;8,6,18;11,7,21;souls2;;0;0;;;;0;Deal {0} damage to all enemies, plus {1} for each Curse or Poison on them (max +{2}).;
+card warlock/wl_seed;Seed of Corruption;2;-1;Ke;poison;2;7,4;10,6;souls1;;0;0;;;;;Apply {0} Poison to target and {1} Poison to all other enemies.;
+card warlock/wl_unstable;Unstable Affliction;1;-1;Se;curse;2;10,6,1;14,8,2;souls2;;0;0;;;;0;Deal {0} damage, apply {1} Poison and {2} Vulnerable.;
+card warlock/wl_bane;Bane of Havoc;2;1;Ke;curse;3;;;souls2;;0;0;;;;;Copy every Curse, Poison, Weak, and Vulnerable on target to all other enemies.;
+card warlock/wl_darkglare;Summon Darkglare;2;-1;K;curse;3;2,3,5;3,4,6;souls4;;0;0;;;;2;Extend all Curses by {0} turns. Summon Darkglare ({1} turns: deals {2} dmg per Curse on foes).;
+card warlock/wl_doomguard_c;Curse of Doom;1;-1;Ke;curse;3;12,3,3;16,4,4;souls3;x;0;0;;;;;Apply {0} Poison, {1} Vulnerable, and Torment ({2} turns). Exhaust.;
+card warlock/wl_doomsayer;Harbinger of Blight;2;1;P;curse;3;3,1;4,1;souls4;;0;0;wl_doomsayer;;;;Buff: at the start of your turn apply {0} Poison to all enemies and gain {1} Soul if any enemy is Cursed.;
+card warlock/wl_pandemic;Pandemic;2;-1;S;poison;3;5;8;souls3;;0;0;;;;;Trigger Poison immediately on all Poisoned enemies, then apply {0} Poison to all.;
+card warlock/wl_soulrot;Soul Rot;2;-1;S;poison;3;10,6,4;14,8,5;souls3;hl;0;0;;;;0;Deal {0} damage and apply {1} Poison to all enemies. Heal {2} per enemy hit.;
+card warlock/wl_command;Demonic Command;1;-1;Ke;demon;1;3;5;;;0;0;;ok;;0;All your active Demons attack this enemy immediately (+{0} bonus damage each).;
+card warlock/wl_consume;Consume Essence;1;-1;K;demon;1;10,1;14,2;;hl;0;0;;ok;;;Sacrifice a Demon: heal yourself for {0} and draw {1} card.;
+card warlock/wl_extend;Bind Demon;1;-1;K;demon;1;1,7;2,9;;;0;0;;;;;Extend all active Demons by {0} turn and gain {1} Armor.;
+card warlock/wl_felspark;Fel Bolt;1;-1;Se;demon;1;7,4;10,5;;;0;0;;;;0;Deal {0} damage (+{1} if you have an active Demon).;
+card warlock/wl_hound;Summon Void Hound;1;-1;K;demon;1;3,5,1;3,7,1;souls2;;0;0;;;;1;Summon a Void Hound ({0} turns): deals {1} damage & {2} Weak to a random foe each turn.;
+card warlock/wl_implosion;Implosion;1;-1;S;demon;1;9,2;12,2;;;0;0;;ok;;0;Sacrifice a Demon: deal {0} damage to all enemies and gain {1} Souls.;
+card warlock/wl_pactarmor;Sacrificial Carapace;1;-1;K;demon;1;15;20;;;0;0;;ok;;;Sacrifice a Demon: gain {0} Armor.;
+card warlock/wl_plagueimp;Summon Blight Imp;1;-1;K;demon;1;3,3,2;3,5,2;souls1;;0;0;;;;;Summon a Blight Imp ({0} turns): applies {1} Poison to a random foe each turn. Sacrificing it gives {2} Souls.;
+card warlock/wl_sacrifice;Dark Sacrifice;1;-1;K;demon;1;3,2;4,2;;;0;0;;ok;;;Sacrifice a Demon: gain {0} Souls and {1} Energy (Energy gain max once per turn).;
+card warlock/wl_swarm;Imp Swarm;1;-1;K;demon;1;2,2;2,3;souls2;;0;0;;;;;Summon {0} Fel Imps ({1} turns each).;
+card warlock/wl_bloodpact;Blood Tribute;1;-1;K;demon;2;3,3,2;2,3,2;;;0;0;;;;0;Take {0} damage: summon a Fel Imp ({1} turns) and gain {2} Soul.;
+card warlock/wl_demonbolt;Demonbolt;2;-1;Se;demon;2;10,6;14,8;;;0;0;;;;0;Deal {0} damage plus {1} for each active Demon.;
+card warlock/wl_detonate;Chain Detonation;2;-1;S;demon;2;9;12;;;0;0;;ok;;0;Sacrifice ALL your Demons: deal {0} damage to all enemies per Demon sacrificed.;
+card warlock/wl_dread;Summon Dreadfiend;2;-1;K;demon;2;3,9;3,12;souls3;;0;0;;;;1;Summon a Dreadfiend ({0} turns): deals {1} damage to a random foe each turn.;
+card warlock/wl_felburn;Venomfang Imp;1;-1;K;demon;2;3,4;3,6;souls2;;0;0;;;;;Summon a Venomfang Imp ({0} turns): applies {1} Poison to a random foe each turn.;
+card warlock/wl_felfire;Felstorm;1;-1;S;demon;2;9,1,3;12,2,4;souls2;;0;0;;;;0,2;Deal {0} damage and apply {1} Weak to all enemies (+{2} damage per active Demon).;
+card warlock/wl_felguard;Demonic Bulwark;1;-1;Ka;demon;2;11,2;15,3;souls2;;0;0;;;;;Give a hero {0} Armor and summon a Fel Imp ({1} turns).;
+card warlock/wl_fervor;Demonic Fervor;1;0;P;demon;2;3;3;;;0;0;wl_fervor;;;0;Buff: your Demons deal +{0} damage.;
+card warlock/wl_grimoire_s;Grimoire of Sacrifice;2;1;P;demon;2;1,1;1,1;;;0;0;wl_grimoire_s;;;;Buff: sacrificing a Demon grants {0} Focus (max once per turn) and draws {1} card.;
+card warlock/wl_reaper_d;Soul Harvester;1;0;P;demon;2;2;2;;;0;0;wl_reaper_d;;;;Buff: whenever a Demon expires or is sacrificed, gain {0} Souls.;
+card warlock/wl_tyrant;Empower Demons;1;0;K;demon;2;2;2;souls2;;0;0;;ok;;;Extend all active Demons by {0} turns and trigger all of them immediately.;
+card warlock/wl_voidpact;Abyssal Bargain;1;-1;K;demon;2;3,8,1;4,11,1;;ret;0;0;;ok;;;Sacrifice a Demon: gain {0} Souls, {1} Armor, and draw {2} card. Retain.;
+card warlock/wl_infernal;Summon Infernal;2;-1;S;demon;3;15,3,8;20,3,11;souls5;;0;0;;;;0,2;Deal {0} damage to all enemies and summon an Infernal ({1} turns: deals {2} damage to all foes each turn).;
+card warlock/wl_meta;Metamorphosis;3;2;P;demon;3;2,1,3;2,1,3;;;0;0;wl_meta;;;0,2;Buff: Spells deal +{0} damage, +{1} Soul/turn, and Demons deal +{2} damage.;
+card warlock/wl_pitlord;Obliteration Pact;2;-1;Se;demon;3;22,25,2;28,25,3;;;0;0;;ok;;0;Sacrifice a Demon: deal {0} damage (+{1}% Crit) and apply {2} Vulnerable.;
+card warlock/wl_portal;Nether Portal;2;1;P;demon;3;3,2;3,3;;;0;0;wl_portal;;;;Buff: the first time each turn you spend {0}+ Souls on a card, summon a Fel Imp ({1} turns).;
+card warlock/wl_ritual;Dark Ritual;2;1;K;demon;3;2,3;2,3;souls4;x;0;0;;;;;Summon a Dreadfiend and {0} Fel Imps ({1} turns each). Exhaust.;
+card warlock/wl_bargain;Dark Bargain;1;-1;K;shadow;1;3,3;3,4;;;0;0;;;;0;Take {0} damage and gain {1} Souls.;
+card warlock/wl_coil;Mortal Coil;1;-1;Se;shadow;1;10,4;13,6;souls1;hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}.;
+card warlock/wl_darkshield;Nether Shroud;1;-1;K;shadow;1;10,1;14,2;souls1;;0;0;;;;;Gain {0} Armor and apply {1} Weak to a random enemy.;
+card warlock/wl_drainlife;Drain Life;2;-1;Se;shadow;1;11;15;;hl;0;0;;;;0;Deal {0} damage. Heal for half the unblocked damage dealt.;
+card warlock/wl_funnel_s;Soul Siphon;1;-1;Se;shadow;1;7,1,1;10,1,1;;;0;0;;;;0;Deal {0} damage and gain {1} Soul (+{2} more if enemy is below half HP).;
+card warlock/wl_incinerate;Shadowburn;1;-1;Se;shadow;1;14,25;19,25;souls2;ret;0;0;;;;0;Deal {0} damage (+{1}% Crit). Retain.;
+card warlock/wl_siphon;Siphon Life;1;-1;Se;shadow;1;6,3;8,5;;hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}.;
+card warlock/wl_soulfire;Soul Fire;1;-1;Se;shadow;1;14;18;souls2;;0;0;;;;0;Deal {0} damage.;
+card warlock/wl_tap;Life Tap;1;-1;K;shadow;1;3,1,2;3,2,3;;;0;0;;;;0;Take {0} damage, gain {1} Soul, and draw {2} cards.;
+card warlock/wl_ward;Soul Ward;1;-1;K;shadow;1;11;15;souls1;;0;0;;;;;Gain {0} Armor.;
+card warlock/wl_barrage;Soul Barrage;2;-1;S;shadow;2;6,4;8,4;souls3;;0;0;;;;0;Deal {0} damage to a random enemy {1} times.;
+card warlock/wl_chaosbolt;Chaos Bolt;2;-1;Se;shadow;2;20,25;26,25;souls3;;0;0;;;;0;Deal {0} damage (+{1}% Crit). Ignores enemy Armor.;
+card warlock/wl_darkpact;Dark Pact;2;1;P;shadow;2;2,2;2,2;;;0;0;wl_darkpact;;;0;Buff: at start of turn take {0} damage and gain {1} Souls.;
+card warlock/wl_feast;Feast of Souls;1;-1;K;shadow;2;3,2;3,3;souls3;x;0;0;;;;;Gain {0} Energy and draw {1} cards. Exhaust.;
+card warlock/wl_healthstone;Healthstone;1;-1;Ka;shadow;2;14;20;souls2;ret+x+hl;0;0;;;;;Heal a hero for {0}. Retain. Exhaust.;
+card warlock/wl_rend;Soul Rend;2;-1;S;shadow;2;7,1,3;10,1,4;;;0;0;;;;0;Deal {0} damage to all enemies. Gain {1} Soul per enemy hit (max {2}).;
+card warlock/wl_shadowfury;Shadowfury;2;-1;S;shadow;2;13,1;17,2;souls3;;0;0;;;;0;Deal {0} damage to all enemies and apply {1} Weak.;
+card warlock/wl_soulflame;Soulshroud;1;-1;Ka;shadow;2;12,9;16,12;souls2;;0;0;;;;1;Give a hero {0} Armor and deal {1} Shadow damage to a random enemy.;
+card warlock/wl_soulmirror;Soul Exchange;1;-1;K;shadow;2;4,2,2;3,3,2;;;0;0;;;;0;Take {0} damage: gain {1} Focus and {2} Souls.;
+card warlock/wl_soulsiphon;Soul Conduit;1;0;P;shadow;2;1;1;;;0;0;wl_soulsiphon;;;;Buff: the first Shadow Spell you play each turn grants {0} Soul.;
+card warlock/wl_voidbeam;Void Beam;1;-1;Se;shadow;2;7;10;souls2;echo;0;0;;;;0;Deal {0} damage. Echo.;
+card warlock/wl_bloodritual;Sanguine Harvest;1;-1;K;shadow;3;5,3,1;4,4,2;;x;0;0;;;;0;Take {0} damage: gain {1} Souls and draw {2} card. Exhaust.;
+card warlock/wl_cataclysm;Soul Cataclysm;2;-1;S;shadow;3;21,2;28,3;souls5;;0;0;;;;0;Deal {0} damage to all enemies and Curse them with Torment ({1} turns).;
+card warlock/wl_harvest_r;Harvest of Agony;2;-1;S;shadow;3;16,12;22,16;souls4;hl;0;0;;;;0;Deal {0} damage to all enemies and heal yourself for {1}.;
+card warlock/wl_obliterate_wl;Oblivion;3;-1;Se;shadow;3;38,30;48,30;souls5;;0;0;;;;0;Deal {0} damage (+{1}% Crit).;
+card warlock/wl_shadowembrace;Shadow Embrace;1;0;K;shadow;3;25;35;souls3;x;0;0;;;;;Your next Shadow Spell this turn has Echo and +{0}% Crit. Exhaust.;
+card warlock/wl_soulwell;Font of Souls;2;1;P;shadow;3;2;2;;;0;0;wl_soulwell;;;;Buff: whenever you spend Souls, gain {0} Armor per Soul spent.;
+card monk/mk_jab;Swift Jab;0;-1;Ae;;0;4;6;;;0;0;;;;0;Deal {0} damage.;
+card monk/mk_kick;Rising Sun Kick;1;-1;Ae;chi;0;11;15;chi1;;0;0;;;;0;Deal {0} damage.;
+card monk/mk_guard;Flowing Guard;1;-1;K;;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card monk/mk_palm;Tiger Palm;1;-1;Ae;;0;6;9;;;0;0;;;;0;Deal {0} damage.;
+card monk/mk_breath;Centering Breath;1;-1;K;;1;2;3;;;0;0;;;;;Draw {0} cards.;
+card monk/mk_chain;Chain Punch;1;-1;Ae;;1;6,1;9,1;;;0;0;;;;0;Deal {0} damage and draw {1} card.;
+card monk/mk_doublepalm;Double Strike;1;-1;Ae;;1;5,1;7,1;;echo;0;0;;;;0;Deal {0} damage. Echo. If played after a Skill, gain {1} Chi.;
+card monk/mk_elbow;Spinning Elbow;1;-1;Ae;;1;7,3,1,4;10,3,1,6;;;0;0;;;;0;Deal {0} damage. If this is your {1}rd+ card this turn, gain {2} Chi and {3} Armor.;
+card monk/mk_feintpalm;Feinting Palm;1;-1;K;;1;6,1,3;9,1,5;;;0;0;;;;2;Gain {0} Armor and {1} Chi. Your next Attack this turn deals +{2} damage.;
+card monk/mk_flurry;Flurry of Blows;1;-1;Ae;;1;3,3;4,3;;;0;0;;;;0;Deal {0} damage {1} times.;
+card monk/mk_follow;Follow-Through;2;-1;Ae;flow;1;12,2;16,2;;;2;0;;;;0;Deal {0} damage. Flow: costs {1} less Energy if drawn during your turn.;
+card monk/mk_parry;Deflecting Palm;1;-1;K;;1;6,5,3;8,7,3;;;0;0;;;;;Gain {0} Armor (+{1} if you played {2}+ cards this turn).;
+card monk/mk_pressure;Pressure Point;1;-1;Ae;;1;6,2,1;8,3,1;;;0;0;;;;0;Deal {0} damage, apply {1} Vulnerable, and gain {2} Chi.;
+card monk/mk_snap;Snap Kick;1;-1;Ae;flow;1;8,1;11,1;;;1;0;;;;0;Deal {0} damage. Flow: costs {1} less Energy if drawn during your turn.;
+card monk/mk_step;Quick Step;1;-1;K;;1;6,1,1;9,1,1;;;0;0;;;;;Gain {0} Armor and draw {1} card (+{2} Chi if you played an Attack this turn).;
+card monk/mk_sweep;Leg Sweep;1;-1;A;;1;5,1;7,2;;;0;0;;;;0;Deal {0} damage and apply {1} Weak to all enemies.;
+card monk/mk_water;Flowing Water;2;-1;K;flow;1;12,2;16,2;;;2;0;;;;;Gain {0} Armor. Flow: costs {1} less Energy if drawn during your turn.;
+card monk/mk_after;Afterimage;1;0;P;;2;0,2;0,2;;;0;0;mk_after;;;;Buff: whenever you play a {0}-Energy card, gain {1} Armor.;
+card monk/mk_combo_m;Combo Mastery;1;0;P;;2;3,6;3,6;;;0;0;mk_combo_m;;;1;Buff: your {0}rd-card Combo Strike deals +{1} damage.;
+card monk/mk_combochi;Rhythm of Battle;1;-1;K;chi;2;1,2,3,1;1,2,3,2;;;0;0;;;;;Gain {0} Chi for every {1} cards played this turn (up to {2}) and draw {3} card.;
+card monk/mk_crescent;Crescent Kick;2;-1;Ae;flow;2;14,20,2;19,20,2;;;2;0;;;;0;Deal {0} damage (+{1}% Crit). Flow: costs {2} less Energy if drawn this turn.;
+card monk/mk_echofist;Echoing Fist;1;-1;K;;2;1;2;chi1;;0;0;;;;;Your next Attack this turn has Echo. Draw {0} card.;
+card monk/mk_hundred;Hundred Fists;1;-1;Ae;;2;5,7;6,8;chi1;;0;0;;;;0;Deal {0} damage once per card played this turn (up to {1}).;
+card monk/mk_lotus;Lotus Strike;1;-1;Ae;flow;2;7,1,1;10,1,1;;;1;0;;;;0;Deal {0} damage and draw {1} card. Flow: costs {2} less Energy if drawn this turn.;
+card monk/mk_momentum;Momentum;1;0;P;;2;3,1,4;3,1,4;;;0;0;mk_momentum;;;2;Buff: every {0}rd Attack you play each turn draws {1} card and deals +{2} bonus damage.;
+card monk/mk_tornado;Tornado Kick;2;-1;A;;2;7;10;chi1;echo;0;0;;;;0;Deal {0} damage to all enemies. Echo.;
+card monk/mk_twinlotus;Twin Lotus Kick;2;-1;Ae;flow;2;9,1;12,1;chi2;;1;0;;;;0;Deal {0} damage twice. Flow: costs {1} less Energy if drawn during your turn.;
+card monk/mk_whirlkick;Spinning Kick;1;-1;A;;2;5,3;7,3;;;0;0;;;;0;Deal {0} damage to all enemies. Echo if you played {1}+ cards this turn.;
+card monk/mk_wind;Rushing Wind;1;-1;K;flow;2;2,1;3,1;;;0;0;;;;;Draw {0} cards. Attacks drawn this way cost {1} less Energy this turn.;
+card monk/mk_gale;Hurricane Kata;2;-1;A;flow;3;16,2;21,2;chi3;;0;0;;;;0;Deal {0} damage to all enemies and draw {1} cards.;
+card monk/mk_inch;One-Inch Punch;0;-1;Ae;;3;4,4,20;5,5,25;;;0;0;;;;0;Deal {0} damage plus {1} per Attack played this turn (+{2}% Crit).;
+card monk/mk_infinite;Endless Flow;2;1;P;flow;3;3;3;;;0;0;mk_infinite;;;0;Buff: the first Flow card you play each turn gets its Flow discount automatically and +{0} damage or Armor.;
+card monk/mk_lightning_k;Thunderfist;1;-1;Ae;;3;12,25;16,25;chi2;echo;0;0;;;;0;Deal {0} damage (+{1}% Crit). Echo.;
+card monk/mk_sef;Storm, Earth and Fire;2;1;P;;3;3,5;3,5;;;0;0;mk_sef;;;0;Buff: your first non-Chi-spending Attack each turn deals +{0} damage and triggers a {1}-damage spirit strike.;
+card monk/mk_blackout;Blackout Kick;1;-1;Ae;chi;1;14,4,1;18,4,1;chi2;;0;0;;;;0;Deal {0} damage. If this is your {1}th+ card this turn, refund {2} Chi.;
+card monk/mk_burst;Chi Burst;1;-1;A;chi;1;7;10;chi1;;0;0;;;;0;Deal {0} damage to all enemies.;
+card monk/mk_chiwave;Chi Wave;1;-1;Ae;chi;1;6,1;9,1;;;0;0;;;;0;Deal {0} damage and gain {1} Chi.;
+card monk/mk_expel;Expel Harm;1;-1;K;chi;1;8,8;11,11;chi1;hl;0;0;;;;1;Heal yourself for {0} and deal {1} damage to a random enemy.;
+card monk/mk_focus_m;Meditative Focus;0;-1;K;chi;1;1,1;2,1;;ret+x;0;0;;;;;Gain {0} Chi and draw {1} card. Retain. Exhaust.;
+card monk/mk_gather;Gather Chi;1;-1;K;chi;1;2,4;2,7;;;0;0;;;;;Gain {0} Chi and {1} Armor.;
+card monk/mk_innerfire;Inner Flame;1;-1;K;chi;1;2,1;3,1;chi1;;0;0;;;;;Gain {0} Strength and draw {1} card.;
+card monk/mk_openpalm;Open Palm;1;-1;Ae;chi;1;11,1;15,2;chi1;;0;0;;;;0;Deal {0} damage and apply {1} Weak.;
+card monk/mk_shield;Chi Shield;0;-1;K;chi;1;10;14;chi1;;0;0;;;;;Gain {0} Armor.;
+card monk/mk_brews;Fortifying Brew;1;-1;K;chi;2;10,12;14,16;chi2;hl;0;0;;;;;Heal {0} and gain {1} Armor.;
+card monk/mk_chiflow;Chi Conduit;1;0;P;chi;2;3;3;;;0;0;mk_chiflow;;;0;Buff: whenever you spend Chi, deal {0} damage to a random enemy per Chi spent.;
+card monk/mk_fists;Fists of Fury;1;-1;Ae;chi;2;3,4;4,4;chi2;;0;0;;;;0;Deal {0} damage {1} times.;
+card monk/mk_jadeburst;Jade Tempest;2;-1;A;chi;2;11,6;15,9;chi2;hl;0;0;;;;0;Deal {0} damage to all enemies and heal the most wounded hero for {1}.;
+card monk/mk_kiai;Kiai Shout;1;-1;K;chi;2;2,2;3,2;;x;0;0;;;;;Apply {0} Vulnerable to all enemies and gain {1} Chi. Exhaust.;
+card monk/mk_paralysis;Paralysis;1;-1;Ke;chi;2;1,2;1,2;chi1;x;0;0;;;;;Stun an enemy for {0} turn (Elites & Bosses: {1} Weak). Exhaust.;Stun an enemy for 1 turn (Elites & Bosses: 3 Weak) and draw 1 card. Exhaust.
+card monk/mk_shatterpalm;Shattering Palm;1;-1;Ae;chi;2;14,2;18,3;chi2;;0;0;;;;0;Remove an enemy's Armor, deal {0} damage, and apply {1} Vulnerable.;
+card monk/mk_torpedo;Chi Torpedo;1;-1;A;chi;2;9,6;12,9;chi2;;0;0;;;;0;Deal {0} damage to all enemies and gain {1} Armor.;
+card monk/mk_zenorb;Zen Sphere;1;-1;Ka;chi;2;4,6;5,9;chi1;;0;0;;;;;Give a hero {0} Renew and {1} Armor.;
+card monk/mk_ascension;Ascended Palm;2;-1;Ae;chi;3;22,7;28,10;chi3;ret+hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}. Retain.;
+card monk/mk_dragon;Dragon Punch;2;-1;Ae;chi;3;28,25,2;36,25,2;chi4;x;0;0;;;;0;Deal {0} damage (+{1}% Crit) and Stun the enemy (Elites & Bosses: {2} Weak). Exhaust.;
+card monk/mk_peace;Inner Peace;1;0;K;chi;3;2;2;;x;0;0;;;;;Your cards cost no Chi this turn and you draw {0} cards. Exhaust.;
+card monk/mk_quiver;Quivering Palm;2;-1;Ae;chi;3;18,3,3;24,4,4;chi3;;0;0;;;;0;Deal {0} damage. Apply {1} Vulnerable and {2} Weak.;
+card monk/mk_touchdeath;Touch of Karma;2;-1;K;chi;3;16,8;22,11;chi3;;0;0;;;;;Gain {0} Armor and {1} Thorns.;
+card monk/mk_trans;Transcendence;2;1;P;chi;3;1;1;;;0;0;mk_trans;;;;Buff: at the start of your turn gain {0} Chi.;
+card monk/mk_whirlingd;Whirling Dragon Punch;3;-1;A;chi;3;20,20;26,25;chi4;;0;0;;;;0;Deal {0} damage to all enemies (+{1}% Crit).;
+card monk/mk_agile;Agile Roll;0;-1;K;stance;1;4,4;6,5;;;0;0;;;;;Gain {0} Armor (+{1} more Armor if you are in a Stance).;
+card monk/mk_balance;Centered Form;1;-1;K;stance;1;7,5;10,7;;;0;0;;;;;Gain {0} Armor (+{1} more Armor if you changed Stances this turn).;
+card monk/mk_crane;Crane Stance;1;-1;K;stance;1;3,6;3,9;;;0;0;;;;;Enter Crane Stance (+{0} Armor per Attack played). Gain {1} Armor.;
+card monk/mk_cranewing;Crane Wing;1;-1;Ae;stance;1;6,5,4;8,7,5;;;0;0;;;;0;Deal {0} damage and gain {1} Armor (+{2} Armor in Crane Stance).;
+card monk/mk_mist;Soothing Mist;1;-1;Ka;flow;1;7,1;10,1;;hl;1;0;;;;;Heal a hero for {0}. Flow: costs {1} less Energy if drawn during your turn.;
+card monk/mk_serpent;Serpent Stance;1;-1;K;stance;1;1,1,1;1,1,2;;;0;0;;;;;Enter Serpent Stance (+{0} card drawn on turn start, +{1} Chi on Stance swap). Draw {2} card.;Enter Serpent Stance. Draw 2 cards.
+card monk/mk_serpentfang;Serpent Strike;1;-1;Ae;stance;1;6,1,1;9,2,1;;;0;0;;;;0;Deal {0} damage and apply {1} Weak (+{2} Chi in Serpent Stance).;
+card monk/mk_serpentward;Coiled Guard;1;-1;K;stance;1;8;11;;;0;0;;;;;Enter Serpent Stance and gain {0} Armor.;
+card monk/mk_shiftm;Fluid Transition;1;-1;K;stance;1;1,1;2,1;;;0;0;;;;;Cycle Stance (Tiger -> Crane -> Serpent), gain {0} Chi, and draw {1} card.;
+card monk/mk_tiger;Tiger Stance;1;-1;K;stance;1;20,3,6;20,3,9;;;0;0;;;;2;Enter Tiger Stance (+{0}% Crit, +{1} Attack dmg). Deal {2} damage to a random foe.;
+card monk/mk_tigerclaw;Tiger Claw;1;-1;Ae;stance;1;7,4,25;10,6,25;;;0;0;;;;0,1;Deal {0} damage. In Tiger Stance, deal +{1} bonus damage with +{2}% Crit.;
+card monk/mk_coils;Serpent Coils;1;-1;K;stance;2;2,1;2,2;;;0;0;;;;;Enter Serpent Stance, gain {0} Chi, and draw {1} card.;
+card monk/mk_cranerebuke;Crane Wing Counter;1;-1;Ae;stance;2;8,10;11,14;chi1;;0;0;;;;0;Enter Crane Stance. Deal {0} damage plus half your Armor (max +{1}).;
+card monk/mk_harm;Harmonize;1;0;P;stance;2;4,4;4,4;;;0;0;mk_harm;;;1;Buff: whenever you change Stances, gain {0} Armor and deal {1} damage to a random foe.;
+card monk/mk_iron;Iron Body;1;0;P;stance;2;1,5;1,5;;;0;0;mk_iron;;;1;Buff: whenever your Armor fully blocks an attack, gain {0} Chi and deal {1} damage back.;
+card monk/mk_jadewind;Refreshing Jade Wind;1;-1;Ka;stance;2;8;12;chi1;hl;0;0;;;;;Heal a hero for {0} and cleanse Weak, Poison, and Burn.;
+card monk/mk_mantis;Mantis Counter;1;-1;K;stance;2;9,4;13,6;chi1;ret;0;0;;;;;Gain {0} Armor and {1} Thorns. Retain.;
+card monk/mk_ox;Ox Charge;2;-1;Ae;stance;2;14,8;19,11;chi1;;0;0;;;;0;Deal {0} damage, Taunt this turn, and gain {1} Armor.;
+card monk/mk_pounce;Pouncing Tiger;1;-1;Ae;stance;2;1,6;1,9;;;0;0;;;;1;Enter Tiger Stance, gain {0} Chi, and deal {1} damage (guaranteed Crit if you swapped into Tiger).;
+card monk/mk_serenity_m;Way of the Crane;1;-1;Ka;stance;2;11;15;chi1;;0;0;;;;;Give a hero {0} Armor and enter Crane Stance.;
+card monk/mk_stancekick;Form Breaker;1;-1;Ae;stance;2;11,7;15,9;chi1;;0;0;;;;0;Deal {0} damage (+{1} if you changed Stances this turn).;
+card monk/mk_tigerrush;Feral Pounce;1;-1;A;stance;2;4,20;6,25;chi1;;0;0;;;;0;Enter Tiger Stance. Deal {0} damage to all enemies (+{1}% Crit).;
+card monk/mk_celestial;Celestial Unity;2;1;P;stance;3;2;2;;;0;0;mk_celestial;;;;Buff: when you enter a Stance, keep your previous Stance's bonus until end of turn ({0} Stances active on combo turns).;Buff: when you enter a Stance, keep your previous Stance's bonus until end of turn.
+card monk/mk_dragonform;Spirit of the Dragon;2;1;P;stance;3;15,1;15,1;;;0;0;mk_dragonform;;;;Buff: changing Stances grants +{0}% Crit this turn and draws {1} card (up to twice per turn).;
+card monk/mk_grandmaster;Grandmaster Kata;2;-1;A;stance;3;16,20,10;21,25,14;chi3;;0;0;;;;0;Deal {0} damage to all enemies (+{1}% Crit) and gain {2} Armor.;
+card monk/mk_stanceecho;Twin Forms;2;-1;Ae;stance;3;11;15;chi2;echo;0;0;;;;0;Cycle Stance and deal {0} damage. Echo.;
+card monk/mk_zenmed;Zen Meditation;1;-1;K;stance;3;18,12;24,16;chi2;x+hl;0;0;;;;;Gain {0} Armor and heal yourself for {1}. Exhaust.;
+card dk/d_bstrike;Blood Strike;1;-1;Ae;blood;0;5,1;7,1;;;0;0;;;;0;Deal {0} damage and gain {1} Blood Rune.;
+card dk/d_carapace;Icy Carapace;1;-1;K;frost;0;12;16;rf1;;0;0;;;;;Gain {0} Armor.;
+card dk/d_icebound;Icebound Guard;1;-1;K;frost;0;4,1;6,1;;;0;0;;;;;Gain {0} Armor and {1} Frost Rune.;
+card dk/d_guard;Bone Guard;1;-1;K;;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card dk/d_strike;Rune Strike;1;-1;Ae;;0;6;9;;;0;0;;;;0;Deal {0} damage.;
+card dk/d_plague0;Plague Strike;1;-1;Ae;death;0;5,1;7,1;;;0;0;;;;0;Deal {0} damage and gain {1} Death Rune.;
+card dk/d_bloodforge;Crimson Forge;1;-1;K;blood;1;6,1;9,1;;;0;0;;;;;Gain {0} Armor and {1} Blood Rune.;
+card dk/d_boil;Blood Boil;1;-1;A;blood;1;7,4;10,6;rb1;hl;0;0;;;;0;Deal {0} damage to all enemies and heal yourself for {1}.;
+card dk/d_btap;Blood Tap;1;-1;K;blood;1;4,2;2,2;;x;0;0;;;;0;Take {0} damage and gain {1} Blood Rune. Exhaust.;
+card dk/d_crimsoncut;Crimson Scythe;1;-1;Ae;blood;1;11,4;15,6;rb1;hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}.;
+card dk/d_drink;Blooddrinker;1;-1;Ae;blood;1;6,4;9,6;;hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}.;
+card dk/d_heartstrike;Heart Strike;1;-1;Ae;blood;1;7,3,1;10,4,1;;hl;0;0;;;;0;Deal {0} damage, heal yourself for {1}, and gain {2} Blood Rune.;
+card dk/d_hemoshield;Blood Shield;1;-1;K;blood;1;5,8;7,11;rb1;hl;0;0;;;;;Heal {0} and gain {1} Armor.;
+card dk/d_marrow;Marrowrend;2;-1;Ae;blood;1;10,6,1;14,8,1;;;0;0;;;;0;Deal {0} damage, gain {1} Armor, and gain {2} Blood Rune.;
+card dk/d_tap;Rune Tap;1;-1;K;blood;1;9,4;13,6;rb1;hl;0;0;;;;;Heal yourself for {0} and gain {1} Armor.;
+card dk/d_bloodmirror;Blood Mirror;1;-1;K;blood;2;7,8;10,11;rb1;hl;0;0;;;;;Taunt this turn, heal yourself for {0}, and gain {1} Armor.;
+card dk/d_bloodwake;Rimeblood Cleave;2;-1;Ae;blood;2;16,2,7;21,2,10;rf1+rb1;hl;0;0;;;;0;Deal {0} damage, Chill for {1} turns, and heal yourself for {2}.;
+card dk/d_consumption;Consumption;1;-1;A;blood;2;7,4;9,5;rb1;hl;0;0;;;;0;Deal {0} damage to all enemies. Heal {1} per enemy hit.;
+card dk/d_deathpact;Death Pact;1;-1;K;blood;2;16,6;22,8;rd1+rb1;hl;0;0;;;;;Heal yourself for {0} and gain {1} Armor.;
+card dk/d_dstrike;Death Strike;2;-1;Ae;blood;2;16;21;rd1+rb1;hl;0;0;;;;0;Deal {0} damage and heal for half the unblocked damage dealt.;
+card dk/d_gorefiend;Gorefiend's Grasp;1;-1;K;blood;2;1,1,8;2,2,11;rb1;;0;0;;;;;Taunt this turn, apply {0} Weak and {1} Vulnerable to all enemies, and gain {2} Armor.;
+card dk/d_markblood;Mark of Blood;1;-1;Ke;blood;2;2,1,6;3,2,9;rb1;hl;0;0;;;;;Apply {0} Weak and {1} Vulnerable. Heal yourself for {2}.;
+card dk/d_redthirst;Red Thirst;1;-1;K;blood;2;2,5;3,7;rb1;hl;0;0;;;;;Draw {0} cards and heal {1}.;
+card dk/d_tombstone;Tombstone;1;-1;K;blood;2;2,8;2,11;;x;0;0;;;;;Gain {0} Blood Runes and {1} Armor. Exhaust.;Gain 2 Blood Runes, 11 Armor, and heal 4. Exhaust.
+card dk/d_transf;Blood Transfusion;1;-1;Ka;blood;2;16;22;rb2;hl;0;0;;;;;Heal a hero for {0}.;
+card dk/d_vamp;Vampiric Blood;1;0;P;blood;2;3;3;;;0;0;d_vamp;;;;Buff: whenever you spend a Blood Rune, heal {0}.;
+card dk/d_voracious;Voracious;1;0;P;blood;2;3,2;3,2;;;0;0;d_voracious;;;0;Buff: your Blood-Rune Attacks deal +{0} damage and heal you for +{1} more.;
+card dk/d_bloodworm;Crimson Siphon;2;-1;Ae;blood;3;24,14;31,18;rf1+rd1+rb1;hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}.;
+card dk/d_bonestorm;Bonestorm;2;-1;A;blood;3;13,5;17,7;rb2;hl;0;0;;;;0;Deal {0} damage to all enemies. Heal {1} per enemy hit.;
+card dk/d_dancing;Dancing Rune Weapon;2;1;P;blood;3;5,3;5,3;rb2;;0;0;d_dancing;;;0;Buff: whenever you play an Attack that spends a Blood Rune, deal {0} bonus damage and heal {1}.;
+card dk/d_purgatory;Purgatory;1;-1;K;blood;3;1,12;1,18;rb2;x;0;0;;;;;Attacks cannot drop you below {0} HP this round. Gain {1} Armor. Exhaust.;
+card dk/d_sanguine;Sanguine Bond;1;-1;Ka;blood;3;14,1;19,1;rb2;hl;0;0;;;;;Heal a hero for {0} and gain {1} Blood Rune.;
+card dk/d_chains;Chains of Ice;1;-1;Ke;frost;1;2,1,1;3,2,1;;;0;0;;;;;Chill an enemy for {0} turns, apply {1} Weak, and gain {2} Frost Rune.;
+card dk/d_coldiron;Cold Iron;1;-1;K;frost;1;7;10;;;0;0;;;;;Gain {0} Armor. Attackers this round are Chilled.;
+card dk/d_froststrike;Frost Strike;1;-1;Ae;frost;1;11,2;15,2;rf1;;0;0;;;;0;Deal {0} damage and Chill for {1} turns.;
+card dk/d_frosttap;Rime Tap;1;-1;K;frost;1;1,8;2,10;;x+xu;0;0;;;;;Gain {0} Frost Rune and {1} Armor.;Gain 2 Frost Runes and 10 Armor. Exhaust.
+card dk/d_glacieraxe;Glacial Cleave;1;-1;A;frost;1;5,5;7,7;;;0;0;;;;0;Deal {0} damage to all enemies (+{1} to Chilled enemies).;
+card dk/d_horn;Horn of Winter;1;-1;K;frost;1;2,1;3,1;;;0;0;;;;;Draw {0} cards and gain {1} Frost Rune.;
+card dk/d_howl;Howling Blast;1;-1;A;frost;1;4,1,1;6,1,1;;;0;0;;;;0;Deal {0} damage to all enemies, Chill {1} turn, and gain {2} Frost Rune.;
+card dk/d_icytouch;Icy Touch;1;-1;Ae;frost;1;5,1,1;8,2,1;;;0;0;;;;0;Deal {0} damage, Chill {1} turn, and gain {2} Frost Rune.;
+card dk/d_oblit;Obliterate;1;-1;Ae;frost;1;10,25,6;14,25,8;rf1;;0;0;;;;0;Deal {0} damage (+{1}% Crit if Chilled) and gain {2} Armor.;
+card dk/d_rimeguard;Rime Ward;1;-1;Ka;frost;1;10,1;14,2;rf1;;0;0;;;;;Give a hero {0} Armor and Chill a random enemy for {1} turn.;
+card dk/d_runic;Runic Strike;1;-1;Ae;;1;8,4;11,6;;;0;0;;;;0;Deal {0} damage (+{1} if you spent a Rune this turn).;
+card dk/d_ams;Anti-Magic Shell;1;-1;K;;2;13;18;;x;0;0;;;;;Cleanse debuffs from yourself and gain {0} Armor. Exhaust.;
+card dk/d_emp;Runic Empowerment;1;0;P;;2;2,1;2,1;;;0;0;d_emp;;;;Buff: when you spend your {0}nd Rune in a turn, gain {1} random Rune.;
+card dk/d_fortress;Frozen Fortress;1;-1;K;frost;2;22;28;rf2;;0;0;;;;;Gain {0} Armor.;
+card dk/d_frostscythe;Frostscythe;1;-1;A;frost;2;7;10;rf1;;0;0;;;;0;Deal {0} damage to all enemies. Guaranteed Crit against Chilled enemies.;
+card dk/d_frozenpulse;Frozen Pulse;1;0;P;frost;2;3,1;3,1;;;0;0;d_frozenpulse;;;0;Buff: whenever you spend a Frost Rune, deal {0} damage and Chill a random enemy for {1} turn.;
+card dk/d_glacial;Glacial Reaper;2;-1;Ae;frost;2;8,8,14;11,11,18;rf1+rd1;;0;0;;;;1;Gain {0} Armor, then deal {1} damage plus half your Armor (max +{2}).;
+card dk/d_permafrost;Permafrost Plate;1;-1;K;frost;2;10,4;14,5;rf1;;0;0;;;;;Taunt this turn, gain {0} Armor and {1} Thorns.;
+card dk/d_pillar;Pillar of Frost;1;-1;K;frost;2;3,8;4,11;rf1;;0;0;;;;;Gain {0} Strength and {1} Armor.;
+card dk/d_shatterrune;Shattering Blow;1;-1;Ae;frost;2;11;15;rf1;;0;0;;;;0;Deal {0} damage. Guaranteed Crit if the enemy is Chilled.;
+card dk/d_talons;Icy Talons;1;0;P;frost;2;4;4;;;0;0;d_talons;;;;Buff: whenever you spend a Frost Rune, gain {0} Armor.;
+card dk/d_winter;Remorseless Winter;2;-1;A;frost;2;16,4,2;22,6,2;rf1+rb1;;0;0;;;;;Consume up to {0} of your Armor to deal that much damage + {1} to all enemies and Chill {2} turns.;
+card dk/d_bulwark;Bulwark of the Damned;2;-1;K;frost;3;24,12;32,16;rf1+rd1+rb1;hl;0;0;;;;;Gain {0} Armor, heal {1}, and Taunt this turn.;
+card dk/d_erw;Empower Rune Weapon;2;1;K;;3;1,1,1,1;1,1,1,1;;x;0;0;;;;;Gain {0} Frost, {1} Death, and {2} Blood Rune and draw {3} card. Exhaust.;
+card dk/d_mastery;Runic Mastery;2;1;P;;3;3;3;;;0;0;d_mastery;;;;Buff: you can hold {0} Runes of each kind.;
+card dk/d_sindragosa;Breath of Sindragosa;2;-1;A;frost;3;10,2;13,2;rf2;echo;0;0;;;;0;Deal {0} damage to all enemies and Chill {1} turns. Echo.;
+card dk/d_wyrm;Frostwyrm's Fury;2;-1;A;frost;3;13,2,2;18,3,2;rf2;x;0;0;;;;0;Deal {0} damage to all enemies, Chill {1} turns, and apply {2} Weak. Exhaust.;
+card dk/d_blightstrike;Blight Strike;1;-1;Ae;death;1;10,4;14,6;rd1;;0;0;;;;0;Deal {0} damage and apply {1} Poison.;
+card dk/d_claw;Clawing Shadows;1;-1;Ae;death;1;7,6;10,8;;;0;0;;;;0;Deal {0} damage (+{1} if the enemy is Poisoned).;
+card dk/d_coil;Death Coil;1;-1;Ae;death;1;11;14;rd1;;0;0;;;;0;Deal {0} damage.;
+card dk/d_fester;Festering Wound;1;-1;Ae;death;1;5,4,1;7,6,1;;;0;0;;;;0;Deal {0} damage, apply {1} Poison, and gain {2} Death Rune.;
+card dk/d_grave;Grave Pact;1;-1;K;death;1;1,7;1,10;;;0;0;;;;;Gain {0} Death Rune and {1} Armor.;
+card dk/d_grip;Death Grip;1;-1;Ke;death;1;6,2,1;9,3,1;;;0;0;;;;;Taunt this turn, gain {0} Armor, apply {1} Vulnerable, and gain {2} Death Rune.;
+card dk/d_outbreak;Outbreak;1;-1;K;death;1;5,1;7,2;rd1;;0;0;;;;;Apply {0} Poison and {1} Weak to all enemies.;
+card dk/d_rotcloud;Pestilence;1;-1;Ke;death;1;3;3;;;0;0;;;;;Apply {0} Poison to target, then copy its Poison to a random other enemy.;Apply 5 Poison to target, then copy its Poison to all other enemies.
+card dk/d_virulent;Virulent Plague;1;-1;K;death;1;3,1;5,1;;;0;0;;;;;Apply {0} Poison to all enemies and gain {1} Death Rune.;
+card dk/d_asphyx;Asphyxiate;1;0;Ke;death;2;1,2;1,2;rd1;x;0;0;;;;;Stun an enemy for {0} turn (Elites & Bosses: {1} Weak). Exhaust.;
+card dk/d_bursting;Bursting Sores;1;-1;Ae;death;2;8;11;rd1;;0;0;;;;0;Deal {0} damage and trigger the enemy's Poison immediately.;
+card dk/d_cryptward;Bonestorm Shield;1;-1;K;death;2;10,4,3;14,5,4;rd1;;0;0;;;;;Gain {0} Armor and {1} Thorns (+{2} Armor if any enemy is Poisoned).;
+card dk/d_dnd;Death and Decay;2;-1;A;death;2;10,4;13,6;rd1;;0;0;;;;0;Deal {0} damage and apply {1} Poison to all enemies.;
+card dk/d_epidemic;Epidemic;2;-1;A;death;2;12,6;16,8;rd2;;0;0;;;;0;Deal {0} damage to all enemies (+{1} to Poisoned enemies).;
+card dk/d_necro;Necrosis;1;0;P;death;2;5;5;;;0;0;d_necro;;;0;Buff: whenever you spend a Death Rune, deal {0} damage to a random enemy.;
+card dk/d_necrotic;Necrotic Wound;1;-1;Ae;death;2;13,2,5;17,2,7;rf1+rd1;;0;0;;;;0;Deal {0} damage, Chill for {1} turns, and apply {2} Poison.;
+card dk/d_plaguebearer;Ebon Plague;1;0;P;death;2;2;2;;;0;0;d_plaguebearer;;;;Buff: Poison you apply is increased by {0}.;
+card dk/d_reaper;Soul Reaper;1;-1;Ae;death;2;11,1;15,1;rd1;;0;0;;;;0;Deal {0} damage. If enemy is below half HP, deal double and gain {1} Death Rune.;
+card dk/d_scourge;Scourge Strike;2;-1;Ae;death;2;22;28;rd2;;0;0;;;;0;Deal {0} damage.;
+card dk/d_unholycommand;Dark Transformation;1;-1;K;death;2;1,4,2;1,6,2;;x;0;0;;;;1;Gain {0} Death Rune and +{1} damage on your next {2} Attacks this turn. Exhaust.;Gain 1 Death Rune, +6 damage on your next 2 Attacks this turn, and draw 1 card. Exhaust.
+card dk/d_unholyfrenzy;Unholy Frenzy;1;-1;K;death;2;3,20,1;4,25,2;rd1;;0;0;;;;;Gain {0} Strength, +{1}% Crit this turn, and draw {2} card.;
+card dk/d_abomlimb;Abomination Limb;2;1;P;death;3;5,3;7,4;rd1+rb1;;0;0;d_abomlimb;;;0;Buff: at start of turn deal {0} damage and apply {1} Poison to a random enemy.;
+card dk/d_apoc;Apocalypse;2;-1;A;death;3;15,9,2;20,12,3;rf1+rd1+rb1;x;0;0;;;;0;Deal {0} damage, apply {1} Poison and {2} Vulnerable to all enemies. Exhaust.;
+card dk/d_defile;Defile;2;-1;A;death;3;11,3;15,4;rd2;echo;0;0;;;;0;Deal {0} damage and apply {1} Poison to all enemies. Echo.;
+card dk/d_harvest;Rune Harvest;2;1;P;;3;2,5,1;2,5,1;;;0;0;d_harvest;;;;Buff: the first time each turn you spend {0}+ Runes, gain {1} Armor and draw {2} card.;
+card dk/d_lich;Lichborne;2;1;P;death;3;1;1;;;0;0;d_lich;;;;Buff: at start of turn gain {0} Rune of the kind you hold fewest of.;
+card dk/d_verdict;Reaper's Verdict;2;-1;Ae;death;3;26,20,1;33,20,2;rf1+rd1+rb1;;0;0;;;;0;Deal {0} damage (+{1}% Crit). If enemy is below half HP, refund {2} random Rune.;
+card spellblade/sb_c1;Runic Spark;0;-1;K;cantrip;0;4;6;;x+tok+eth;0;0;;;;0;Cantrip: your next Attack or Spell this turn deals +{0} damage. Vanishes at end of turn.;
+card spellblade/sb_c2;Expose Rune;0;-1;Ke;cantrip;0;1;2;;x+tok+eth;0;0;;;;;Cantrip: apply {0} Vulnerable. Vanishes at end of turn.;
+card spellblade/sb_c3;Glimmer Aegis;0;-1;K;cantrip;0;4;6;;x+tok+eth;0;0;;;;;Cantrip: gain {0} Armor. Vanishes at end of turn.;
+card spellblade/sb_c4;Quick Scry;0;-1;K;cantrip;0;2;3;;x+tok+eth;0;0;;;;;Cantrip: Scry {0}. Vanishes at end of turn.;
+card spellblade/sb_c5;Ley Flux;0;-1;K;cantrip;0;1;2;;x+tok+eth+keepDisc;0;0;;;;;Cantrip: your next card this turn costs {0} fewer Arcane Charge. Vanishes at end of turn.;
+card spellblade/sb_ward;Runic Ward;1;-1;K;arcane;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card spellblade/sb_bolt;Force Bolt;1;-1;Se;arcane;0;5,1;8,1;;;0;0;;;;0;Deal {0} damage. If you paid Energy for this, gain {1} Arcane Charge.;Deal 8 damage. If you paid Energy for this, gain 1 Arcane Charge.
+card spellblade/sb_slash;Blade Slash;1;-1;Ae;;0;6;9;;;0;0;;;;0;Deal {0} damage.;
+card spellblade/sb_chargecut;Charged Cut;1;-1;Ae;arcane;0;12;16;charges2;;0;0;;;;0;Deal {0} damage.;
+card spellblade/sb_aegisblade;Aegis Slash;1;-1;Ae;arcane;1;8,6;11,8;charges1;;0;0;;;;0;Deal {0} damage and gain {1} Armor.;
+card spellblade/sb_barrier;Mana Barrier;1;-1;K;arcane;1;10;14;charges1;;0;0;;;;;Gain {0} Armor.;
+card spellblade/sb_blink;Blink Strike;1;-1;Ae;;1;6,5;8,7;;;0;0;;;;0;Deal {0} damage and gain {1} Armor.;
+card spellblade/sb_counterspell;Counterblade;1;-1;K;arcane;1;6,3;9,4;;;0;0;;;;;Gain {0} Armor and {1} Thorns.;
+card spellblade/sb_crystalparry;Crystalline Parry;1;-1;K;arcane;1;7,1;10,1;;;0;0;;;;;Gain {0} Armor and {1} Arcane Charge.;
+card spellblade/sb_disrupt;Spellbreak;1;-1;Ae;arcane;1;6,2;9,3;;;0;0;;;;0;Deal {0} damage and apply {1} Weak.;
+card spellblade/sb_phase;Phase Step;1;-1;K;arcane;1;8;11;charges1;ret;0;0;;;;;Gain {0} Armor. Retain.;
+card spellblade/sb_runefeint;Runic Feint;1;-1;Se;arcane;1;4,1,5;6,1,7;;;0;0;;;;0;Deal {0} damage (+{1} Charge) and gain {2} Armor.;
+card spellblade/sb_runeshield;Rune Aegis;1;-1;Ka;arcane;1;10;14;charges1;;0;0;;;;;Give a hero {0} Armor.;
+card spellblade/sb_frostblade;Glacial Blade;1;-1;Ae;frost;2;10,2,6;14,2,9;charges2;;0;0;;;;0;Deal {0} damage, Chill {1} turns, and gain {2} Armor.;
+card spellblade/sb_guard;Spellguard;1;-1;K;arcane;2;15;20;charges2;;0;0;;;;;Gain {0} Armor.;
+card spellblade/sb_manaabsorb;Absorb Magic;1;-1;K;arcane;2;7,2;10,2;;;0;0;;;;;Cleanse debuffs, gain {0} Armor and {1} Arcane Charges.;
+card spellblade/sb_manasiphon;Mana Render;2;-1;Se;arcane;2;10,1,6;14,1,9;;;0;0;;;;0;Remove an enemy's Armor, deal {0} damage (+{1} Charge), and gain {2} Armor.;
+card spellblade/sb_runebound;Runebound Aegis;1;-1;K;arcane;2;11;15;charges1;;0;0;;;;;Gain {0} Armor and cleanse Weak, Vulnerable, Poison, and Burn.;
+card spellblade/sb_silence;Arcane Silence;1;0;Ke;arcane;2;1,2;1,2;charges2;x;0;0;;;;;Stun an enemy for {0} turn (Elites & Bosses: {1} Weak). Exhaust.;
+card spellblade/sb_siphon;Siphon Blade;1;-1;Ae;;2;11,6;15,8;charges2;hl;0;0;;;;0;Deal {0} damage and heal yourself for {1}.;
+card spellblade/sb_spellparry_u;Runic Riposte;1;0;P;arcane;2;1,5;1,5;;;0;0;sb_spellparry_u;;;1;Buff: when your Armor fully blocks an attack, gain {0} Arcane Charge and deal {1} damage back.;
+card spellblade/sb_vortex;Blade Vortex;2;-1;A;arcane;2;9,8;13,11;charges2;;0;0;;;;0;Deal {0} damage to all enemies and gain {1} Armor.;
+card spellblade/sb_wardweave;Warding Weave;1;0;P;arcane;2;3;3;;;0;0;sb_wardweave;;;;Buff: whenever you play a Spell you paid Energy for, gain {0} Armor.;
+card spellblade/sb_aegismaster;Prismatic Aegis;2;-1;K;arcane;3;20,6;26,8;charges3;;0;0;;;;;Gain {0} Armor and {1} Thorns.;
+card spellblade/sb_astralstep;Astral Shift;1;0;K;arcane;3;16,2;20,2;charges3;x;0;0;;;;;Gain {0} Armor and draw {1} cards. Exhaust.;
+card spellblade/sb_leechblade;Soulrender Blade;2;-1;Ae;arcane;3;24;31;charges4;hl;0;0;;;;0;Deal {0} damage and heal yourself for half the unblocked damage.;
+card spellblade/sb_runicbulwark;Runic Bastion;2;1;P;arcane;3;2,6;2,6;;;0;0;sb_runicbulwark;;;;Buff: whenever you spend {0}+ Arcane Charges on a card, gain {1} Armor.;
+card spellblade/sb_cantripbolt;Arcane Flourish;1;-1;Se;cantrip;1;6,1,1;6,1,1;;;0;0;;;;0;Deal {0} damage (+{1} Charge). If you played an Attack this turn, gain {2} random Cantrip.;Deal 9 damage (+1 Charge). If you played an Attack this turn, gain 1 upgraded Cantrip.
+card spellblade/sb_cantripfeint;Flicker Feint;1;-1;K;cantrip;1;7,1;7,1;;;0;0;;;;;Gain {0} Armor. If you played both a Spell and an Attack this turn, gain {1} random Cantrip.;Gain 10 Armor. If you played both a Spell and an Attack this turn, gain 1 upgraded Cantrip.
+card spellblade/sb_edge;Runic Rip;1;-1;Ae;arcane;1;7,4;10,5;;;0;0;;;;0;Deal {0} damage (+{1} if you played a Skill this turn).;
+card spellblade/sb_finisher1;Combo Slash;1;-1;Ae;cantrip;1;7,1;7,1;;;0;0;;;;0;Deal {0} damage. If you played a Spell this turn, gain {1} random Cantrip.;Deal 10 damage. If you played a Spell this turn, gain 1 upgraded Cantrip.
+card spellblade/sb_finisher2;Imbued Thrust;1;-1;Ae;arcane;1;11,4;15,5;charges1;;0;0;;;;0;Deal {0} damage (+{1} if you played a Spell this turn).;
+card spellblade/sb_parry;Runic Deflection;1;-1;K;arcane;1;9,4;12,6;charges1;;0;0;;;;1;Gain {0} Armor and your next Attack this turn deals +{1} damage.;
+card spellblade/sb_quickcant;Imbue Frostblade;1;-1;K;frost;1;5,4,1;7,6,2;;;0;0;;;;1;Gain {0} Armor. Your next Attack this turn deals +{1} damage and Chills for {2} turn.;
+card spellblade/sb_spellthief;Siphoning Cut;1;-1;Ae;arcane;1;9,1;12,2;charges1;;0;0;;;;0;Deal {0} damage, apply {1} Weak, and remove enemy Armor.;
+card spellblade/sb_tricker;Imbue Stormblade;1;-1;K;nature;1;1,5;2,7;;;0;0;;;;1;Draw {0} card. Your next Attack this turn arcs {1} damage to all other enemies.;
+card spellblade/sb_cantripcrit;Keen Imbuement;1;-1;Ae;arcane;2;11,25;15,30;charges1;;0;0;;;;0;Deal {0} damage (+{1}% Crit if you played a Spell this turn).;
+card spellblade/sb_cantripdraw;Spellstorm Slash;2;-1;Ae;arcane;2;15,3;20,4;charges2;;0;0;;;;0;Deal {0} damage and Scry {1}.;
+card spellblade/sb_cantripward;Arcane Edgework;1;0;P;arcane;2;3;3;;;0;0;sb_cantripward;;;0;Buff: whenever you play a Spell, your next Attack this turn deals +{0} damage.;
+card spellblade/sb_cmastery;Cantrip Mastery;1;0;P;cantrip;2;1;1;;;0;0;sb_cmastery;;;;Buff: whenever you complete a Spell -> Attack combo (once per turn), gain {0} random Cantrip.;
+card spellblade/sb_ethereal;Ethereal Edge;1;-1;Se;arcane;2;8,1,4;11,1,6;;ret;0;0;;;;0,2;Deal {0} damage (+{1} Charge) and your next Attack deals +{2} damage. Retain.;
+card spellblade/sb_minor;Runic Temper;1;0;P;arcane;2;4;4;;;0;0;sb_minor;;;0;Buff: at the start of your turn, your first Attack deals +{0} damage.;
+card spellblade/sb_mirror;Mirror Blade;1;-1;Ae;cantrip;2;14,1;14,1;charges2;;0;0;;;;0;Deal {0} damage. If you played a Spell this turn, gain {1} random Cantrip.;Deal 18 damage. If you played a Spell this turn, gain 1 upgraded Cantrip.
+card spellblade/sb_prismcut;Prismatic Slash;1;-1;Ae;arcane;2;14,25,2;18,30,3;charges2;;0;0;;;;0;Deal {0} damage (+{1}% Crit) and Scry {2}.;
+card spellblade/sb_spellchain;Double Imbuement;1;-1;K;arcane;2;5,1;7,2;charges2;;0;0;;;;0;Your next Attack this turn hits a second time for {0} damage. Draw {1} card.;
+card spellblade/sb_storm;Spellweave Finale;2;-1;A;cantrip;2;12,1;12,1;charges2;;0;0;;;;0;Deal {0} damage to all enemies. If you played a Spell this turn, gain {1} random Cantrip.;Deal 16 damage to all enemies. If you played a Spell this turn, gain 1 upgraded Cantrip.
+card spellblade/sb_cantripweave;Spellthread;2;1;P;arcane;3;3,1,4;3,1,4;;;0;0;sb_cantripweave;;;;Buff: completing a {0}-card Spell-Attack-Spell or Attack-Spell-Attack turn draws {1} card and grants {2} Armor.;
+card spellblade/sb_echoingcant;Resonant Blade;2;1;P;arcane;3;2;2;;;0;0;sb_echoingcant;;;;Buff: your Charge-spending Attacks also grant +{0} Focus for the turn.;
+card spellblade/sb_grandcant;Tome of Mastery;2;1;K;cantrip;3;2,8;2,8;charges3;x;0;0;;;;;Gain {0} distinct Cantrips and {1} Armor. Exhaust.;Gain 2 distinct upgraded Cantrips and 10 Armor. Exhaust.
+card spellblade/sb_nexusstrike;Runic Sever;2;-1;Ae;arcane;3;22,2;28,3;charges3;;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable.;
+card spellblade/sb_aetherbolt;Aether Lance;1;-1;Se;arcane;1;6,1,4;8,1,6;;;0;0;;;;0;Deal {0} damage (+{1} Charge). Deals +{2} more if you played an Attack this turn.;
+card spellblade/sb_elem;Elemental Edge;1;-1;Ae;nature;1;11,1;15,2;charges2;;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable.;
+card spellblade/sb_flame;Shock Rune;1;-1;Se;nature;1;6,1,1;9,2,1;;;0;0;;;;0;Deal {0} damage and apply {1} Weak (+{2} Charge).;
+card spellblade/sb_focus;Arcane Focus;1;-1;K;arcane;1;2,1;3,1;;;0;0;;;;;Gain {0} Focus and {1} Arcane Charge.;
+card spellblade/sb_frost;Frost Rune;1;-1;Se;frost;1;5,1,1;8,2,1;;;0;0;;;;0;Deal {0} damage and Chill for {1} turn (+{2} Charge).;
+card spellblade/sb_frostcut;Glacial Edge;1;-1;Ae;frost;1;9,1;12,2;charges1;;0;0;;;;0;Deal {0} damage and Chill for {1} turn.;
+card spellblade/sb_lunge;Spell Lunge;1;-1;Ae;;1;11,1;15,1;charges2;;0;0;;;;0;Deal {0} damage and draw {1} card.;
+card spellblade/sb_missile;Magic Missile;1;-1;S;arcane;1;3,3,1;4,3,1;;;0;0;;;;0;Deal {0} damage to a random enemy {1} times (+{2} Charge).;
+card spellblade/sb_study;Quick Study;1;-1;K;arcane;1;2;3;;;0;0;;;;;Draw {0} cards.;
+card spellblade/sb_surge;Spell Surge;1;-1;Se;arcane;1;5,1;7,1;;;0;0;;;;0;Deal {0} damage and gain {1} extra Arcane Charge.;
+card spellblade/sb_sweep;Arc Sweep;1;-1;A;;1;9;13;charges2;;0;0;;;;0;Deal {0} damage to all enemies.;
+card spellblade/sb_twin;Twin Slash;1;-1;Ae;;1;5;7;charges1;;0;0;;;;0;Deal {0} damage twice.;
+card spellblade/sb_weavestrike;Spellweave Strike;1;-1;Ae;arcane;1;7,2;10,2;;;0;0;;;;0;Deal {0} damage. If your previous card this turn was a Spell, gain {1} Arcane Charges.;
+card spellblade/sb_chromatic;Chromatic Pulse;1;-1;S;arcane;2;5,1,1;8,1,1;;;0;0;;;;0;Deal {0} damage to all enemies (+{1} Charge; +{2} more Charge if you played an Attack this turn).;
+card spellblade/sb_cleaver;Rune Cleaver;2;-1;Ae;arcane;2;22;28;charges3;;0;0;;;;0;Deal {0} damage.;
+card spellblade/sb_discharge;Arcane Nova;2;-1;S;arcane;2;18;24;charges4;;0;0;;;;0;Deal {0} damage to all enemies.;
+card spellblade/sb_flow;Runic Flow;1;0;P;arcane;2;3,1;3,1;;;0;0;sb_flow;;;;Buff: whenever you spend {0}+ Arcane Charges on a card, draw {1} card.;
+card spellblade/sb_harmony;Harmonic Strike;2;-1;Ae;arcane;2;16,2,2;21,3,3;charges3;;0;0;;;;0;Deal {0} damage and gain {1} Focus and {2} Strength.;
+card spellblade/sb_linger;Lingering Magic;1;0;P;arcane;2;2,1;2,1;;;0;0;sb_linger;;;;Buff: the first time you spend {0}+ Arcane Charges each turn, refund {1}.;
+card spellblade/sb_over;Overcharge;1;-1;K;arcane;2;3,1;4,1;;x;0;0;;;;;Gain {0} Arcane Charges and draw {1} card. Exhaust.;
+card spellblade/sb_reson;Resonance;1;0;P;arcane;2;3;3;;;0;0;sb_reson;;;0;Buff: your Charge-spending Attacks deal +{0} damage.;
+card spellblade/sb_runedetonate;Runic Detonation;2;-1;Se;arcane;2;20,25,1;26,25,2;charges3;;0;0;;;;0;Deal {0} damage (+{1}% Crit) and apply {2} Vulnerable.;
+card spellblade/sb_thunder;Thunder Rune;2;-1;S;nature;2;7,1,1;10,2,1;;;0;0;;;;0;Deal {0} damage and apply {1} Weak to all enemies (+{2} Charge).;
+card spellblade/sb_weave;Weave Tempo;1;-1;Ae;arcane;2;8,5,1;11,7,1;;;0;0;;;;0,1;Deal {0} damage. If the card you played just before this was a Spell you paid Energy for, deal +{1} damage and gain {2} Arcane Charge.;
+card spellblade/sb_ascend;Spellblade Ascendant;2;1;P;arcane;3;1,1;1,1;;;0;0;sb_ascend;;;;Buff: your Charge-spending cards cost {0} fewer Arcane Charge (min {1}).;
+card spellblade/sb_bladesong;Bladesong;2;1;P;arcane;3;3,3,3;3,3,3;;;0;0;sb_bladesong;;;1;Buff: alternating Spell and Attack grants {0} Armor and +{1} damage on that card (up to {2} times per turn).;
+card spellblade/sb_conduit;Ley Conduit;1;0;K;arcane;3;2,2;2,3;charges3;x;0;0;;;;;Gain {0} Energy and draw {1} cards. Exhaust.;
+card spellblade/sb_echo;Echo of Steel;2;-1;Ae;arcane;3;13;17;charges3;echo;0;0;;;;0;Deal {0} damage. Echo.;
+card spellblade/sb_final;Arcane Annihilation;3;-1;Se;arcane;3;30,20;38,25;charges5;;0;0;;;;0;Deal {0} damage (+{1}% Crit).;
+card spellblade/sb_rift;Blade Rift;2;-1;Ae;arcane;3;24,2;31,3;charges4;ret;0;0;;;;0;Deal {0} damage and apply {1} Vulnerable. Retain.;
+card spellblade/sb_tempest;Blade Tempest;2;-1;A;;3;18,25;24,25;charges4;;0;0;;;;0;Deal {0} damage to all enemies (+{1}% Crit).;
+card paladin/pa_judge;Judgment;1;-1;Ae;holy;0;11,2,1,4,2;15,3,1,4,2;seals1;hl;0;0;;;;0,3;Deal {0} damage and apply {1} Mark of Judgment (each hit consumes {2} Mark for +{3} Holy dmg & heals attacker {4}).;Deal 15 damage and apply 3 Mark of Judgment.
+card paladin/pa_glory;Word of Glory;1;-1;Ka;holy;0;6;9;;hl;0;0;;;;;Heal a hero for {0}.;
+card paladin/pa_protect;Hand of Protection;1;-1;Ka;ward;0;5,1,1;8,1,1;;;0;0;;;;;Give a hero {0} Armor and {1} Ward. Gain {2} Seal.;
+card paladin/pa_guard;Shield of Light;1;-1;K;holy;0;5;8;;;0;0;;;;;Gain {0} Armor.;
+card paladin/pa_strike;Crusader Strike;1;-1;Ae;;0;6;9;;;0;0;;;;0;Deal {0} damage.;
+card paladin/pa_avenger;Avenger's Blade;1;-1;Ae;seal;1;11;14;seals1;;0;0;;;;0;Deal {0} damage.;
+card paladin/pa_brand;Radiant Rebuke;1;-1;Ke;holy;1;6,1,1;9,2,1;;;0;0;;;;0;Deal {0} Holy damage, apply {1} Weak, and gain {2} Seal.;
+card paladin/pa_consecblade;Consecrated Blade;1;-1;Ae;holy;1;7,8,1;10,12,1;;;0;0;;;;0;Deal {0} damage, remove up to {1} enemy Armor, and gain {2} Seal.;
+card paladin/pa_consecrate;Consecration;2;-1;S;holy;1;8,1;11,2;;;0;0;;;;0;Deal {0} Holy damage and apply {1} Weak to all enemies.;
+card paladin/pa_dstorm;Divine Storm;1;-1;A;holy;1;7;10;seals1;;0;0;;;;0;Deal {0} damage to all enemies.;
+card paladin/pa_exorcism;Exorcism;1;-1;Se;holy;1;7,6,1;10,8,1;;;0;0;;;;0;Deal {0} damage (+{1} and +{2} Seal if enemy has Judgment, Weak, or Vulnerable).;
+card paladin/pa_hammer;Hammer of Wrath;2;-1;Ae;holy;1;11,8;15,11;;hl;0;0;;;;0;Deal {0} damage (+{1} if enemy is below half health).;
+card paladin/pa_justicemark;Sentence of Light;1;-1;Ae;holy;1;6,2;9,3;;;0;0;;;;0;Deal {0} damage and apply {1} Mark of Judgment.;
+card paladin/pa_smite_p;Holy Smite;1;-1;Se;holy;1;6,1,1;9,1,1;;;0;0;;;;0;Deal {0} damage. If enemy has Mark of Judgment, gain {1} Seal and draw {2} card.;
+card paladin/pa_verdict;Templar's Verdict;2;-1;Ae;seal;1;18;24;seals1;;0;0;;;;0;Deal {0} damage.;
+card paladin/pa_censure;Censure;1;-1;Se;holy;2;11,2;14,3;seals1;;0;0;;;;0;Deal {0} Holy damage and apply {1} Vulnerable.;
+card paladin/pa_divinepurpose;Divine Purpose;1;0;P;seal;2;1,5;1,5;;;0;0;pa_divinepurpose;;;;Buff: whenever Mark of Judgment triggers, gain {0} Armor (max {1}/turn).;
+card paladin/pa_inquisbrand;Inquisitor's Brand;1;-1;Ae;holy;2;8,5,2;11,7,2;;;0;0;;;;0,1;Deal {0} damage. If enemy has Mark of Judgment, deal +{1} Holy damage and gain {2} Seals.;
+card paladin/pa_judgmentall;Mass Judgment;1;-1;K;holy;2;1,1;2,2;seals2;;0;0;;;;;Apply {0} Mark of Judgment and {1} Vulnerable to all enemies.;
+card paladin/pa_purgingflame;Purging Verdict;1;-1;Se;holy;2;3,11;5,15;seals1;;0;0;;;;1;Remove an enemy's Armor and Strength (up to {0}), and deal {1} Holy damage.;
+card paladin/pa_radiant;Radiant Charge;1;-1;Ae;seal;2;14,1;18,1;seals2;;0;0;;;;0;Deal {0} damage and draw {1} card.;
+card paladin/pa_radiantverd;Radiant Decree;2;-1;A;seal;2;13,25;17,25;seals2;;0;0;;;;0;Deal {0} damage to all enemies (+{1}% Crit against enemies with Judgment or Vulnerable).;
+card paladin/pa_solar;Radiant Lance;1;-1;Se;holy;2;14,25;18,30;seals2;;0;0;;;;0;Deal {0} Holy damage (+{1}% Crit).;
+card paladin/pa_tithe;Tithe;1;-1;K;seal;2;10,2,2;6,2,3;;x;0;0;;ok;;;Pay {0} gold: gain {1} Seals and draw {2} card. Exhaust.;
+card paladin/pa_wake;Wake of Ashes;2;-1;A;holy;2;13,1;17,2;seals2;;0;0;;;;0;Deal {0} Holy damage and apply {1} Weak to all enemies.;
+card paladin/pa_ashen;Sanctified Ground;3;-1;S;holy;3;20,2,10;26,3,14;seals3;x+hl;0;0;;;;0;Deal {0} Holy damage, apply {1} Mark of Judgment to all enemies, and heal most wounded ally {2}. Exhaust.;
+card paladin/pa_divinetoll;Divine Toll;2;-1;S;holy;3;14,2;18,3;seals3;;0;0;;;;0;Deal {0} damage and apply {1} Mark of Judgment to all enemies.;
+card paladin/pa_final;Final Verdict;2;-1;Ae;seal;3;25,20;32,20;seals3;ret;0;0;;;;0;Deal {0} damage (+{1}% Crit). Retain.;
+card paladin/pa_highlord;Highlord's Judgment;2;1;P;holy;3;3;3;;;0;0;pa_highlord;;;;Buff: Mark of Judgment deals +{0} more Holy damage per stack consumed.;
+card paladin/pa_sanctified;Sanctified Wrath;2;-1;S;holy;3;16,2;21,3;seals3;;0;0;;;;0;Deal {0} Holy damage and apply {1} Vulnerable to all enemies.;
+card paladin/pa_sentence;Execution Sentence;3;-1;Ae;seal;3;30,3,2;38,4,3;seals4;;0;0;;;;0;Deal {0} damage, apply {1} Mark of Judgment, and apply {2} Vulnerable.;
+card paladin/pa_blessedmend;Blessed Mending;1;-1;Ka;holy;1;6,1;9,1;;hl;0;0;;;;;Heal a hero for {0} and gain {1} Seal.;
+card paladin/pa_bulwark;Guardian's Bulwark;2;-1;Ka;holy;1;9,1;12,1;;;0;0;;;;;Give a hero {0} Armor; you gain the same and {1} Seal.;
+card paladin/pa_cleanse;Cleanse;1;-1;Ka;holy;1;1,1;2,1;;;0;0;;;;;Cleanse debuffs from a hero, draw {0} card, and gain {1} Seal.;
+card paladin/pa_flash;Flash of Light;1;-1;Ka;holy;1;7;10;;hl;0;0;;;;;Heal a hero for {0}.;
+card paladin/pa_inter;Hand of Sacrifice;1;-1;Ka;ward;1;6,1;9,2;;;0;0;;;;;Give another hero {0} Armor, Intercept attacks aimed at them this round, and gain {1} Seal.;Give another hero 9 Armor, Intercept attacks aimed at them, and gain 2 Seals.
+card paladin/pa_intervene;Intervene;1;-1;Ka;ward;1;7;10;;;0;0;;;;;Give a hero {0} Armor and Intercept single-target attacks aimed at them this round.;
+card paladin/pa_might;Blessing of Might;1;-1;Ka;holy;1;3,1;4,1;;;0;0;;;;;Give one hero {0} Strength and gain {1} Seal.;
+card paladin/pa_renewal;Light of Renewal;1;-1;Ka;holy;1;4,1;5,1;;;0;0;;;;;Give a hero {0} Renew and gain {1} Seal.;
+card paladin/pa_sanct;Sacred Shield;1;-1;Ka;ward;1;7,1;10,1;;;0;0;;;;;Give a hero {0} Armor and {1} Ward.;
+card paladin/pa_vigil;Vigil;1;-1;K;seal;1;7,1;10,1;;;0;0;;;;;Gain {0} Armor and {1} Seal.;
+card paladin/pa_vow;Vow of Devotion;1;-1;K;seal;1;6,1;8,2;;ret+x;0;0;;;;;Gain {0} Armor and {1} Seal. Retain. Exhaust.;
+card paladin/pa_wisdom;Blessing of Wisdom;1;-1;Ka;holy;1;3,1;4,1;;;0;0;;;;;Give one hero {0} Focus and gain {1} Seal.;
+card paladin/pa_bastion_p;Bastion of Light;1;-1;K;seal;2;2,6;3,8;;x;0;0;;;;;Gain {0} Seals and {1} Armor. Exhaust.;
+card paladin/pa_beacon;Beacon of Light;1;0;P;seal;2;3;3;;;0;0;pa_beacon;;;;Buff: whenever you spend Seals, the most wounded hero heals {0} per Seal.;
+card paladin/pa_faithshield;Shield of Faith;1;-1;Ka;ward;2;10,1;14,1;seals1;ret;0;0;;;;;Give a hero {0} Armor and {1} Ward. Retain.;
+card paladin/pa_holyprism;Holy Prism;1;-1;Sa;holy;2;10,7;14,10;seals1;hl;0;0;;;;1;Heal a hero for {0} and deal {1} Holy damage to all enemies.;
+card paladin/pa_kings;Blessing of Kings;2;-1;Ka;holy;2;2,2,10,1,2;3,3,14,1,2;;x;0;0;;;;;Give one hero {0} Strength, {1} Focus, {2} Armor, and {3} Ward. Gain {4} Seals. Exhaust.;
+card paladin/pa_martyr;Martyr's Gift;1;-1;Ka;holy;2;5,15,1;4,20,1;;hl;0;0;;;;0;Take {0} damage: heal a hero for {1} and gain {2} Seal.;
+card paladin/pa_oathward;Oath of the Shield;1;-1;Ka;ward;2;12,1;16,1;seals1;;0;0;;;;;Give a hero {0} Armor, {1} Ward, and Intercept for them.;
+card paladin/pa_sanctuary;Sanctuary Blessing;1;-1;Ka;ward;2;1,1;1,1;;;0;0;;;;;Cleanse debuffs from a hero, give them {0} Ward, and gain {1} Seal.;Cleanse debuffs from a hero, give them 6 Armor, 1 Ward, and gain 1 Seal.
+card paladin/pa_shock;Holy Shock;1;-1;Ka;holy;2;6,6;9,9;;hl;0;0;;;;1;Heal a hero for {0} and deal {1} Holy damage to a random enemy.;
+card paladin/pa_zeal;Zeal;1;0;P;seal;2;1;1;;;0;0;pa_zeal;;;;Buff: the first time each turn you give Armor or Ward to a hero, gain {0} Seal.;
+card paladin/pa_aegislight;Aegis of the Light;1;-1;Ka;ward;3;14,1,10;19,1,14;seals2;hl;0;0;;;;;Give a hero {0} Armor, {1} Ward, and heal them for {2}.;
+card paladin/pa_devotion;Devotion Watch;2;1;P;holy;3;5;5;;;0;0;pa_devotion;;;;Buff: at start of turn the most wounded hero gains {0} Armor.;
+card paladin/pa_dshield;Divine Shield;2;-1;Ka;holy;3;1,10;2,12;seals2;x;0;0;;;;;A hero becomes Immune for {0} turn and gains {1} Armor. Exhaust.;
+card paladin/pa_guardian_p;Guardian of Ancient Kings;2;-1;Ka;ward;3;18,2,12;24,2,18;seals2;x;0;0;;;;;Give a hero {0} Armor, {1} Ward, and Guardian Spirit (stays at {2} HP). Exhaust.;
+card paladin/pa_layon;Lay on Hands;2;-1;Ka;holy;3;28;38;seals2;x+hl;0;0;;;;;Heal a hero for {0} and cleanse all debuffs. Exhaust.;
+card paladin/pa_lighthammer;Light's Hammer;2;-1;S;holy;3;13,2,9;18,2,12;seals2;hl;0;0;;;;0;Deal {0} damage to all enemies and heal the {1} most wounded heroes for {2}.;
+card paladin/pa_avenger_s;Avenger's Shield;2;-1;A;holy;1;7,7;10,10;;;0;0;;;;0;Deal {0} damage to all enemies and gain {1} Armor.;
+card paladin/pa_blessedham;Blessed Hammer;1;-1;A;holy;1;5,4;7,6;;;0;0;;;;0;Deal {0} damage to all enemies and gain {1} Armor.;
+card paladin/pa_defense;Righteous Defense;1;-1;K;holy;1;7,1;10,1;;;0;0;;;;;Taunt this turn, gain {0} Armor, and gain {1} Seal.;
+card paladin/pa_rebuke;Rebuke;1;-1;Ae;;1;6,1;8,2;;;0;0;;;;0;Deal {0} damage and apply {1} Weak.;
+card paladin/pa_reckoning;Reckoning;1;-1;Ae;holy;1;6,1;9,1;;;0;0;;;;0;Deal {0} damage, Taunt this turn, and gain {1} Seal.;
+card paladin/pa_retstrike;Retributive Strike;1;-1;Ae;holy;1;7,6;10,8;;;0;0;;;;0;Deal {0} damage (+{1} if you or an ally were attacked since your last turn).;
+card paladin/pa_shieldbash;Shield of the Righteous;1;-1;Ae;holy;1;9,7;12,10;seals1;;0;0;;;;0;Deal {0} damage and gain {1} Armor.;
+card paladin/pa_shieldglare;Shield Glare;1;-1;K;holy;1;1,5,1;2,7,1;;;0;0;;;;;Apply {0} Weak to all enemies, gain {1} Armor, and gain {2} Seal.;
+card paladin/pa_tauntward;Stalwart Challenge;1;-1;K;ward;1;1,1;1,1;;;0;0;;;;;Taunt this turn and gain {0} Ward and {1} Seal.;Taunt this turn, gain 5 Armor, 1 Ward, and 1 Seal.
+card paladin/pa_thorns_p;Holy Spikes;1;-1;K;holy;1;5,4;7,6;;;0;0;;;;;Gain {0} Armor and {1} Thorns.;
+card paladin/pa_zealstrike;Zealous Strike;1;-1;Ae;seal;1;6,1;9,1;;;0;0;;;;0;Deal {0} damage. If you have Thorns or Armor, gain {1} Seal.;
+card paladin/pa_crusade;Crusader Rush;2;-1;Ae;;2;9;12;seals1;;0;0;;;;0;Deal {0} damage twice.;
+card paladin/pa_eye4eye;Eye for an Eye;1;-1;K;holy;2;1,7;1,10;seals1;;0;0;;;;;Gain {0} Ward and {1} Thorns.;
+card paladin/pa_fury;Righteous Fury;1;0;P;seal;2;1;1;;;0;0;pa_fury;;;;Buff: the first time you spend Seals each turn, gain {0} Strength.;
+card paladin/pa_justice;Hammer of Justice;2;-1;Ae;holy;2;10,2;14,2;;x;0;0;;;;0;Deal {0} damage and Stun the enemy (Elites & Bosses: {1} Weak). Exhaust.;
+card paladin/pa_oathret;Oath of Retribution;1;0;P;holy;2;3;3;;;0;0;pa_oathret;;;;Buff: whenever you or an ally you Warded is attacked, gain {0} Thorns.;
+card paladin/pa_penitent;Penitent Smash;2;-1;Ae;holy;2;16,10;22,13;seals2;;0;0;;;;0;Deal {0} damage, gain {1} Armor, and Taunt this turn.;
+card paladin/pa_retaura;Retribution Stance;1;0;P;seal;2;1,4;1,4;;;0;0;pa_retaura;;;1;Buff: when your Armor blocks an attack completely, gain {0} Seal and deal {1} damage back.;
+card paladin/pa_seraphim;Seraphim;2;-1;K;holy;2;3,8,1;4,11,1;;;0;0;;;;;Gain {0} Strength, {1} Armor, and {2} Seal.;
+card paladin/pa_templarrip;Templar's Riposte;1;-1;Ae;holy;2;8,5,3,1;11,7,4,1;;;0;0;;;;0;Deal {0} damage, gain {1} Armor and {2} Thorns (+{3} Seal if you have Armor).;
+card paladin/pa_thornburst;Radiant Thorns;1;-1;A;holy;2;6;9;seals1;;0;0;;;;0;Deal {0} damage plus your Thorns to all enemies.;
+card paladin/pa_venge;Shield of Vengeance;2;-1;K;seal;2;10,5,1;14,7,1;;;0;0;;;;;Gain {0} Armor, {1} Thorns, and {2} Seal.;
+card paladin/pa_finalstand;Final Stand;2;-1;K;ward;3;18,1,7;24,1,10;seals2;;0;0;;;;;Taunt this turn, gain {0} Armor, {1} Ward, and {2} Thorns.;
+card paladin/pa_inquis;Inquisition;2;1;P;seal;3;1;1;;;0;0;pa_inquis;;;;Buff: the first time you spend Seals each turn, refund {0} Seal.;
+card paladin/pa_retribution_r;Avenging Wrath;2;1;P;holy;3;2,15;2,15;seals2;;0;0;pa_retribution_r;;;0;Buff: your Attacks deal +{0} damage and have +{1}% Crit.;
+card paladin/pa_sealmight;Seal of Might;2;1;P;seal;3;3,3;3,3;;;0;0;pa_sealmight;;;0;Buff: your Attacks that spend Seals deal +{0} damage and grant you {1} Armor.;
+card paladin/pa_vengstrike;Vengeance Hammer;2;-1;Ae;holy;3;15;20;seals3;;0;0;;;;0;Deal {0} damage. Echo if you have Thorns or Armor.;
+card neutral/x_dazed;Dazed;0;-1;K;;0;;;;tok+eth+un;0;0;;;;;Cannot be played. Gone at the end of the turn.;
+card neutral/x_frozen;Frozen Solid;1;-1;K;frost;0;;;;x+tok;0;0;;;;;Does nothing. Removed for this fight when played.;
+card neutral/x_madness;Madness;0;-1;K;shadow;0;;;;tok+un;0;2;;;;;Cannot be played. While in your hand at the end of the turn, lose 2 HP.;
+class warrior;Warrior;80;p_warrior;resolve;w_strike,w_strike,w_strike,w_strike,w_guard,w_guard,w_guard,w_guard,w_bstance,w_slam;Frontline: Armor, Stances, Intercept and Bleed. Resolve pays for the big swings.
+class mage;Wizard;62;p_mage;crystals;m_bolt,m_bolt,m_bolt,m_ward,m_ward,m_ward,m_ward,m_scry0,m_frostbolt,m_crybolt;Scry to set up, then precise Frost and Fire crits. Mana Crystals fuel the strongest spells.
+class rogue;Rogue;68;p_rogue;combo;r_stab,r_stab,r_stab,r_stab,r_dodge,r_dodge,r_dodge,r_dodge,r_fan,r_evis;Fast multi-hits, knives and Poison. Combo Points pay for the finishers.
+class shaman;Shaman;72;p_shaman;maelstrom;s_strike,s_strike,s_strike,s_strike,s_skin,s_skin,s_skin,s_lash,s_totem0,s_bolt;Attacks and Totems build Maelstrom for heavy elemental spells.
+class cleric;Priest;66;p_cleric;faith,insanity;c_flip,c_smite,c_smite,c_smite,c_word,c_word,c_word,c_mend,c_mend,c_renew;Heals and shields while Insanity creeps in and turns cards to Shadow. At 10 Insanity, Voidform: big Shadow damage, no help for allies.
+class barbarian;Barbarian;84;p_barbarian;fury;b_chop,b_chop,b_chop,b_chop,b_hide,b_hide,b_hide,b_reckless,b_reckless,b_mend0;Takes hits and hurts himself for Fury, then spends it to heal, nuke or bleed.
+class warlock;Warlock;70;p_warlock;souls;wl_bolt,wl_bolt,wl_bolt,wl_bolt,wl_skin,wl_skin,wl_skin,wl_drain,wl_drain,wl_imp;Temporary demons to sacrifice, curses and Poison. Souls pay for it all.
+class monk;Monk;70;p_monk;chi;mk_jab,mk_jab,mk_palm,mk_palm,mk_palm,mk_guard,mk_guard,mk_guard,mk_guard,mk_kick;Three-card rhythms, Stance weaving and Chi strikes.
+class dk;Death Knight;82;p_dk;rf,rd,rb;d_strike,d_strike,d_strike,d_guard,d_guard,d_guard,d_icebound,d_plague0,d_bstrike,d_carapace;Three Runes: Frost to tank, Death (Unholy) for Poison, Blood to leech.
+class spellblade;Spellblade;70;p_spellblade;charges;sb_slash,sb_slash,sb_slash,sb_bolt,sb_bolt,sb_bolt,sb_ward,sb_ward,sb_ward,sb_chargecut;Alternates Spells and Attacks for Arcane Charges, imbues the blade and earns cantrips.
+class paladin;Paladin;78;p_paladin;seals;pa_strike,pa_strike,pa_strike,pa_guard,pa_guard,pa_guard,pa_protect,pa_protect,pa_glory,pa_judge;Wards and Intercepts allies, punishes attackers and marks foes for Judgment.
+resource resolve;Resolve;Resolve;5;0
+resource crystals;Mana Crystals;Mana Crystal;5;0
+resource combo;Combo Points;Combo Point;5;0
+resource maelstrom;Maelstrom;Maelstrom;10;0
+resource faith;Faith;Faith;5;0
+resource insanity;Insanity;Insanity;10;0
+resource fury;Fury;Fury;10;0
+resource souls;Souls;Soul;10;0
+resource chi;Chi;Chi;5;0
+resource rf;Frost Runes;Frost Rune;2;1
+resource rd;Death Runes;Death Rune;2;1
+resource rb;Blood Runes;Blood Rune;2;1
+resource charges;Arcane Charges;Arcane Charge;10;0
+resource seals;Seals;Seal;5;0
+status str;Strength;💪;Attacks deal this much more damage. Fades by 1 each turn.
+status focus;Focus;🔮;Spells deal this much more damage. Fades by 1 each turn.
+status vuln;Vulnerable;🎯;Takes 50% more damage.
+status weak;Weak;🥀;Deals 25% less damage.
+status poison;Poison;☠️;Takes this much damage at the start of its turn, then drops by 1.
+status burn;Burn;🔥;Takes this much damage at the start of its turn, then halves.
+status chill;Chilled;❄️;Deals 25% less damage. Lasts this many turns.
+status bleed;Bleed;🩸;Takes this much damage at the start of its turn, then drops by 1. A Crit ruptures half of it at once.
+status mark;Mark of Judgment;⚖️;Each hit from a hero uses up one Mark: 4 more Holy damage, and the attacker heals 2.
+status stun;Stunned;💫;Skips its next action.
+status thorns;Thorns;🌵;Attackers take this much damage, but at most 10 per hit (or as much as the hit got past your Armor, if that is more). Fades by 1 each turn.
+status taunt;Taunt;📣;Enemies must attack this hero.
+status icebar;Frost Armor;🧊;Attackers are Chilled this round.
+status plates;Plating;🪨;Each hit breaks a plate. While plated, hits deal half damage.
+status regen;Renew;💗;Heals this much at the start of the turn, then drops by 1.
+status pain;Shadow Pain;🕳️;Takes this much damage at the start of its turn, then drops by 1.
+status ward;Ward;🔰;Takes 35% less damage from attacks aimed at this hero alone. Lasts this many rounds.
+status guarded;Intercepted;🤝;An ally takes the single-target attacks aimed at this hero this round.
+status c_doom;Curse of Torment;⛓️;Takes 50% more damage from cards that spend Souls. Counts down each turn.
+status c_leech;Curse of Leeching;🪱;Heroes who damage it heal for 25% of that damage. Counts down each turn.
+status c_soul;Curse of Harvest;🌾;A warlock who aims an Attack or Spell at it gains 1 Soul. Counts down each turn.
+status immune;Immune;🔆;Takes no damage. Counts down each turn.
+status gspirit;Guardian Spirit;👼;The next time this hero would fall, they stay up with this much health instead.
+status undying;Death Defiance;☠️;Attacks cannot drop this hero below 1 health this round.
+curse bleed;Open Wounds;Lose 2 HP at the start of each of your turns.
+curse slow;Shackled;Draw 1 less card each turn.
+curse toll;Toll;The first card you play each turn costs 1 more.
+curse frail;Brittle;Gain 25% less Armor.
+curse expose;Exposed;Enemies deal 25% more damage to you.
+curse dull;Dulled;You deal 20% less damage.
+stance defensive;Defensive Stance;Cards that give you Armor give 3 more.;0;0
+stance battle;Battle Stance;Attacks deal 1 more damage.;1;0
+stance berserker;Berserker Stance;+20% Crit and Attacks deal 3 more damage, but every enemy hit on you deals 2 more.;3;20
+stance tiger;Tiger Stance;+20% Crit and Attacks deal 2 more damage.;2;20
+stance crane;Crane Stance;Each Attack you play gives 3 Armor.;0;0
+stance serpent;Serpent Stance;Draw 1 more card each turn, and gain 1 Chi whenever you change Stance.;0;0
+totem searing;Searing Totem;7 damage to a random enemy
+totem frostbind;Frostbind Totem;Chills a random enemy for 7 turns
+totem healing;Healing Stream Totem;heals the most wounded hero for 7
+totem stoneclaw;Stoneclaw Totem;7 Armor for you
+totem storm;Storm Totem;7 Maelstrom
+totem capacitor;Capacitor Totem;7 damage and 1 Weak to all enemies
+totem magma;Magma Totem;7 damage and 1 Burn to all enemies
+totem grounding;Grounding Totem;7 Armor and 1 Maelstrom for you
+totem cloudburst;Cloudburst Totem;heals the 1 most wounded heroes for 7
+totem fireelem;Fire Elemental Totem;7 damage and 1 Burn to a random enemy
+demon imp;Fel Imp;7 damage to a random enemy
+demon blight;Blight Imp;7 Poison on a random enemy
+demon venom;Venomfang Imp;7 Poison on a random enemy
+demon hound;Void Hound;7 damage and 1 Weak to a random enemy
+demon dread;Dreadfiend;7 damage to a random enemy
+demon darkglare;Darkglare;7 damage per Curse to each cursed enemy
+demon infernal;Infernal;7 damage to all enemies
+power p_warrior;Iron Resolve;0;1;Gain 1 Resolve when your Armor blocks enemy damage (up to 2 each round) and when you enter a Stance (once a turn).
+power p_mage;Leyline Attunement;0;3;Scrying gives 1 Mana Crystal. Energy you leave unspent at the end of your turn becomes Mana Crystals. Your Spells have +25% Crit against Chilled enemies.
+power p_rogue;Opportunistic Edge;0;1;Throwing Knives give +6% Crit for the turn and 1 Combo Point. The first Attack you play each turn deals 2 more damage.
+power p_shaman;Maelstrom Conduit;0;2;Each Attack you play gives 1 Maelstrom (kept between turns). Up to 3 Totems pulse at the end of your turn.
+power p_cleric;The Descent;0;0;You start every fight in the Light with 0 Insanity and gain 1 Insanity each turn. Each card you draw has a 10% chance per Insanity to come up as its Shadow side. At 10 Insanity you enter Voidform: every card turns Shadow, Shadow Spells deal +3 damage, but you cannot heal or shield allies and you lose health each turn (2, then 3, then 4…, never below 1). Voidform loses 2 Insanity a turn and ends at 0, leaving you drained (draw 1 fewer card). In the Light, the first card each turn that heals or shields gives 1 Faith, and overhealing gives half the excess as Armor.
+power p_barbarian;Blood Fury;0;1;Gain 1 Fury whenever an enemy hit gets through your Armor (2 if the hit was 8 or more). You keep half your Fury at the end of your turn. Your own cards cannot take you below 1 health.
+power p_warlock;Soul Harvest;0;3;Start each fight with 1 Soul and gain 1 more at the start of each turn (up to 10). Up to 3 temporary Demons act at the end of your turn.
+power p_monk;Martial Rhythm;0;2;Start each fight with 1 Chi. Every third card you play in a turn sets off a Combo Strike: 6 damage to a random enemy and 1 Chi.
+power p_dk;Runeforged;0;2;Start each fight with 1 Frost Rune. You hold up to 2 Runes of each kind. Spending a Frost Rune gives 2 Armor, a Death Rune deals 2 damage to a random enemy, and a Blood Rune heals you for 2.
+power p_spellblade;Spellweave;0;1;Every Spell you pay Energy for gives 1 Arcane Charge. Switching between Spell and Attack gives 1 more (up to 2 a turn).
+power p_paladin;Seals of Light;0;2;Start each fight with 1 Seal (up to 5). Spending Seals gives 2 Armor for each one.
+power w_deepw;Deep Wounds;0;1;your Crits apply 4 Bleed.
+power w_taste;Taste for Blood;0;2;whenever you Crit or an enemy takes Bleed damage, gain 2 Armor.
+power w_avatar;Avatar of War;0;1;start each turn with +15% Crit, 1 Strength, and 1 Resolve.
+power w_riposte;Riposte;0;1;when your Armor fully blocks an attack, deal 5 damage back and gain 1 Resolve.
+power w_spiked;Spiked Bulwark;0;1;at the start of your turn gain 3 Thorns.
+power w_vanguard;Vanguard;0;1;each Attack you play gives 2 Armor.
+power w_ironwall;Iron Wall;1;1;you keep up to 25 Armor at the start of your turn.
+power w_jugg;Juggernaut;0;1;whenever you gain Armor, deal 3 damage to a random enemy.
+power w_chall;Challenger;0;1;at the start of your turn gain 4 Armor and 1 Resolve.
+power w_disc;Measured Fury;1;1;your Strength cannot fade below 2.
+power w_drill;Weaponmaster;0;1;whenever you change Stances, gain 3 Armor and 1 Strength (Strength gain max once per turn).
+power w_champ;Champion's Resolve;0;1;whenever you spend 2+ Resolve on a card, gain 5 Armor and +4 damage on your next Attack this turn.
+power w_warlord;Warlord Stance;1;1;every Stance bonus is 1 bigger and changing Stances draws 1 card.
+power m_mirror;Mirror Image;0;1;at the start of your turn gain 4 Armor.
+power m_resonancew;Crystal Resonance;0;1;whenever you spend Mana Crystals, deal 3 damage to a random enemy per Crystal.
+power m_seer;Oracle;0;1;whenever you Scry, gain 3 Armor and +5% Crit this turn.
+power m_archmage;Archmage Form;0;1;gain 1 Mana Crystal and 1 Focus at the start of every turn.
+power m_nexus;Ley Nexus;0;2;your Spells have +12% Crit, and Crits grant 2 Armor.
+power m_power;Arcane Power;0;1;your Spells deal 2 more damage.
+power m_molten;Molten Armor;0;2;gain +10% Crit and attackers take 3 Burn.
+power m_pyromaniac;Pyromaniac;0;1;the first time you apply Burn each turn, gain 1 Mana Crystal.
+power m_combust;Combustion;0;1;Burn you apply is increased by 2.
+power m_brain;Brain Freeze;0;1;the first time you Chill an enemy each turn, gain 1 Focus and 1 Mana Crystal.
+power m_winter;Winter's Grasp;0;1;your Spells have +15% more Crit against Chilled enemies.
+power m_veins;Icy Veins;0;1;draw 1 extra card and gain +10% Crit at the start of each turn.
+power r_dance;Blade Dance;0;1;at the start of your turn add 1 Throwing Knife to your hand.
+power r_relentb;Relentless Blades;1;1;whenever you spend 3+ Combo Points, gain 1 Energy (once per turn).
+power r_slice;Slice and Dice;0;2;your Attacks deal 2 more damage and have +8% Crit.
+power r_thousand;Thousand Cuts;0;1;whenever you play a 0-Energy card, deal 3 damage to a random enemy.
+power r_envenom;Envenom;0;0;your Throwing Knives apply 2 Poison.
+power r_toxic;Toxic Edge;0;1;at the start of your turn apply 3 Poison to a random enemy.
+power r_lethal;Master Poisoner;0;1;Poison you apply is increased by 2.
+power r_opportunist;Opportunist;0;1;whenever you Crit, draw 1 card (up to twice per turn).
+power r_shclone;Shadow Clone;0;1;the first 0-Energy card you play each turn grants 3 Armor.
+power r_crimsonc;Shadowmantle;0;1;whenever you spend Combo Points, gain 2 Armor per Point spent.
+power r_shdance;Shadow Dance;1;2;your first non-Combo-spending Attack each turn deals +3 Shadow damage and grants 1 extra Combo Point.
+power s_equil;Elemental Equilibrium;0;1;playing Fire and Frost in the same turn grants 2 Maelstrom and 1 Focus.
+power s_frostfire_sh;Cinderfrost;0;2;your Fire cards apply +2 Burn and your Frost cards grant 3 Armor.
+power s_lshield;Lightning Shield;0;1;when an enemy attacks you, it takes 4 damage and you gain 1 Maelstrom.
+power s_mastery;Elemental Mastery;0;1;your Spells deal 2 more damage.
+power s_mweapon;Maelstrom Weapon;0;1;each Attack you play grants 1 extra Maelstrom.
+power s_ascend;Ascendance;0;2;Attacks give +1 Maelstrom and Spells deal +2 damage.
+power s_feral;Feral Spirits;0;1;at start of turn deal 5 damage to a random enemy and gain 1 Maelstrom.
+power s_overload;Overload;0;1;whenever you spend 3+ Maelstrom on a Lightning Spell, arc 7 damage to a random enemy.
+power s_tmastery;Totem Mastery;0;1;whenever you summon a Totem, gain 2 Maelstrom and 3 Armor.
+power s_tresonance;Resonant Wood;0;0;your Totems deal +3 damage and heal +2 more.
+power c_contrition;Contrition;0;1;your Armor-granting Skills also heal the target for 2.
+power c_contrition_s;Masochism;0;1;your Shadow Spells have +12% Crit.
+power c_radiance;Radiance;0;1;whenever you play a healing card, deal 4 dmg to a random foe.
+power c_radiance_s;Dark Radiance;0;1;whenever you play a Shadow Spell, heal most wounded ally 1.
+power c_twilight;Twilight Equilibrium;0;1;entering or leaving Voidform grants 8 Armor and 2 Focus.
+power c_twilight_s;Twilight Equilibrium;0;1;entering or leaving Voidform grants 8 Armor and 2 Focus.
+power c_aegis;Divine Aegis;0;1;whenever you heal a hero, they gain 2 Armor.
+power c_aegis_s;Psychic Armor;0;1;whenever you play a Shadow Spell, gain 2 Armor.
+power c_lightwell;Lightwell;0;1;at start of turn heal most wounded hero for 4.
+power c_lightwell_s;Void Tendril;0;1;at start of turn deal 5 Shadow dmg to a random foe.
+power c_serenity;Serenity;1;2;your Holy Spells heal +3 more and grant +1 Faith (1/turn).
+power c_serenity_s;Surrender to Madness;1;2;your Shadow Spells deal +2 dmg and grant +1 Insanity (1/turn).
+power c_misery;Sanctity;0;2;your Holy Spells deal +2 dmg and heal +1 more.
+power c_misery_s;Misery;0;1;Shadow Pain you apply is +2.
+power c_appar;Angelic Choir;0;1;whenever you play a Holy Spell, heal most wounded hero 2.
+power c_appar_s;Shadowy Apparitions;0;1;whenever you play a Shadow Spell, deal 4 dmg to a random foe.
+power c_voidform;Apotheosis;0;1;start each turn with +1 Faith and +2 Focus.
+power c_voidform_s;Voidform;0;1;start each turn with +1 Insanity and +15% Crit.
+power b_bloodfrenzy;Blood Frenzy;0;1;Bleed you apply is increased by 2.
+power b_thirstblade;Ravenous Axe;0;1;whenever you attack a Bleeding enemy, heal 2.
+power b_furiousblood;Boiling Blood;0;1;whenever you spend Fury on an Attack, apply 3 Bleed to each enemy hit.
+power b_slaughter;Slaughterhouse;0;1;your Attacks have +20% Crit against Bleeding enemies.
+power b_bloodwell;Well of Blood;0;1;the first time each turn you spend 2+ Fury, heal yourself for 3.
+power b_scartissue;Scar Tissue;0;1;whenever you take damage, gain 3 Armor.
+power b_thickskull;Thick Skull;0;1;self-damage from your own cards is reduced by 2 (min 1) and still grants Fury.
+power b_bloodlord;Heart of the Berserker;1;1;your Fury-spending healing Skills also grant 50% of the healing as Armor, and overhealing grants 2 Strength.
+power b_immortal;Immortal Flesh;0;1;while below half health, heal 6 at the start of every turn.
+power b_berserk;Berserker Frenzy;0;1;at start of turn take 2 damage (+1 Fury) and draw 1 card.
+power b_deathwish;Death Wish;0;2;while below half health, your Attacks deal +3 damage and +15% Crit.
+power b_titan;Titan's Grip;1;2;your Attacks that spend 2+ Fury deal +4 damage and apply 1 Vulnerable.
+power b_unending;Unending Rage;1;0;you no longer lose any Fury at the end of your turn.
+power b_warpath;Warpath;0;1;at start of turn gain 2 Fury and 1 Strength.
+power b_wrath;Ancestral Wrath;1;1;the first time you reach 6 Fury each turn, gain 1 Energy and draw 1 card.
+power wl_agony_p;Lingering Agony;0;1;your Curses last +1 turn and Poison you apply is +1.
+power wl_malediction;Malediction;0;1;your Spells deal +3 damage to Cursed enemies.
+power wl_doomsayer;Harbinger of Blight;1;1;at the start of your turn apply 3 Poison to all enemies and gain 1 Soul if any enemy is Cursed.
+power wl_fervor;Demonic Fervor;0;1;your Demons deal +3 damage.
+power wl_grimoire_s;Grimoire of Sacrifice;0;1;sacrificing a Demon grants 1 Focus (max once per turn) and draws 1 card.
+power wl_reaper_d;Soul Harvester;0;2;whenever a Demon expires or is sacrificed, gain 2 Souls.
+power wl_meta;Metamorphosis;1;3;Spells deal +2 damage, +1 Soul/turn, and Demons deal +3 damage.
+power wl_portal;Nether Portal;1;1;the first time each turn you spend 3+ Souls on a card, summon a Fel Imp (2 turns).
+power wl_darkpact;Dark Pact;0;1;at start of turn take 2 damage and gain 2 Souls.
+power wl_soulsiphon;Soul Conduit;0;1;the first Shadow Spell you play each turn grants 1 Soul.
+power wl_soulwell;Font of Souls;0;1;whenever you spend Souls, gain 2 Armor per Soul spent.
+power mk_after;Afterimage;0;1;whenever you play a 0-Energy card, gain 2 Armor.
+power mk_combo_m;Combo Mastery;0;1;your 3rd-card Combo Strike deals +6 damage.
+power mk_momentum;Momentum;0;2;every 3rd Attack you play each turn draws 1 card and deals +4 bonus damage.
+power mk_infinite;Endless Flow;1;3;the first Flow card you play each turn gets its Flow discount automatically and +3 damage or Armor.
+power mk_sef;Storm, Earth and Fire;1;2;your first non-Chi-spending Attack each turn deals +3 damage and triggers a 5-damage spirit strike.
+power mk_chiflow;Chi Conduit;0;1;whenever you spend Chi, deal 3 damage to a random enemy per Chi spent.
+power mk_trans;Transcendence;0;1;at the start of your turn gain 1 Chi.
+power mk_harm;Harmonize;0;1;whenever you change Stances, gain 4 Armor and deal 4 damage to a random foe.
+power mk_iron;Iron Body;0;1;whenever your Armor fully blocks an attack, gain 1 Chi and deal 5 damage back.
+power mk_celestial;Celestial Unity;1;0;when you enter a Stance, keep your previous Stance's bonus until end of turn (2 Stances active on combo turns).
+power mk_dragonform;Spirit of the Dragon;1;1;changing Stances grants +15% Crit this turn and draws 1 card (up to twice per turn).
+power d_vamp;Vampiric Blood;0;1;whenever you spend a Blood Rune, heal 3.
+power d_voracious;Voracious;0;2;your Blood-Rune Attacks deal +3 damage and heal you for +2 more.
+power d_dancing;Dancing Rune Weapon;0;1;whenever you play an Attack that spends a Blood Rune, deal 5 bonus damage and heal 3.
+power d_emp;Runic Empowerment;1;1;when you spend your 2nd Rune in a turn, gain 1 random Rune.
+power d_frozenpulse;Frozen Pulse;0;1;whenever you spend a Frost Rune, deal 3 damage and Chill a random enemy for 1 turn.
+power d_talons;Icy Talons;0;1;whenever you spend a Frost Rune, gain 4 Armor.
+power d_mastery;Runic Mastery;1;1;you can hold 3 Runes of each kind.
+power d_necro;Necrosis;0;1;whenever you spend a Death Rune, deal 5 damage to a random enemy.
+power d_plaguebearer;Ebon Plague;0;1;Poison you apply is increased by 2.
+power d_abomlimb;Abomination Limb;1;1;at start of turn deal 5 damage and apply 3 Poison to a random enemy.
+power d_harvest;Rune Harvest;0;1;the first time each turn you spend 2+ Runes, gain 5 Armor and draw 1 card.
+power d_lich;Lichborne;1;1;at start of turn gain 1 Rune of the kind you hold fewest of.
+power sb_spellparry_u;Runic Riposte;0;1;when your Armor fully blocks an attack, gain 1 Arcane Charge and deal 5 damage back.
+power sb_wardweave;Warding Weave;0;1;whenever you play a Spell you paid Energy for, gain 3 Armor.
+power sb_runicbulwark;Runic Bastion;0;1;whenever you spend 2+ Arcane Charges on a card, gain 6 Armor.
+power sb_cantripward;Arcane Edgework;0;1;whenever you play a Spell, your next Attack this turn deals +3 damage.
+power sb_cmastery;Cantrip Mastery;1;1;whenever you complete a Spell -> Attack combo (once per turn), gain 1 random Cantrip.
+power sb_minor;Runic Temper;0;1;at the start of your turn, your first Attack deals +4 damage.
+power sb_cantripweave;Spellthread;1;1;completing a 3-card Spell-Attack-Spell or Attack-Spell-Attack turn draws 1 card and grants 4 Armor.
+power sb_echoingcant;Resonant Blade;0;1;your Charge-spending Attacks also grant +2 Focus for the turn.
+power sb_flow;Runic Flow;0;1;whenever you spend 3+ Arcane Charges on a card, draw 1 card.
+power sb_linger;Lingering Magic;1;1;the first time you spend 2+ Arcane Charges each turn, refund 1.
+power sb_reson;Resonance;0;1;your Charge-spending Attacks deal +3 damage.
+power sb_ascend;Spellblade Ascendant;1;1;your Charge-spending cards cost 1 fewer Arcane Charge (min 1).
+power sb_bladesong;Bladesong;1;3;alternating Spell and Attack grants 3 Armor and +3 damage on that card (up to 3 times per turn).
+power pa_divinepurpose;Divine Purpose;0;1;whenever Mark of Judgment triggers, gain 1 Armor (max 5/turn).
+power pa_highlord;Highlord's Judgment;0;1;Mark of Judgment deals +3 more Holy damage per stack consumed.
+power pa_beacon;Beacon of Light;0;1;whenever you spend Seals, the most wounded hero heals 3 per Seal.
+power pa_zeal;Zeal;1;2;the first time each turn you give Armor or Ward to a hero, gain 1 Seal.
+power pa_devotion;Devotion Watch;0;1;at start of turn the most wounded hero gains 5 Armor.
+power pa_fury;Righteous Fury;0;1;the first time you spend Seals each turn, gain 1 Strength.
+power pa_oathret;Oath of Retribution;0;1;whenever you or an ally you Warded is attacked, gain 3 Thorns.
+power pa_retaura;Retribution Stance;0;1;when your Armor blocks an attack completely, gain 1 Seal and deal 4 damage back.
+power pa_inquis;Inquisition;1;1;the first time you spend Seals each turn, refund 1 Seal.
+power pa_retribution_r;Avenging Wrath;0;2;your Attacks deal +2 damage and have +15% Crit.
+power pa_sealmight;Seal of Might;0;2;your Attacks that spend Seals deal +3 damage and grant you 3 Armor.
+relic rx_flint;Ember Flint;;1;1;0;Start each fight with 1 of your class resource (a Rune for a Death Knight, Faith for a Priest).
+relic rx_seal;Spender's Seal;;2;1;0;The first time each turn you have spent 3 or more of your class resource, gain 5 Armor.
+relic rx_cup;Brimming Cup;;3;2;0;If you end your turn with 5 or more of your class resource (or it is full), draw 1 more card next turn.
+relic rx_rglass;Reading Glass;;1;2;0;If you end your turn with enough Armor to block every hit aimed at you, gain 1 Energy next turn.
+relic rx_spite;Spite Charm;;2;1;0;When an enemy that planned to attack you dies before it acts, gain 1 of your class resource.
+relic rx_lull;Lull Bell;;1;1;0;At the start of each fight, enemies planning to attack you are Weak.
+relic rx_rations;Shared Rations;;1;1;1;Whenever you are healed (by anyone), the most wounded ally heals 2. Alone: you heal 2 more. After each fight, heal 3.
+relic rx_oath;Oathband;;1;1;0;At the start of each fight, the ally with the least health gains Armor equal to 8% of your maximum health. Alone: you gain it.
+relic rx_banner;Twin Banner;;2;2;0;The first time each turn an ally helps you (heals you, gives you Armor, Wards, Intercepts or buffs you), draw a card. Alone: the first time each turn you gain Armor, draw a card.
+relic rx_compass;Pathfinder's Compass;;2;0;0;Your map vote counts double, and you can see what each ❓ room really holds.
+relic rx_venoms;Kindred Venoms;;3;2;0;Your Attacks and Spells deal 2 more damage to enemies with two or more different debuffs (from anyone in the party).
+relic rx_echo;Brand of Echoes;;2;1;0;The first time each turn you put a debuff on an enemy, apply 1 more of it.
+relic rx_urn;Ash Urn;;1;1;0;Whenever you Exhaust a card, deal 3 damage to a random enemy.
+relic rx_keep;Keepsake Box;;1;0;0;At the end of your turn, your leftmost card is Retained.
+relic rx_wind;Second Wind;;2;1;0;The first card you Exhaust each fight comes back to your hand as a free copy that is gone after use.
+relic rx_whistle;Kennel Whistle;;1;2;0;Whenever you summon a Totem or Demon, gain 3 Armor. If you start a turn with nothing summoned, gain 2 Armor instead.
+relic rx_band;Bandolier;;2;0;0;Your potion belt holds 4. Each act, the first potion you find after a fight is also given to the ally with the fewest potions (alone: you find a second one).
+relic rx_camp;Campfire Ember;;2;0;0;Once per act at camp, you can both Rest and Train.
+relic rx_token;Fence's Token;;1;0;0;In the Fence's shop, one more card is half price and removing a card costs 25 less.
+relic rx_ledger;Loan Shark's Ledger;;1;0;0;Loan Shark debts cost no interest, and you get 10 more gold after each elite fight.
+relic rx_hourglass;Cracked Hourglass;;3;1;0;Gain 1 more Energy every turn, but lose 2 health at the start of each turn (never below 1).
+relic rx_die;Gambler's Die;;2;1;0;At the start of each fight, gain one at random: 2 of your class resource, 8 Armor, 1 Energy, or draw 2 cards.
+relic cr_w1;★ Bastion Crest;warrior;0;2;0;Warrior relic. Start each fight with 2 Resolve. You keep up to 8 Armor between turns.
+relic cr_w2;★ Warlord's Baldric;warrior;0;1;0;Warrior relic. The first time you change Stance each turn, gain 4 Armor and draw 1 card.
+relic cr_w3;★ Serrated Pauldrons;warrior;0;2;0;Warrior relic. Bleed you apply is increased by 2. Your Crits give 1 Resolve (up to 2 a turn).
+relic cr_m1;★ Everfrost Prism;mage;0;2;0;Wizard relic. +15% Crit against Chilled enemies. The first time each turn you Crit a Chilled enemy, gain 1 Mana Crystal.
+relic cr_m2;★ Cinderheart Orb;mage;0;2;0;Wizard relic. Burn you apply is increased by 2 and deals 3 damage at once.
+relic cr_m3;★ Astrolabe Signet;mage;0;1;0;Wizard relic. The first time you Scry each turn, draw 1 card and gain 1 Focus.
+relic cr_r1;★ Weighted Bandolier;rogue;0;1;0;Rogue relic. Throwing Knives deal 2 more damage. The first time you Crit each turn, gain 1 Combo Point.
+relic cr_r2;★ Viper's Fang;rogue;0;2;0;Rogue relic. Poison you apply is increased by 1. Spending 3 or more Combo Points applies 3 Poison to all enemies.
+relic cr_r3;★ Duskweave Cloak;rogue;0;2;0;Rogue relic. Start each fight with 2 Combo Points. The first time each turn you spend 4 or more Combo Points, gain 1 Energy and draw 1 card.
+relic cr_s1;★ Thunderhead Fetish;shaman;0;2;0;Shaman relic. Start each fight with 3 Maelstrom. Spending 4 or more Maelstrom zaps a random enemy for 6 damage.
+relic cr_s2;★ Dual-Element Core;shaman;0;1;0;Shaman relic. Playing both a Fire and a Frost card in one turn gives 2 Maelstrom and 5 Armor.
+relic cr_s3;★ Carved Totem Pole;shaman;0;1;0;Shaman relic. Your Totems last 1 turn longer. Summoning a Totem gives 4 Armor.
+relic cr_c1;★ Chalice of Dawn;cleric;0;1;0;Priest relic. Start each fight with 2 Faith. Healing a hero past full health gives all of the excess as Armor.
+relic cr_c2;★ Whispering Idol;cleric;0;2;0;Priest relic. Entering Voidform gives 2 Insanity and 1 Focus. Shadow Pain you apply is increased by 1.
+relic cr_c3;★ Scales of Penance;cleric;0;1;0;Priest relic. Entering or leaving Voidform gives 1 Energy and draws 1 card.
+relic cr_b1;★ Crimson Totem;barbarian;0;1;0;Barbarian relic. Spending 3 or more Fury on a card heals you for 4.
+relic cr_b2;★ Warborn Torc;barbarian;0;2;0;Barbarian relic. Start each fight with 3 Fury. Reaching 6 or more Fury gives +15% Crit for the turn.
+relic cr_b3;★ Ironjaw Helm;barbarian;0;1;0;Barbarian relic. The first time you damage yourself each turn, gain 1 Fury and apply 2 Bleed to all enemies.
+relic cr_k1;★ Sacrificial Athame;warlock;0;1;0;Warlock relic. Sacrificing a Demon heals you for 4 and draws 1 card.
+relic cr_k2;★ Grimoire of Blight;warlock;0;2;0;Warlock relic. Your Curses last 1 turn longer. At the end of your turn, each enemy takes 3 damage for every Curse on it.
+relic cr_k3;★ Phylactery of Souls;warlock;0;2;0;Warlock relic. Start each fight with 3 Souls. Spending 3 or more Souls on a card gives 5 Armor.
+relic cr_o1;★ Jade Prayer Beads;monk;0;2;0;Monk relic. Start each fight with 2 Chi. Your Combo Strikes deal 4 more damage.
+relic cr_o2;★ Flowing Sash;monk;0;1;0;Monk relic. The first time you change Stance each turn, gain 1 Chi and 3 Armor.
+relic cr_o3;★ Brass Knuckle Wraps;monk;0;2;0;Monk relic. The first Attack each turn that spends 2 or more Chi has +20% Crit and draws 1 card.
+relic cr_d1;★ Rimeplate Gorget;dk;0;2;0;Death Knight relic. You keep half your Armor between turns (up to 10). Spending Frost Runes Chills a random enemy.
+relic cr_d2;★ Plaguebearer's Sigil;dk;0;2;0;Death Knight relic. Start each fight with 1 Death Rune. Spending a Death Rune applies 3 Poison to a random enemy.
+relic cr_d3;★ Crimson Runeblade;dk;0;1;0;Death Knight relic. Spending a Blood Rune heals you for 3 and gives 1 Strength (Strength once a turn).
+relic cr_e1;★ Prism Hilt;spellblade;0;2;0;Spellblade relic. Start each fight with 2 Arcane Charges. Going from a Spell to an Attack gives 1 more Charge (once a turn).
+relic cr_e2;★ Spellweaver's Codex;spellblade;0;1;0;Spellblade relic. The first time each turn you have played both a Spell and an Attack, gain 1 random Cantrip and draw 1 card.
+relic cr_e3;★ Aegis Etching;spellblade;0;1;0;Spellblade relic. Spending Arcane Charges gives 2 Armor for each one.
+relic cr_p1;★ Bulwark Reliquary;paladin;0;0;0;Paladin relic. Giving a hero Ward or Intercept also gives them 5 Armor.
+relic cr_p2;★ Crown of Thorns;paladin;0;2;0;Paladin relic. Gain 3 Thorns each turn. The first hit each round on you or an ally you Warded gives 1 Seal.
+relic cr_p3;★ Gavel of Dawn;paladin;0;2;0;Paladin relic. Start each fight with 1 more Seal. Mark of Judgment you apply gets 1 extra stack and deals 2 more Holy damage.
+potion p_heal;Healing Potion;Heal 15.
+potion p_iron;Iron Tonic;Gain 12 Armor.
+potion p_rage;Rage Draught;Gain 3 Strength.
+potion p_mind;Mind Elixir;Gain 3 Focus.
+potion p_haste;Haste Vial;Gain 2 Energy. If you already ended your turn, you get it at the start of your next turn instead.
+potion p_fire;Fire Flask;Deal 10 damage to all enemies.
+potion p_swift;Swift Brew;Draw 3 cards.
+enemy skel;Skeletal Grunt;m_skel;24;000;a,7 b,7 a,9;;
+enemy ghoul;Feral Ghoul;m_ghoul;22;000;a,4,2 x,weak,2 a,8;;
+enemy hound;Plague Hound;m_hound;20;000;a,6 x,poison,4 a,4,2;;
+enemy spider;Cave Spider;m_spider;18;000;x,weak,2 a,3,3 a,7;;
+enemy imp;Fel Imp;m_imp;16;000;x,burn,4 a,8 a,5;;
+enemy rats;Swarm Rat;m_rats;15;000;a,2,4 s,2 a,2,4;;
+enemy goblin;Goblin Scavenger;m_goblin;22;000;a,6 bs,6,1 a,10;;
+enemy bats;Crypt Bat;m_bats;16;000;a,3,2 a,6 h,6;;
+enemy ooze;Corrosive Ooze;m_ooze;28;000;a,5 x,vuln,2 a,9;;
+enemy spore;Spore Creeper;m_spore;20;000;D,weak,1 a,7 b,8;;
+enemy aknight;Abyssal Knight;e_aknight;62;100;a,14 bs,10,2 a,9,2;;
+enemy abom;Stitched Abomination;e_abom;84;100;a,18 b,10 A,7 x,poison,5;;
+enemy ravager;Fel Ravager;e_ravager;56;100;a,7,2 x,burn,5 A,8 s,2;;
+enemy reaver;Void Reaver;e_reaver;52;100;D,vuln,1 a,16 a,6,2;;
+enemy troll;Shadow Troll;e_troll;66;100;a,10 s,2 a,6,2 h,10;;
+enemy hollow;Hollowed Champion;e_hollow;58;100;ab,9,9 x,weak,2 a,13;;
+enemy dragonkin;Dragonkin Overlord;e_dragonkin;76;100;A,9 bs,12,1 a,18 x,burn,6;;
+enemy horror;Crypt Horror;e_horror;50;100;a,5,3 x,poison,5 a,11;;
+enemy lich;Deathless Lich;e_lich;54;100;D,weak,1 a,12 h,10 A,7;;
+enemy gargoyle;Stone Gargoyle;e_gargoyle;60;100;b,14 a,12 ab,8,8;thorns=2;
+enemy briar;Briar Beast;e_briar;64;100;x,poison,4 a,10 b,10;thorns=3;
+enemy el_aknight;Ashen Knight;e_aknight;96;010;a,12 bs,12,1 a,7,2 D,burn,3;enrage=3,2;Runs out your clock: gains 2 Strength every turn from turn 3.
+enemy el_abom;Stitched Abomination;e_abom;106;010;a,15 D,poison,3 b,12 a,20;dil=bleed,slow;Makes every hero choose a curse for the fight.
+enemy el_ravager;Fel Ravager;e_ravager;90;010;a,7,2 x,burn,5 A,9 s,2;leech=1;Heals for the damage that gets past your Armor.
+enemy el_reaver;Blood Reaver;e_reaver;80;010;a,6,2 x,vuln,2 a,15 b,10;pierce=1 tax=1;Each turn one card in every hand costs 1 more, and its blades ignore Armor.
+enemy el_troll;Cave Troll;e_troll;110;010;a,10 a,6,2 a,14;wu=3,8,5,0;Only braces behind Armor for the first three turns, then goes berserk for the rest of the fight. Hurt it badly before that.
+enemy el_hollow;Hollow Knight;e_hollow;92;010;a,12 x,weak,2 a,16 h,12;regen=12;Raises a 12 Armor shield at the start of every turn.
+enemy el_dragonkin;Dragonkin Champion;e_dragonkin;104;010;a,13 ab,9,8 D,burn,3 a,8,2;charge=3,16,22;Breathes fire on everyone every third turn unless you deal enough damage that turn to break its focus.
+enemy el_horror;Void Horror;e_horror;76;010;D,vuln,1 a,14 bs,8,2 A,8;junk=x_dazed,2,1;Shuffles Dazed cards into every deck.
+enemy el_lich;Deathless Lich;e_lich;84;010;S,skel,2 a,10 b,10 a,12 x,weak,2;cap=skel,3;Spends turns raising Skeletal Grunts instead of attacking.
+enemy el_gargoyle;Gargoyle Vanguard;e_gargoyle;88;010;a,14 b,10 a,9,2 x,weak,2;plates=3;Stone plates each turn (three, more against a big party): every hit breaks one, and plated hits deal half damage. Many small hits work best.
+enemy el_briar;Briar Beast;e_briar;90;010;a,11 x,poison,4 a,7,2 b,10;avenge=3 pack=spore,2 thorns=3;Protected by 3 Thorns alongside two Spore Creepers, and gains 3 Strength whenever an ally dies.
+enemy edk;Elite Death Knight;e_aknight;96;010;a,12 bs,12,1 a,7,2 D,weak,1;enrage=3,2;Runs out your clock: gains 2 Strength every turn from turn 3.
+enemy eassassin;Elite Shadow Assassin;e_reaver;80;010;a,6,2 x,vuln,2 a,15 b,10;tax=1;Each turn one card in every hand costs 1 more. Marks its prey before the big strike.
+enemy eexec;Elite Plague Executioner;e_abom;104;010;a,15 D,poison,3 b,12 a,20;dil=bleed,slow;Makes every hero choose a curse for the fight.
+enemy esorc;Elite Void Sorcerer;e_horror;74;010;D,vuln,1 a,14 bs,8,2 A,8;junk=x_dazed,2,1;Shuffles Dazed cards into every deck.
+enemy eblood;Elite Blood Knight;e_ravager;96;010;a,13 s,2 a,8,2 ab,9,9;leech=1;Heals for the damage that gets past your Armor.
+enemy egarg;Elite Gargoyle Vanguard;e_gargoyle;88;010;a,14 b,10 a,9,2 x,weak,2;plates=3;Stone plates each turn (three, more against a big party): every hit breaks one, and plated hits deal half damage. Many small hits work best.
+enemy edragon;Elite Dragonkin Champion;e_dragonkin;104;010;a,13 ab,9,8 D,burn,3 a,8,2;charge=3,16,22;Breathes fire on everyone every third turn unless you deal enough damage that turn to break its focus.
+enemy epaladin;Elite Fallen Paladin;e_hollow;92;010;a,12 x,weak,2 a,16 h,12;regen=12;Raises a 12 Armor shield at the start of every turn.
+enemy ebone;Elite Bone Warden;e_lich;84;010;S,skel,2 a,10 b,10 a,12 x,weak,2;cap=skel,3;Spends turns raising Skeletal Grunts instead of attacking.
+enemy ebeast;Elite Beastmaster;e_briar;88;010;a,11 s,1 a,7,2 D,vuln,1;avenge=3 pack=hound,2;Fights beside two hounds and gains 3 Strength whenever one dies.
+enemy earcher;Elite Void Archer;e_reaver;76;010;a,9 x,vuln,2 a,5,3 b,8 a,14;pierce=1;Its arrows ignore Armor.
+enemy eberserk;Elite Iron Berserker;e_troll;110;010;a,10 a,6,2 a,14;wu=3,8,5,0;Only braces behind Armor for the first three turns, then goes berserk for the rest of the fight. Hurt it badly before that.
+enemy bm_ember;Ember Thrall;bm_ember;20;000;x,burn,3 a,8 a,6;;
+enemy bm_shard;Void Shardling;bm_shard;18;000;x,vuln,1 a,7 a,4,2;;
+enemy bm_pox;Plague Poxling;bm_pox;22;000;x,poison,3 a,6 b,6;;
+enemy bm_blood;Blood Thrall;bm_blood;20;000;a,7 a,4,2 h,6;;
+enemy bm_frost;Frost Thrall;bm_frost;22;000;a,7 b,7 x,weak,1;;
+enemy bm_whelp;Obsidian Whelp;bm_whelp;19;000;x,burn,3 a,8 a,5;;
+enemy bm_crag;Magma Cragling;bm_crag;26;000;b,8 a,9 ab,6,6;;
+enemy bm_einherjar;Fallen Einherjar;bm_einherjar;21;000;ab,6,6 a,8 s,1;;
+enemy bm_wraith;Lantern Wraith;bm_wraith;18;000;D,weak,1 a,7 h,6;;
+enemy cinder;The Cinder Knight;b_cinder;190;001;a,16 S,bm_ember,2 A,9 D,burn,4 a,10,2;cap=bm_ember,3 heat=1;Rising heat damages the party each round. Calls Ember Thralls from the forge.
+enemy empress;The Void Empress;b_empress;170;001;D,vuln,1 a,18 S,bm_shard,2 a,7,3 bs,12,2 A,10;cap=bm_shard,3 tax=2;Two cards in every hand cost 1 more each turn. Summons Void Shardlings.
+enemy plague;The Plague Lord;b_plague;210;001;a,17 D,poison,3 S,bm_pox,2 ab,10,14 A,9 bs,12,2;cap=bm_pox,3 dil=frail,dull;Forces a fight-long curse on every hero and spawns Plague Poxlings.
+enemy sovereign;The Blood Sovereign;b_sovereign;180;001;a,15 S,bm_blood,2 D,weak,2 a,8,2 bs,10,2 A,9;cap=bm_blood,4 half=bm_blood,2 leech=1;Heals for unblocked damage and summons feral Blood Thralls.
+enemy lichking;The Lich King;b_lichking;185;001;a,16 S,bm_frost,2 D,weak,1 A,10 bs,14,1;cap=bm_frost,3 junk=x_frozen,2,1;Freezes cards into your deck and raises Frost Thralls.
+enemy dragonlord;The Dragonlord;b_dragonlord;200;001;a,18 S,bm_whelp,2 ab,10,12 D,burn,4 a,9,2;cap=bm_whelp,3 charge=3,20,34;Summons Obsidian Whelps and breathes fire every third turn unless interrupted.
+enemy behemoth;The Behemoth;b_behemoth;220;001;a,22 S,bm_crag,2 b,14 A,11 a,12,2;cap=bm_crag,3 plates=4 wu=3,16,6,0.5;Armored in stone plates, wakes Magma Craglings, and rages after half health.
+enemy valkyrie;The Valkyrie;b_valkyrie;160;001;a,14 S,bm_einherjar,2 x,vuln,2 a,7,3 bs,10,2 A,9;cap=bm_einherjar,3 dil=toll,expose revive=0.35;Calls Fallen Einherjar spirits, judges every hero, and rises once after falling.
+enemy harbinger;The Harbinger;b_harbinger;195;001;D,weak,1 a,17 S,bm_wraith,2 A,10 b,14 a,8,3;cap=bm_wraith,3 enrage=5,1 junk=x_madness,2,1 tax=1;Inflicts Madness, summons Lantern Wraiths, and grows stronger from turn 5.
+event fence;The Fence;n_fence;"Got something you no longer need? I pay well, and I ask no questions.";Sell a starter card of your choice (+35 gold)*|Walk away
+event broker;The Deal Broker;n_broker;"Everything has a price, friend. Sign here, here... and here. In ink. Mostly ink.";Sign away 6 maximum health for a rare card|Trade your newest relic for two uncommon cards|Pay 50 gold: gain an uncommon card|No deal
+event pawn;The Pawnbroker;n_pawn;"Shiny! I trade shiny for shiny. You have relic, yes?";Trade your newest relic for 120 gold|Buy a mystery relic (75 gold)|Leave
+event money;The Moneylender;n_money;"Put your coin to work. Leave it with me a while and it comes back fatter. Usually.";Invest 60 gold: in 3 rooms it comes back as 130 (75% chance)|Invest everything you have: in 4 rooms, double it back (60% chance)|Keep your coin
+event smuggler;The Smuggler;n_smuggler;"This crate fell off a cart. Could be treasure, could be trouble. Want to open it?";Open it (60%: a relic, 40%: lose 10 health)|Leave it
+event alch;The Alchemist;n_alch;"Fresh brews! Mostly safe. Take one, on the house, or let me improve what you carry.";Take a free potion|Drink the green one (+6 maximum health)
+event shark;The Loan Shark;n_shark;"Short on coin? I lend to anybody. Once. I always collect.";Borrow 100 gold: he collects 150 in 4 rooms, or 10 maximum health if you cannot pay|Borrow 50 gold: he collects 75 in 3 rooms, or 5 maximum health|Pay off your debt early (saves you the interest)|Walk away
+event dealer;The Shady Card Dealer;n_dealer;"Psst. Cards. Good ones. Do not ask where they came from and I will not ask where you are going.";Pay 75 gold: a random rare card|Trade a starter card of your choice for a random common card*|Pay 35 gold: upgrade a random card|Leave
+pool basic;skel,ghoul,hound,spider,imp,rats,goblin,bats,ooze,spore
+pool big;aknight,abom,ravager,reaver,troll,hollow,dragonkin,horror,lich,gargoyle,briar
+pool elite;el_aknight,el_abom,el_ravager,el_reaver,el_troll,el_hollow,el_dragonkin,el_horror,el_lich,el_gargoyle,el_briar
+pool boss;cinder,empress,plague,sovereign,lichking,dragonlord,behemoth,valkyrie,harbinger
+scale 3ff2666666666666,3ff147ae147ae148,3ffbb645a1cac083,3ffb99999999999a,3fa999999999999a,3fd3333333333333,3fb1eb851eb851ec,3fa999999999999a,3fe0000000000000;3fd999999999999a,3ff0000000000000,3ff0000000000000

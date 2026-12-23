@@ -1,0 +1,230 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 896fe55b6c47dac43979e6beb46bd1ce, type: 3}
+  m_Name: GameArt
+  m_EditorClassIdentifier: Spire.View::Spire.View.GameArt
+  arenas:
+  - key: boss_behemoth
+    picture: {fileID: 2800000, guid: 09d59f6283f81f04a812fb3a965ed092, type: 3}
+    floor: {r: 0.2078, g: 0.1882, b: 0.1843, a: 1}
+    accent: {r: 1, g: 0.4535, b: 0.2322, a: 1}
+  - key: boss_cinder
+    picture: {fileID: 2800000, guid: 2b1bb4a5da77d4044b24d86f53813dca, type: 3}
+    floor: {r: 0.2588, g: 0.2275, b: 0.2, a: 1}
+    accent: {r: 1, g: 0.5655, b: 0.2589, a: 1}
+  - key: boss_dragonlord
+    picture: {fileID: 2800000, guid: e375e2200c2d946409a21531bf759ae8, type: 3}
+    floor: {r: 0.1882, g: 0.1725, b: 0.1686, a: 1}
+    accent: {r: 1, g: 0.6504, b: 0.3673, a: 1}
+  - key: boss_empress
+    picture: {fileID: 2800000, guid: f32f349dbb64a534a98d89ff3cf5849b, type: 3}
+    floor: {r: 0.2235, g: 0.2235, b: 0.2824, a: 1}
+    accent: {r: 0.6195, g: 0.45, b: 1, a: 1}
+  - key: boss_harbinger
+    picture: {fileID: 2800000, guid: b1f279577eb543648b66aa126836cdea, type: 3}
+    floor: {r: 0.2196, g: 0.2235, b: 0.1922, a: 1}
+    accent: {r: 0.45, g: 0.9097, b: 1, a: 1}
+  - key: boss_lichking
+    picture: {fileID: 2800000, guid: 412484bad806b8e4fb1adb07466a17ea, type: 3}
+    floor: {r: 0.2902, g: 0.3647, b: 0.4157, a: 1}
+    accent: {r: 0.45, g: 0.8735, b: 1, a: 1}
+  - key: boss_plague
+    picture: {fileID: 2800000, guid: 0ba9dc1b9c85b1a469a9718a7a26a7ca, type: 3}
+    floor: {r: 0.2941, g: 0.2902, b: 0.2078, a: 1}
+    accent: {r: 1, g: 0.8344, b: 0.45, a: 1}
+  - key: boss_sovereign
+    picture: {fileID: 2800000, guid: 4d5d9a0e6f022dd4cbc71c47df0cba72, type: 3}
+    floor: {r: 0.2118, g: 0.2078, b: 0.2118, a: 1}
+    accent: {r: 1, g: 0.4804, b: 0.4271, a: 1}
+  - key: boss_valkyrie
+    picture: {fileID: 2800000, guid: a0945509bf9249e4e96dfd80bb7fb608, type: 3}
+    floor: {r: 0.3255, g: 0.3412, b: 0.3294, a: 1}
+    accent: {r: 1, g: 0.7468, b: 0.45, a: 1}
+  - key: elite_abom
+    picture: {fileID: 2800000, guid: 754c88d96c8e63f46a5af011f9ac1a96, type: 3}
+    floor: {r: 0.2765, g: 0.2471, b: 0.1843, a: 1}
+    accent: {r: 1, g: 0.7449, b: 0.45, a: 1}
+  - key: elite_aknight
+    picture: {fileID: 2800000, guid: 95b743851286d7e459cb913720868bba, type: 3}
+    floor: {r: 0.251, g: 0.2157, b: 0.1843, a: 1}
+    accent: {r: 1, g: 0.6583, b: 0.45, a: 1}
+  - key: elite_briar
+    picture: {fileID: 2800000, guid: ebe3f5cea88cd794d966a4a359c0ff6f, type: 3}
+    floor: {r: 0.2706, g: 0.2353, b: 0.1569, a: 1}
+    accent: {r: 1, g: 0.7488, b: 0.45, a: 1}
+  - key: elite_dragonkin
+    picture: {fileID: 2800000, guid: 6869fe3c6a3118a4cb9bd081dad1befd, type: 3}
+    floor: {r: 0.2941, g: 0.2314, b: 0.1804, a: 1}
+    accent: {r: 1, g: 0.6467, b: 0.377, a: 1}
+  - key: elite_gargoyle
+    picture: {fileID: 2800000, guid: 4c43a60317eaddd4d8941869067246d9, type: 3}
+    floor: {r: 0.2667, g: 0.2745, b: 0.2745, a: 1}
+    accent: {r: 0.7168, g: 0.45, b: 1, a: 1}
+  - key: elite_hollow
+    picture: {fileID: 2800000, guid: 0b842bd894f970b46bc58f48b1c8430a, type: 3}
+    floor: {r: 0.4431, g: 0.4235, b: 0.3882, a: 1}
+    accent: {r: 1, g: 0.7547, b: 0.45, a: 1}
+  - key: elite_horror
+    picture: {fileID: 2800000, guid: f9da82d89a995c8419cc4e9c5d27a863, type: 3}
+    floor: {r: 0.2, g: 0.2, b: 0.2157, a: 1}
+    accent: {r: 0.6018, g: 0.45, b: 1, a: 1}
+  - key: elite_lich
+    picture: {fileID: 2800000, guid: 57071e89bc7666f498f4e1792af8d143, type: 3}
+    floor: {r: 0.2902, g: 0.3412, b: 0.3529, a: 1}
+    accent: {r: 0.45, g: 0.9207, b: 1, a: 1}
+  - key: elite_ravager
+    picture: {fileID: 2800000, guid: 9ebd7178dff40cd4cbfadd08fa5415f1, type: 3}
+    floor: {r: 0.2706, g: 0.2118, b: 0.1804, a: 1}
+    accent: {r: 1, g: 0.5686, b: 0.437, a: 1}
+  - key: elite_reaver
+    picture: {fileID: 2800000, guid: 06a86f4c049739849aaf525e89e8bf1b, type: 3}
+    floor: {r: 0.302, g: 0.2314, b: 0.1725, a: 1}
+    accent: {r: 1, g: 0.6757, b: 0.45, a: 1}
+  - key: elite_troll
+    picture: {fileID: 2800000, guid: b16a36676a4ec764c8ce1898cf155aa6, type: 3}
+    floor: {r: 0.3098, g: 0.2667, b: 0.1961, a: 1}
+    accent: {r: 1, g: 0.7464, b: 0.45, a: 1}
+  - key: general_0
+    picture: {fileID: 2800000, guid: 35ba20b4cf70830458bb30a4b02df788, type: 3}
+    floor: {r: 0.3412, g: 0.3216, b: 0.2706, a: 1}
+    accent: {r: 1, g: 0.7349, b: 0.45, a: 1}
+  - key: general_1
+    picture: {fileID: 2800000, guid: 93b1ae94ea338aa4badd884d9a98628c, type: 3}
+    floor: {r: 0.2471, g: 0.2549, b: 0.2196, a: 1}
+    accent: {r: 1, g: 0.7594, b: 0.45, a: 1}
+  - key: general_2
+    picture: {fileID: 2800000, guid: ab58cdbe8070cf44284f8751b3fc2286, type: 3}
+    floor: {r: 0.3686, g: 0.3255, b: 0.2627, a: 1}
+    accent: {r: 1, g: 0.743, b: 0.45, a: 1}
+  - key: general_3
+    picture: {fileID: 2800000, guid: 0a84c7ef250c8594893c1effd775af31, type: 3}
+    floor: {r: 0.2039, g: 0.2314, b: 0.2039, a: 1}
+    accent: {r: 0.45, g: 1, b: 0.9867, a: 1}
+  - key: general_4
+    picture: {fileID: 2800000, guid: fd273401ffeb6d3419c5b97e42de67e1, type: 3}
+    floor: {r: 0.3765, g: 0.3059, b: 0.2235, a: 1}
+    accent: {r: 1, g: 0.7459, b: 0.45, a: 1}
+  - key: general_5
+    picture: {fileID: 2800000, guid: 21712dd509ceb0341af94c9ac82dfd94, type: 3}
+    floor: {r: 0.2549, g: 0.2314, b: 0.1686, a: 1}
+    accent: {r: 1, g: 0.8866, b: 0.45, a: 1}
+  - key: general_6
+    picture: {fileID: 2800000, guid: db24e02cd6dfa9d41a2cc9a5321db373, type: 3}
+    floor: {r: 0.3333, g: 0.2784, b: 0.2157, a: 1}
+    accent: {r: 1, g: 0.7332, b: 0.45, a: 1}
+  - key: general_7
+    picture: {fileID: 2800000, guid: b4561f5003b1b9a4aa9440b5624b0b8a, type: 3}
+    floor: {r: 0.3294, g: 0.2941, b: 0.2314, a: 1}
+    accent: {r: 1, g: 0.779, b: 0.45, a: 1}
+  - key: general_8
+    picture: {fileID: 2800000, guid: 07ff068aef543644db6de11cf49c8329, type: 3}
+    floor: {r: 0.4, g: 0.3333, b: 0.2549, a: 1}
+    accent: {r: 1, g: 0.7398, b: 0.45, a: 1}
+  - key: general_9
+    picture: {fileID: 2800000, guid: b32cd581506c26f4ca2db485cdbfb3dd, type: 3}
+    floor: {r: 0.3216, g: 0.2784, b: 0.2196, a: 1}
+    accent: {r: 1, g: 0.7326, b: 0.45, a: 1}
+  mapIcons:
+  - key: boss_behemoth
+    texture: {fileID: 2800000, guid: 71126276eaed01544b0c614517347cb7, type: 3}
+  - key: boss_cinder
+    texture: {fileID: 2800000, guid: d71d79e8493104049a34b3ade718af09, type: 3}
+  - key: boss_dragonlord
+    texture: {fileID: 2800000, guid: b466deb65d8524d4abef887854ea7aeb, type: 3}
+  - key: boss_empress
+    texture: {fileID: 2800000, guid: 71ec5fd67f86d174e98bccff02a12856, type: 3}
+  - key: boss_harbinger
+    texture: {fileID: 2800000, guid: 51f384fc21fc5fd42b468d1488ea1fa2, type: 3}
+  - key: boss_lichking
+    texture: {fileID: 2800000, guid: 79544e0ca9029684b9d3521422ba571b, type: 3}
+  - key: boss_plague
+    texture: {fileID: 2800000, guid: 846dec0a60eaa8d499ca737341f62a9b, type: 3}
+  - key: boss_sovereign
+    texture: {fileID: 2800000, guid: e219ff59dabf8c441a36ba4b25dd0fff, type: 3}
+  - key: boss_valkyrie
+    texture: {fileID: 2800000, guid: 40accfc7c6e68b44fb1d5920e333f505, type: 3}
+  - key: chest
+    texture: {fileID: 2800000, guid: 466903fba99e4da40b65f97b5449c929, type: 3}
+  - key: elite
+    texture: {fileID: 2800000, guid: 66699062df9e0854095420bc47cb4db7, type: 3}
+  - key: event
+    texture: {fileID: 2800000, guid: 42ef8a916c7527941ac72d5146c4dd07, type: 3}
+  - key: fight
+    texture: {fileID: 2800000, guid: 2cc5425c371f9a54e981f61f2a6c30e1, type: 3}
+  - key: rest
+    texture: {fileID: 2800000, guid: 1f0e672b88246d4499af79fd1e0e1b77, type: 3}
+  - key: shop
+    texture: {fileID: 2800000, guid: b8cfd11d2209a154fba09eebcc75b22b, type: 3}
+  portraits:
+  - key: hs_barbarian
+    texture: {fileID: 2800000, guid: 5c8983a1501a9964d8c97f31434dcb0f, type: 3}
+  - key: hs_cleric
+    texture: {fileID: 2800000, guid: 420fcd00781cdfd45b09722e7f8c834f, type: 3}
+  - key: hs_dk
+    texture: {fileID: 2800000, guid: 558861baec69e30448c12a970895c73e, type: 3}
+  - key: hs_mage
+    texture: {fileID: 2800000, guid: 9db7570eeb30fe14bb392ace0f6e2f99, type: 3}
+  - key: hs_monk
+    texture: {fileID: 2800000, guid: 4e41529821bfab847b75d4ffe5c74ad0, type: 3}
+  - key: hs_paladin
+    texture: {fileID: 2800000, guid: 77094c75a4193ed4b86db2fadb1208a1, type: 3}
+  - key: hs_rogue
+    texture: {fileID: 2800000, guid: f6ed01315be46fd4982046d1c1d971d8, type: 3}
+  - key: hs_shadow
+    texture: {fileID: 2800000, guid: 64dbf68ad902325408f8be087b03c65c, type: 3}
+  - key: hs_shaman
+    texture: {fileID: 2800000, guid: 7083954519bd14d4190a032af9cbd821, type: 3}
+  - key: hs_spellblade
+    texture: {fileID: 2800000, guid: f7cb0f099566e594d9a4dfab91e73286, type: 3}
+  - key: hs_warlock
+    texture: {fileID: 2800000, guid: 729dceb9a0cf8994b892bda5273219f0, type: 3}
+  - key: hs_warrior
+    texture: {fileID: 2800000, guid: d696a3a56d0a5014482322e43dcda08c, type: 3}
+  shopDesk: {fileID: 2800000, guid: 77d1aa50afe08e449822a81890253ac7, type: 3}
+  map: {fileID: 2800000, guid: dab5a82341b4cc74f94bd5ff5eac7405, type: 3}
+  windowFrame: {fileID: 2800000, guid: 59a9ff898e20d5d4b9d6ebfdb82656fb, type: 3}
+  musicFight: {fileID: 8300000, guid: f7a5ade4802e8b54cbaf84439eb6d577, type: 3}
+  musicBoss: {fileID: 8300000, guid: 5355f14b73773ab429cf603e5816bf98, type: 3}
+  sounds:
+  - key: attack
+    clip: {fileID: 8300000, guid: ed2006859c2d38c43a6a455ec18a7ed1, type: 3}
+  - key: block
+    clip: {fileID: 8300000, guid: 9a48a4739ddcd7c42bc824fe4bdedb62, type: 3}
+  - key: click
+    clip: {fileID: 8300000, guid: 96d0d97c570721b4abafbe764de468f1, type: 3}
+  - key: coin
+    clip: {fileID: 8300000, guid: 0faf1e4914683b148abe9b1bf9913174, type: 3}
+  - key: defeat
+    clip: {fileID: 8300000, guid: f9899087984d2054d8a7e8c150beeaae, type: 3}
+  - key: draw
+    clip: {fileID: 8300000, guid: fa37bd0d2d18a10479c264437751a440, type: 3}
+  - key: heal
+    clip: {fileID: 8300000, guid: b3f2dc5ae66782a4e89edad8b4ee882a, type: 3}
+  - key: horn
+    clip: {fileID: 8300000, guid: a22364b3f226cd14391cf78967cf75cb, type: 3}
+  - key: spell
+    clip: {fileID: 8300000, guid: 34daf01bd7318eb48beecb1afcee3c80, type: 3}
+  - key: victory
+    clip: {fileID: 8300000, guid: b2f2ccf8184cd7f49a2ebff99df21c5e, type: 3}
+  titleFont: {fileID: 12800000, guid: d1e533db2b6ec2d4dbf06bf022217613, type: 3}
+  bodyFont: {fileID: 12800000, guid: 1860a99df53dc5f489f5f1b3cadfbbd7, type: 3}
+  textShaders:
+  - {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
+  - {fileID: 4800000, guid: cf81c85f95fe47e1a27f6ae460cf182c, type: 3}
+  arenaMaterial: {fileID: 2100000, guid: 1219c6272fb300d4b9c4218baced586a, type: 2}
+  pedestalMaterial: {fileID: 2100000, guid: a88742472a3a3bd47be4e4736ba85355, type: 2}
+  runeMaterial: {fileID: 2100000, guid: 7b3f5758f41d5684fb277a1a8f57128d, type: 2}
+  emberMaterial: {fileID: 2100000, guid: eb35579435a829b41a751ba0eef74f48, type: 2}
+  characters: {fileID: 11400000, guid: f9b23ae6228f0b74aa7a7479e62dcaed, type: 2}
+  vfx: {fileID: 11400000, guid: 9dc5d33666ddcd54ba794898da4861b8, type: 2}
+  cards: {fileID: 11400000, guid: 57f9e769beabb1a4d9c2b30ca0e3b7c1, type: 2}
+  stageVolume: {fileID: 11400000, guid: 8b1bc4ffe4eb946418a2bf65aa5e5ef2, type: 2}

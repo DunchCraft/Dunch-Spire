@@ -1,0 +1,776 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4d6871bee9f8a14b9bb9cb67b691cff, type: 3}
+  m_Name: CardLibrary
+  m_EditorClassIdentifier: Spire.View::Spire.View.Cards.CardLibrary
+  Pieces:
+  - Name: banner_barbarian
+    Place:
+      serializedVersion: 2
+      x: 0.16347216
+      y: 0.5725491
+      width: 0.6712867
+      height: 0.10203128
+    Material: {fileID: 2100000, guid: 7996d99371a52e34e92f5f1734700f8c, type: 2}
+  - Name: banner_cleric
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.10185264
+    Material: {fileID: 2100000, guid: e0b899086ec43264c989e2bb0b5041c5, type: 2}
+  - Name: banner_dk
+    Place:
+      serializedVersion: 2
+      x: 0.15970331
+      y: 0.57148886
+      width: 0.6783623
+      height: 0.09884824
+    Material: {fileID: 2100000, guid: 961e5b1f4a4cca74fa0709da22e7af34, type: 2}
+  - Name: banner_mage
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: 739dcff973368444486e80204d0ba321, type: 2}
+  - Name: banner_monk
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: fa8e43963cf0e4945b6acb9e9395034f, type: 2}
+  - Name: banner_neutral
+    Place:
+      serializedVersion: 2
+      x: 0.16347216
+      y: 0.5725491
+      width: 0.6712867
+      height: 0.10203128
+    Material: {fileID: 2100000, guid: 26867636763b79748877be57b82f7806, type: 2}
+  - Name: banner_paladin
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: 9eb48d2ec184b0c4b9c442013162cf6c, type: 2}
+  - Name: banner_rogue
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: cc481be16a276174dac2995fd2c68831, type: 2}
+  - Name: banner_shadow
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: d3410e5ee0c1f8742ab7a52a7de9cfe6, type: 2}
+  - Name: banner_shaman
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: 38658a747ec90b94bbef578503d500c1, type: 2}
+  - Name: banner_spellblade
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: 4be514af8e3c5f44b808781000a6d608, type: 2}
+  - Name: banner_warlock
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: d37ae78479d230b4ea4dc235b7619b15, type: 2}
+  - Name: banner_warrior
+    Place:
+      serializedVersion: 2
+      x: 0.16371042
+      y: 0.5727254
+      width: 0.67104846
+      height: 0.101676315
+    Material: {fileID: 2100000, guid: 3eb0392a81e97d94b89ad6d640cc1486, type: 2}
+  - Name: frame_barbarian
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: e140c9c031a08af4a9fa9d41ee40c8ec, type: 2}
+  - Name: frame_cleric
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: dd2884d56137e3b4390222fa4bd3bf32, type: 2}
+  - Name: frame_dk
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: adc319f8b3e4c764cafda0870aa4e26d, type: 2}
+  - Name: frame_mage
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: 89089f62b6bd03e44a6463d18bc2db86, type: 2}
+  - Name: frame_monk
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: 52075f46a05682a4cbe02a91c56f31c7, type: 2}
+  - Name: frame_neutral
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: 0c3b741a3035f1b4db7b178320cb6abb, type: 2}
+  - Name: frame_paladin
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: e7d5d94d381058b479dc28bd4febbd30, type: 2}
+  - Name: frame_rogue
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: 4394e6fb331687e448a90cf2e24b6d3a, type: 2}
+  - Name: frame_shadow
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: 77dec42ba6e8d274784b955c548fd2fb, type: 2}
+  - Name: frame_shaman
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: 70a8cdafed2fe4f4fa1d5a79a996570a, type: 2}
+  - Name: frame_spellblade
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: 4e84aaf725c6a9949b4919a918683cd3, type: 2}
+  - Name: frame_warlock
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: 40a7e38c6c133fc4fb0e77603cbf7485, type: 2}
+  - Name: frame_warrior
+    Place:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 1
+      height: 1
+    Material: {fileID: 2100000, guid: fc43a9d3030224f459658cdb0ababb90, type: 2}
+  - Name: mana_0
+    Place:
+      serializedVersion: 2
+      x: 0.05105111
+      y: 0.04516052
+      width: 0.1432522
+      height: 0.14495657
+    Material: {fileID: 2100000, guid: 35a1b95848f85ae4aa554b4af8214533, type: 2}
+  - Name: mana_1
+    Place:
+      serializedVersion: 2
+      x: 0.05105111
+      y: 0.04516052
+      width: 0.1432522
+      height: 0.14495657
+    Material: {fileID: 2100000, guid: 820b50f11cce9f749ba6b206df427294, type: 2}
+  - Name: mana_2
+    Place:
+      serializedVersion: 2
+      x: 0.05105111
+      y: 0.04516052
+      width: 0.1432522
+      height: 0.14495657
+    Material: {fileID: 2100000, guid: 5b1da123fbf557c4cac58f1e1bc4873d, type: 2}
+  - Name: mana_3
+    Place:
+      serializedVersion: 2
+      x: 0.05105111
+      y: 0.04516052
+      width: 0.1432522
+      height: 0.14495657
+    Material: {fileID: 2100000, guid: b8b0f237ee1067444ac8d23b44ccb860, type: 2}
+  - Name: mana_4
+    Place:
+      serializedVersion: 2
+      x: 0.05105111
+      y: 0.04516052
+      width: 0.1432522
+      height: 0.14495657
+    Material: {fileID: 2100000, guid: 9b38a25632ad228488a77766c6247461, type: 2}
+  - Name: mana_5
+    Place:
+      serializedVersion: 2
+      x: 0.05105111
+      y: 0.04516052
+      width: 0.1432522
+      height: 0.14495657
+    Material: {fileID: 2100000, guid: fedf7c165cdc92042862dc60d713b402, type: 2}
+  - Name: mana_blank
+    Place:
+      serializedVersion: 2
+      x: 0.05105111
+      y: 0.04516052
+      width: 0.1433442
+      height: 0.14495657
+    Material: {fileID: 2100000, guid: cad6a01a88edf604282295e65bbd6446, type: 2}
+  - Name: pearl_charges
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 923f8014411b05b48adbb3b6079a8ab9, type: 2}
+  - Name: pearl_chi
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 8ff23575912a5234ba365bbf1ad2238c, type: 2}
+  - Name: pearl_combo
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 1cbe9f44dc9fd1a4ab0fd00bc1999f5a, type: 2}
+  - Name: pearl_crystals
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.08109902
+      height: 0.08139245
+    Material: {fileID: 2100000, guid: e1c465853eceb6146bec0a861bb396bb, type: 2}
+  - Name: pearl_faith
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.081049256
+      height: 0.08139245
+    Material: {fileID: 2100000, guid: 924d82bc52382d747ada1ba748fe5a03, type: 2}
+  - Name: pearl_fury
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: a0220d19968b4c84787bb8c12e021c43, type: 2}
+  - Name: pearl_insanity
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 259a06b99ecf37c42b2e929a9a7fa278, type: 2}
+  - Name: pearl_maelstrom
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 4befa8125d2267d4183337d382d5810a, type: 2}
+  - Name: pearl_rb
+    Place:
+      serializedVersion: 2
+      x: 0.8383249
+      y: 0.05276885
+      width: 0.08167506
+      height: 0.06173115
+    Material: {fileID: 2100000, guid: 9d4f9379ee44dc5479a3e09320bcead4, type: 2}
+  - Name: pearl_rd
+    Place:
+      serializedVersion: 2
+      x: 0.83836704
+      y: 0.05276885
+      width: 0.077307984
+      height: 0.05843045
+    Material: {fileID: 2100000, guid: e4af2b6ce76bf1d4182250704b2bd252, type: 2}
+  - Name: pearl_resolve
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.06897065
+      width: 0.07610374
+      height: 0.07713163
+    Material: {fileID: 2100000, guid: bd382d4fd9727844a81e3b12d9519556, type: 2}
+  - Name: pearl_rf
+    Place:
+      serializedVersion: 2
+      x: 0.8383249
+      y: 0.05276885
+      width: 0.08167506
+      height: 0.061667446
+    Material: {fileID: 2100000, guid: 3e2045396a0580a40a97e25f8f957279, type: 2}
+  - Name: pearl_seals
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: de8f95351c55dd743b863ee43d6de120, type: 2}
+  - Name: pearl_souls
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 4c77a46cf076bfe4f9e3641b92fe52b6, type: 2}
+  - Name: socket_barbarian
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: e3cd86597e280594fb83638b1b877191, type: 2}
+  - Name: socket_cleric
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: a578260122aa8dd449e7bcdd2358ac84, type: 2}
+  - Name: socket_dk
+    Place:
+      serializedVersion: 2
+      x: 0.83836704
+      y: 0.05276885
+      width: 0.077307984
+      height: 0.05843045
+    Material: {fileID: 2100000, guid: d3256520d7a2c42449f300df3aa77304, type: 2}
+  - Name: socket_mage
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.06897065
+      width: 0.07610374
+      height: 0.07713163
+    Material: {fileID: 2100000, guid: cfdfdf1d17ca048468a05b81946ef5b9, type: 2}
+  - Name: socket_monk
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.06897065
+      width: 0.07610374
+      height: 0.07713163
+    Material: {fileID: 2100000, guid: f68df7a217687b04fa0328c3213584ac, type: 2}
+  - Name: socket_neutral
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 89bd6aea0c66e674a8700b3e85d0b2b6, type: 2}
+  - Name: socket_paladin
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 5b93778ff0f1a444ab357b56de079e3c, type: 2}
+  - Name: socket_rogue
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 293f04a71d1ca98418237f7a0b791543, type: 2}
+  - Name: socket_shadow
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.06897065
+      width: 0.07610374
+      height: 0.07713163
+    Material: {fileID: 2100000, guid: d6b37195bed60404293e0e42385a2e5d, type: 2}
+  - Name: socket_shaman
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.06897065
+      width: 0.07610374
+      height: 0.07713163
+    Material: {fileID: 2100000, guid: 59b8ee0202c98c4418d1ae59f44ddd78, type: 2}
+  - Name: socket_spellblade
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.06897065
+      width: 0.07610374
+      height: 0.07713163
+    Material: {fileID: 2100000, guid: 406d9f557d8f4fe4bb1d8950c914ca9a, type: 2}
+  - Name: socket_warlock
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: d3a9e2388beec0d4eaaafa7da8b081bf, type: 2}
+  - Name: socket_warrior
+    Place:
+      serializedVersion: 2
+      x: 0.84580094
+      y: 0.069007546
+      width: 0.07610374
+      height: 0.07709473
+    Material: {fileID: 2100000, guid: 634d90913e4efdd4a8f5cc101c214785, type: 2}
+  - Name: sub_arcane
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.9173921
+      width: 0.36463326
+      height: 0.05501054
+    Material: {fileID: 2100000, guid: d33d9798b1ef62545af15aa1629d5c10, type: 2}
+  - Name: sub_blank
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: 362241fd9834a7141a57cfaee27cccba, type: 2}
+  - Name: sub_bleed
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: d8e80a943e5fb604da43fa4cc5d62550, type: 2}
+  - Name: sub_blood
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: fecc32917e7ae7042867d53fa008bf3a, type: 2}
+  - Name: sub_cantrip
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: 2f0b4c4307f8d9543bec17b96f9a5a98, type: 2}
+  - Name: sub_chi
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: bddcdc70c523dbc4dbfc6995033865e4, type: 2}
+  - Name: sub_combo
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: d708f28ef0b61be458a18a64543ea045, type: 2}
+  - Name: sub_curse
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.9173921
+      width: 0.36463326
+      height: 0.05501054
+    Material: {fileID: 2100000, guid: 51c8c14e052717a49a4c44c76620503a, type: 2}
+  - Name: sub_death
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.05510787
+    Material: {fileID: 2100000, guid: ce206bbec83b8fa4b90f7ebeaa45a127, type: 2}
+  - Name: sub_demon
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.05510787
+    Material: {fileID: 2100000, guid: 9d4d5ae7cb02dc44d8931c69811b9634, type: 2}
+  - Name: sub_earth
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.9173921
+      width: 0.36463326
+      height: 0.05501054
+    Material: {fileID: 2100000, guid: 6769cea56fb866e41aafc56b9e27155c, type: 2}
+  - Name: sub_fire
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.05510787
+    Material: {fileID: 2100000, guid: bae4e1281abd46a458c1cf240941d4aa, type: 2}
+  - Name: sub_flow
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: 7768aa20ab337a447b65e1bd89111c40, type: 2}
+  - Name: sub_frost
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.055203933
+    Material: {fileID: 2100000, guid: 10b130ef3c7238245881731a6e367d38, type: 2}
+  - Name: sub_holy
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.9173921
+      width: 0.36463326
+      height: 0.05501054
+    Material: {fileID: 2100000, guid: fc39b2b5ee5c9594daa94155d21cd225, type: 2}
+  - Name: sub_knife
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: 9c111f06cb35f5049ba1c09742407984, type: 2}
+  - Name: sub_nature
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.05510787
+    Material: {fileID: 2100000, guid: f0da1ce623639fe43a0d3a880cfaf919, type: 2}
+  - Name: sub_poison
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.9173921
+      width: 0.36463326
+      height: 0.055203933
+    Material: {fileID: 2100000, guid: 3c8b395d98decc54088f79c6d8f7cf48, type: 2}
+  - Name: sub_scry
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: a57619e7e7e8df44f804a0e9a8056a11, type: 2}
+  - Name: sub_seal
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: 10ed4bc7147408a4595f0070235f0613, type: 2}
+  - Name: sub_shadow
+    Place:
+      serializedVersion: 2
+      x: 0.49324626
+      y: 0.9173921
+      width: 0.36463326
+      height: 0.05501054
+    Material: {fileID: 2100000, guid: 7cc6ca54300ca594fb8a4ba14da2cc19, type: 2}
+  - Name: sub_stance
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: 6393908249725a34498cde5131e5f8a5, type: 2}
+  - Name: sub_totem
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: fc8b7fed9255ba342a91389baa1842a5, type: 2}
+  - Name: sub_ward
+    Place:
+      serializedVersion: 2
+      x: 0.49093935
+      y: 0.91729474
+      width: 0.36924708
+      height: 0.0601171
+    Material: {fileID: 2100000, guid: 7142441237753d8409d4404338905d00, type: 2}
+  - Name: type_Attack
+    Place:
+      serializedVersion: 2
+      x: 0.14124626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.055203933
+    Material: {fileID: 2100000, guid: fd1156c6b52c6874fab9194cd959aad0, type: 2}
+  - Name: type_Buff
+    Place:
+      serializedVersion: 2
+      x: 0.14124626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.05510787
+    Material: {fileID: 2100000, guid: 7b7df80c9e0fa734dba85c295de0d040, type: 2}
+  - Name: type_Skill
+    Place:
+      serializedVersion: 2
+      x: 0.14124626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.05510787
+    Material: {fileID: 2100000, guid: a833e6c1b7c07f149bcfc47a9a8a7ef5, type: 2}
+  - Name: type_Spell
+    Place:
+      serializedVersion: 2
+      x: 0.14124626
+      y: 0.91729474
+      width: 0.36463326
+      height: 0.05510787
+    Material: {fileID: 2100000, guid: 20ad37a4c6f0244428029ddd37bbfbca, type: 2}
+  ArtWindow:
+    serializedVersion: 2
+    x: 0.13
+    y: 0.096
+    width: 0.74
+    height: 0.49
+  NameBox:
+    serializedVersion: 2
+    x: 0.212
+    y: 0.587
+    width: 0.576
+    height: 0.068
+  TextBox:
+    serializedVersion: 2
+    x: 0.135
+    y: 0.666
+    width: 0.73
+    height: 0.24
+  TagTextBox:
+    serializedVersion: 2
+    x: 0.521
+    y: 0.918
+    width: 0.309
+    height: 0.051
+  CostNumberBox:
+    serializedVersion: 2
+    x: 0.058
+    y: 0.049
+    width: 0.13
+    height: 0.137
+  PipNumberBox:
+    serializedVersion: 2
+    x: 0.85
+    y: 0.076
+    width: 0.068
+    height: 0.063
+  PipCentres:
+  - 0.1075
+  - 0.2065
+  - 0.3055
+  - 0.4035
+  - 0.5025
+  RuneCentres:
+  - 0.082
+  - 0.158
+  - 0.263
+  - 0.338
+  - 0.444
+  - 0.52
+  ArtMaterial: {fileID: 2100000, guid: d6cdb5a9b98c7854ab219590b8a2360c, type: 2}
+  BackingMaterial: {fileID: 2100000, guid: 180b5d4a4f3a4b8419741df01765609f, type: 2}
+  RingMaterial: {fileID: 2100000, guid: 4a3c57777bd35344e9ecbd91145fbd2a, type: 2}
+  FiligreeMaterial: {fileID: 2100000, guid: 94e7e0bcb54291f4cb04407605077558, type: 2}
+  TitleFont: {fileID: 11400000, guid: e7c6e790e7bb756488c30c7b042b84fe, type: 2}
+  BodyFont: {fileID: 11400000, guid: d133e32f0cecb484bbbf58d2566805f7, type: 2}
+  TitleMaterial: {fileID: 2100000, guid: ce07b849309d42e49a9fec9da0b481e1, type: 2}
+  BodyMaterial: {fileID: 2100000, guid: 99b0885294c156e4ca863c7fa6585a48, type: 2}

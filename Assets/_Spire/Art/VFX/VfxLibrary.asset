@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 836ad651807da424e816d54b9f999d5e, type: 3}
+  m_Name: VfxLibrary
+  m_EditorClassIdentifier: Spire.View::Spire.View.VfxLibrary
+  elements:
+  - element: 0
+    color: {r: 1, g: 0.86, b: 0.62, a: 1}
+    cast: {fileID: 1680267240161887795, guid: c466239fd965074459d983d4969e2a2c, type: 3}
+    projectile: {fileID: 7595670612606346578, guid: a60ac1d625b26324fa1cd12bc6c62e5e, type: 3}
+    impact: {fileID: 3313890905287651238, guid: dd439da946fda7b4db90a8489a209f96, type: 3}
+    falling: {fileID: 7474279003832224254, guid: d7219c8b02f627d44952862dcac58650, type: 3}
+    curse: {fileID: 6822017836928954853, guid: 2c042583f4047b7468c2b08276d2070c, type: 3}
+  - element: 1
+    color: {r: 0.78, g: 0.03, b: 0.05, a: 1}
+    cast: {fileID: 2722607174136311932, guid: 2941d0f64713ff5479a150de571a98d2, type: 3}
+    projectile: {fileID: 8154011220000585432, guid: 31ab43f85b31a6244a11ff1e43cdeff7, type: 3}
+    impact: {fileID: 6994516321938982719, guid: 3d860bd9c40a7684e8ad2e415492728d, type: 3}
+    falling: {fileID: 6951103893645900455, guid: 2f3687405de18a2469902522dcd4af8a, type: 3}
+    curse: {fileID: 4843831940702537230, guid: dc842693f8d80774fa4ee98439e60974, type: 3}
+  - element: 2
+    color: {r: 1, g: 0.07, b: 0.2, a: 1}
+    cast: {fileID: 802577129413282351, guid: 4fb6ddabff1e25d4ba396847049a4e47, type: 3}
+    projectile: {fileID: 7829710669345398542, guid: 7410379a6526ec6459a181bf6072e4d5, type: 3}
+    impact: {fileID: 5917988275485926551, guid: 9221cf90bf4a67040919e9def4a2eb4b, type: 3}
+    falling: {fileID: 5009244090878284513, guid: 12f77f72a9b7bba44b5cfade6f15e49f, type: 3}
+    curse: {fileID: 7585878898052612291, guid: fdb7fcb939a32364d9ed6bb279b3e1ae, type: 3}
+  - element: 3
+    color: {r: 1, g: 0.42, b: 0.06, a: 1}
+    cast: {fileID: 1867388269335867837, guid: 6df60454d2b688f4982548e666cbaca7, type: 3}
+    projectile: {fileID: 8757022894932584265, guid: a6d8a192cc5499e48a918e3c1829b9ee, type: 3}
+    impact: {fileID: 665846936246005963, guid: d0af3b123a5ed4043b644ae64e60c643, type: 3}
+    falling: {fileID: 4815925802348262091, guid: 252c2a77b4793a340a5923034d0a1a87, type: 3}
+    curse: {fileID: 6517992939537812359, guid: 8ed2dd91ed00f6345996e55ab74990f6, type: 3}
+  - element: 4
+    color: {r: 0.45, g: 0.82, b: 1, a: 1}
+    cast: {fileID: 8328403466148959655, guid: fe78c95c869ed0540b4d953b90f698ef, type: 3}
+    projectile: {fileID: 1791417695257265512, guid: 46a5c1c40bd0654468167533aad8907c, type: 3}
+    impact: {fileID: 561039985188080220, guid: acf6d6e8589b8d8459a9778965afcbc5, type: 3}
+    falling: {fileID: 8766506521935321286, guid: dc4a5a47fe2ab8947a536aaa311b9543, type: 3}
+    curse: {fileID: 6635299497028169088, guid: 10c0e906c82fdbc418ef6ea028f23b71, type: 3}
+  - element: 5
+    color: {r: 0.4, g: 0.6, b: 1, a: 1}
+    cast: {fileID: 3201118906803086626, guid: e3777147c6868574f8150008b4fb1eaf, type: 3}
+    projectile: {fileID: 6549077470039222126, guid: 4a1422f781d2d3a40934e01c4c1e7592, type: 3}
+    impact: {fileID: 575487907714413830, guid: df41a2ef856f83e4d828e409a26f76d4, type: 3}
+    falling: {fileID: 6505144571840017531, guid: 403ce081266679f45b0b20528659519e, type: 3}
+    curse: {fileID: 7681791835648083518, guid: 4d5b243fcc319fd41b7b6a86fe8ad6d4, type: 3}
+  - element: 6
+    color: {r: 0.68, g: 0.38, b: 1, a: 1}
+    cast: {fileID: 7327237058599887839, guid: f75db93d593bb4d4383d6d8b2e8c8e3a, type: 3}
+    projectile: {fileID: 597735341329502133, guid: ce6662d9591a2e3479063266434fccae, type: 3}
+    impact: {fileID: 1087252092077394125, guid: 1309d4f5fd2b21743ad47234ef4966aa, type: 3}
+    falling: {fileID: 1719385526004775022, guid: 1b9e0ca8a748fec42a4d6d4aab7d6f04, type: 3}
+    curse: {fileID: 5900251082208364108, guid: 2ede8021ef538374cb5ea4eb9d8d0911, type: 3}
+  - element: 7
+    color: {r: 0.55, g: 0.78, b: 1, a: 1}
+    cast: {fileID: 427369792003288020, guid: aedfa382beea0b747be8c1d6bb7b2adf, type: 3}
+    projectile: {fileID: 8516902066249235598, guid: 1c2e4c7f1d83ba947a1cc2d941ca215f, type: 3}
+    impact: {fileID: 1382391858787985056, guid: 1f5b60847af9da04fb6d5fe984da457b, type: 3}
+    falling: {fileID: 1089853988825488949, guid: 1104f7d4d35ef044789266a55fd4339e, type: 3}
+    curse: {fileID: 5327054955102463629, guid: 6f1408d2369df7b429b5e9046a35aee2, type: 3}
+  - element: 8
+    color: {r: 0.66, g: 0.5, b: 0.32, a: 1}
+    cast: {fileID: 3436905739702625862, guid: 2dfa38f4ac7be3d4cb928fff2af8aaa9, type: 3}
+    projectile: {fileID: 5097094902716571099, guid: bee84f906b2033c4eb235b27defe5d74, type: 3}
+    impact: {fileID: 6082971286768900082, guid: 05a7a5f82b9623b4abe3cc728a911a55, type: 3}
+    falling: {fileID: 2385324535587433432, guid: de20a51e4c13c9f46a46d2e43ca5235f, type: 3}
+    curse: {fileID: 7668176944101314021, guid: b9f4db6f054cae54b9213f91192d54e5, type: 3}
+  - element: 9
+    color: {r: 0.46, g: 0.92, b: 0.16, a: 1}
+    cast: {fileID: 5146422716380821706, guid: fc532517b8d2d194d896faa17d549a82, type: 3}
+    projectile: {fileID: 8081002442535141965, guid: 0834e6173a909c84286319f9e6a76529, type: 3}
+    impact: {fileID: 7992246218207044145, guid: 11c2cc437a4bfe04ba7a3e71d297b52a, type: 3}
+    falling: {fileID: 8984944551353094265, guid: 6c2606dc332507f47ba52b09149d9288, type: 3}
+    curse: {fileID: 8170500873848686580, guid: 9eccd7291c971de49a3665b9a23fa312, type: 3}
+  - element: 10
+    color: {r: 0.56, g: 0.2, b: 0.86, a: 1}
+    cast: {fileID: 5315301248104184793, guid: 611d97c86b437fb4eb88450b3b3ee627, type: 3}
+    projectile: {fileID: 7869544460264690410, guid: cbaed29a922ad974ba15d796da57c870, type: 3}
+    impact: {fileID: 7317269713932974038, guid: 7056bc2690c457b4da6ba6fcfcd187ce, type: 3}
+    falling: {fileID: 6997550786859142861, guid: 8ca2b66904116504e9499c1b431782c3, type: 3}
+    curse: {fileID: 2679021925846975127, guid: 5b02bfb50017993419cf7076c89ff375, type: 3}
+  - element: 11
+    color: {r: 1, g: 0.82, b: 0.34, a: 1}
+    cast: {fileID: 1330841358647010054, guid: d707f8366e00edc4fa13f3d55b284b9e, type: 3}
+    projectile: {fileID: 6532379625389218161, guid: c112526dadfb3b44ab404eb8c5ebf8c1, type: 3}
+    impact: {fileID: 6758272059325971488, guid: 0952bebbd0cb5cb44a096779ec3c7a18, type: 3}
+    falling: {fileID: 8910458379160770183, guid: 9ca6e4241dac4ef43acd662d01d9b745, type: 3}
+    curse: {fileID: 3514234269831299308, guid: 8c1e188e5e158094c854f9a80c0c870e, type: 3}
+  - element: 12
+    color: {r: 0.34, g: 1, b: 0.16, a: 1}
+    cast: {fileID: 2224492144213663228, guid: faae63590de871a479e853f7dfc404e1, type: 3}
+    projectile: {fileID: 4989296061894304347, guid: 220dd51e927a292418af1745fbf6edf1, type: 3}
+    impact: {fileID: 7074827954891714662, guid: 5cafc800ecc31334aad2320597326995, type: 3}
+    falling: {fileID: 1051465201516774108, guid: dfbf925565af7c648bce65834221d3ba, type: 3}
+    curse: {fileID: 6632036887063691951, guid: ed5fe6e43a7f1684d82a722354bcf49f, type: 3}
+  - element: 13
+    color: {r: 0.22, g: 1, b: 0.7, a: 1}
+    cast: {fileID: 1729082819521390303, guid: 6bae1e0310400e245bc5030b38544a0a, type: 3}
+    projectile: {fileID: 5082620875372047721, guid: 2ed20a61263f84648b7f34b063cb898e, type: 3}
+    impact: {fileID: 4099910505624177023, guid: 974783eaacdf94e409f936639849d1bd, type: 3}
+    falling: {fileID: 83904795492787450, guid: 03457971143a5114585cb49a60728e8f, type: 3}
+    curse: {fileID: 2586108648312617691, guid: ab79d5c110a90e142b93ae516f619f2d, type: 3}
+  - element: 14
+    color: {r: 0.62, g: 0.86, b: 0.72, a: 1}
+    cast: {fileID: 8337951819011847681, guid: d9d66973ca0238347912821feb9dd71e, type: 3}
+    projectile: {fileID: 8508017037290171886, guid: 2c01bd61ac37dd545a860ac0aa68ed6b, type: 3}
+    impact: {fileID: 7313589685642611302, guid: 2d066348ee74e8944a5244c8cf557b5e, type: 3}
+    falling: {fileID: 2622068978625598637, guid: f3d734b26ee330347952e226f5f4f877, type: 3}
+    curse: {fileID: 9018425344496200364, guid: 396f1d3cbf714f440b8d98c7442d4b53, type: 3}
+  slashArc: {fileID: 2393954004369832351, guid: 8979ad2f29af7304ba266946c2b3523d, type: 3}
+  knife: {fileID: 8824440163762220546, guid: 0165e3c43e5052b47b5f35722fcb656b, type: 3}
+  beam: {fileID: 7080737173014965846, guid: ff9a63590caf6d3478990509b633c44c, type: 3}
+  shockwave: {fileID: 7345599193538436017, guid: 90bf73cb9bc581746986adf97bfa235b, type: 3}
+  blockSparks: {fileID: 8294146314504413839, guid: 72f10f99b3a1e6a489accb6562a731c5, type: 3}
+  summonCircle: {fileID: 8485195739422649066, guid: 5dbe80504776a6449882a60f8ef983ba, type: 3}
+  heal: {fileID: 7214430294927035264, guid: 782f55d80c5b2594a8893cc907861882, type: 3}
+  buff: {fileID: 6101424418260655404, guid: dc4cecdf17acf9d4194aaee8f6a9c364, type: 3}
+  stun: {fileID: 8819332252081225508, guid: c6b68fb4123c37a41be5fb7c27748372, type: 3}
+  death: {fileID: 7214449026988543647, guid: d55054f02f9461d4fab6275cf24e5e5e, type: 3}
+  revive: {fileID: 1710461407860269263, guid: 72754ed3f631ad5478409c9e1ee64c8d, type: 3}
+  stoneShards: {fileID: 1177048428297880702, guid: ac1d3877d691c7a46876bf1d266c61ec, type: 3}

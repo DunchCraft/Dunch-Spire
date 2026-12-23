@@ -1,0 +1,14 @@
+{
+    "name": "Spire.Engine",
+    "rootNamespace": "Spire.Engine",
+    "references": ["Spire.Data"],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

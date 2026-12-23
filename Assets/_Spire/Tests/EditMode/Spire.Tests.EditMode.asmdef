@@ -1,0 +1,28 @@
+{
+    "name": "Spire.Tests.EditMode",
+    "rootNamespace": "Spire.Tests",
+    "references": [
+        "Spire.Data",
+        "Spire.Engine",
+        "Spire.View",
+        "Spire.Net",
+        "UnityEngine.TestRunner",
+        "Unity.TextMeshPro",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
