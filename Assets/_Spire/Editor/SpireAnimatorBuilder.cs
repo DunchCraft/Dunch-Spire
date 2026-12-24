@@ -68,11 +68,16 @@ namespace Spire.EditorTools
                                       ImportAssetOptions.ImportRecursive | ImportAssetOptions.ForceUpdate);
             var remakes = ReadRemakes();
             var built = new Dictionary<string, CharacterDefinition>(StringComparer.Ordinal);
-            foreach (var e in ReadCatalog().Where(x => remakes.ContainsKey(x.key)))
+            var entries = ReadCatalog();
+            // Pets come last, as in BuildAll. One whose painting's owner is not on the list borrows what is on disk.
+            foreach (var e in entries.Where(x => remakes.ContainsKey(x.key)).OrderBy(x => x.group == "Pets" ? 1 : 0))
             {
+                if (e.group == "Pets" && !built.ContainsKey(e.source))
+                    built[e.source] = AssetDatabase.LoadAssetAtPath<CharacterDefinition>(Definitions + e.source + ".asset");
                 var remake = Live(remakes, e.key);
                 var prefab = Prefab(e, remake);
                 var def = Definition(e, prefab, built);
+                built[e.key] = def;
                 Link(prefab, def, remake);
                 Debug.Log($"SPIRE rebuilt {e.key} as {(remake != null ? "3D model" : "relief")} with {def.clips.Length} clips");
             }
@@ -210,8 +215,10 @@ namespace Spire.EditorTools
                 body.name = "Model";
                 if (e.group == "Pets")
                 {
-                    // Pets fight beside the heroes, so the enemy painting they borrow is mirrored to face right.
-                    body.transform.localScale = new Vector3(-e.scale, e.scale, e.scale);
+                    // Pets fight beside the heroes, so the enemy they borrow faces right: a relief is mirrored, and a
+                    // 3D model is turned round, clips and all.
+                    body.transform.localScale = new Vector3(remake != null ? e.scale : -e.scale, e.scale, e.scale);
+                    if (remake != null) body.transform.localRotation = Quaternion.Euler(0f, 180f, 0f) * body.transform.localRotation;
                 }
 
                 var skin = body.GetComponentInChildren<SkinnedMeshRenderer>();

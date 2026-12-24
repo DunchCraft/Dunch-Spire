@@ -7,7 +7,7 @@ namespace Spire.EditorTools
     /// <summary>What one frame does to each bone, relative to the rest pose, in the rig's own space.</summary>
     internal sealed class Frame
     {
-        public readonly float[] Z, Y;          // degrees: in the plane of the painting, and about the vertical
+        public readonly float[] Z, Y, X;       // degrees: in the plane of the painting, about the vertical, and about the horizontal
         public readonly Vector3[] Move, Scale;
         private readonly Dictionary<Joint, int> _index;
 
@@ -16,6 +16,7 @@ namespace Spire.EditorTools
             int n = rig.Order.Count;
             Z = new float[n];
             Y = new float[n];
+            X = new float[n];
             Move = new Vector3[n];
             Scale = new Vector3[n];
             for (int i = 0; i < n; i++) Scale[i] = Vector3.one;
@@ -26,6 +27,7 @@ namespace Spire.EditorTools
         public int Of(Joint j) => _index[j];
         public void Turn(Joint j, float z) { if (j != null) Z[Of(j)] += z; }
         public void Spin(Joint j, float y) { if (j != null) Y[Of(j)] += y; }
+        public void Roll(Joint j, float x) { if (j != null) X[Of(j)] += x; }
         public void Shift(Joint j, Vector3 by) { if (j != null) Move[Of(j)] += by; }
         public void Size(Joint j, Vector3 s) { if (j != null) Scale[Of(j)] = Vector3.Scale(Scale[Of(j)], s); }
     }
@@ -114,13 +116,15 @@ namespace Spire.EditorTools
                 var head = _heads[i];
                 float[] hv = v;
                 if (i > 0 && sample != null) { sample(Mathf.Max(0f, t - 0.07f * i), later); hv = later; }
-                fr.Turn(head, -hv[(int)C.Head] * f + Jitter(2 + i) * 0.7f);
+                // A modelled swarm can have one turned the other way: it ducks and snaps the way it looks.
+                float look = _r.Find("Facing") != null && head.Direction.x * f < -0.35f ? -1f : 1f;
+                fr.Turn(head, -hv[(int)C.Head] * f * look + Jitter(2 + i) * 0.7f);
                 if (!_r.HasArms && _r.Attack.Contains(head.Name))
                 {
                     // A body without arms strikes with its head.
                     float reach = -hv[(int)C.Main] / 60f;
-                    fr.Shift(head, new Vector3(reach * 0.11f * h * f, -reach * 0.025f * h, 0f));
-                    fr.Turn(head, -reach * 9f * f);
+                    fr.Shift(head, new Vector3(reach * 0.11f * h * f * look, -reach * 0.025f * h, 0f));
+                    fr.Turn(head, -reach * 9f * f * look);
                 }
             }
             fr.Turn(_r.Find("Jaw"), -V(C.Jaw) * f);
@@ -171,9 +175,10 @@ namespace Spire.EditorTools
                 float punch = side == "R" && !main && _r.Key == "hs_monk" && v[(int)C.Off] > 0f
                     ? Mathf.Clamp01((-v[(int)C.OffElbow] - 24f) / 12f) : 0f;
 
-                // A modelled body is seen from its right. A free right hand raised as high as a painted one would come
-                // between the camera and the face.
-                if (side == "R" && !main && !both && !together && _r.Find("Facing") != null)
+                // A modelled hero is seen from the right, an enemy from the left. A free hand on that side raised as high
+                // as a painted one would come between the camera and the face. A shield arm is left to come up fully.
+                if (side == (f > 0f ? "R" : "L") && !main && !both && !together && _r.Find("Facing") != null
+                    && _r.Find("Shield_" + side) == null)
                 {
                     // The elbow does most of the work: swung much farther, the shoulder pulls his sleeve off his side.
                     raise *= Mathf.Lerp(0.55f, 0.75f, punch);
@@ -183,6 +188,22 @@ namespace Spire.EditorTools
                 float s = together ? 1f : Sign(upper, f);
                 var held = _r.Held(side) ?? hand;
                 float sw = Sign(held, f);
+
+                // A painted enemy holds its weapon out ahead, so the end of a swing (raise below zero) brings it down in
+                // front. A modelled one lets its arm hang, and the same turn would carry it behind the hip: while the
+                // body lunges, such an arm finishes ahead instead, and its blade stops short of the floor.
+                float chop = 0f, stoop = Mathf.Max(0f, v[(int)C.Lean]);     // the lean of the lunge swings arms back
+                if (f < 0f && s > 0f && !together && (main || both) && raise < 0f && lower != null && hand != null
+                    && _r.Find("Facing") != null)
+                {
+                    Vector2 reach = hand.RestWorldPos - upper.RestWorldPos;
+                    float ahead = Mathf.Atan2(reach.x * f, -reach.y) * Mathf.Rad2Deg;       // 0 hanging, 90 held out in front
+                    chop = Mathf.Clamp01((55f - ahead) / 25f) * Mathf.Clamp01(v[(int)C.Fwd] / 0.15f)
+                           * Mathf.Clamp01(-raise / 24f);
+                    elbow = Mathf.Lerp(elbow, -raise * 0.6f, chop);
+                    raise = Mathf.Lerp(raise, -raise * 0.9f + stoop, chop);
+                }
+
                 raise = Mathf.Clamp(raise, -62f, 68f);
                 elbow = Mathf.Clamp(elbow, Mathf.Lerp(-40f, -90f, punch), 55f);
                 wrist = Mathf.Clamp(wrist, -70f, 62f);
@@ -192,7 +213,8 @@ namespace Spire.EditorTools
                     // already points up needs much less wrist than a sword that hangs low.
                     float total = (raise + elbow) * s + wrist * sw;
                     float back = rest > 45f ? 118f : 140f;          // an upright pole keeps its head up
-                    float allowed = Mathf.Clamp(total, Mathf.Min(0f, -85f - rest), Mathf.Max(0f, back - rest));
+                    float lowest = Mathf.Lerp(Mathf.Min(0f, -85f - rest), stoop - 25f - rest, chop);
+                    float allowed = Mathf.Clamp(total, lowest, Mathf.Max(0f, back - rest));
                     wrist += (allowed - total) * sw;
                 }
                 float shoulderZ = raise * f * s, elbowZ = elbow * f * s, wristZ = wrist * f * sw;
@@ -335,7 +357,15 @@ namespace Spire.EditorTools
                     float limp = Mathf.Clamp01((-v[(int)C.Tilt] - 30f) / 55f);
                     fr.Shift(j, new Vector3((_chest.RestWorldPos.x - j.RestWorldPos.x) * limp, 0f, 0f));
                 }
-                else if (Starts("Wing")) fr.Turn(j, v[(int)C.Wing] * Side(j) * (outer ? 0.55f : 0.9f));
+                else if (Starts("Wing"))
+                {
+                    float flap = v[(int)C.Wing] * (outer ? 0.55f : 0.9f);
+                    // A painted wing lies flat in the picture. A modelled flyer's sticks out toward the viewer or away, and
+                    // beats about the line the figure faces along.
+                    if (_r.Flyer && Mathf.Abs(j.Direction.z) > Mathf.Max(0.15f, Mathf.Abs(j.Direction.x)))
+                        fr.Roll(j, -flap * Mathf.Sign(j.Direction.z));
+                    else fr.Turn(j, flap * Side(j));
+                }
                 else if (Starts("Tail"))
                 {
                     int seg = n[n.Length - 1] - '0';
@@ -348,7 +378,10 @@ namespace Spire.EditorTools
                     // spiders and swarms: many small legs
                     bool first = n.EndsWith("_1", StringComparison.Ordinal);
                     float twitch = Mathf.Sin(t * 5.6f + k * 2.1f) * (1.2f + jitter(k) * 0.4f);
-                    float strike = _r.Attack.Contains(n) ? Mathf.Clamp(v[(int)C.Main], -40f, 55f) * (first ? 0.42f : 0.2f) * Side(j) : 0f;
+                    // A painted leg strikes away from whichever side of the picture it lies on. A modelled one reaches ahead,
+                    // so all its joints turn the same way and the whole leg rears and stabs.
+                    float ahead = _r.Find("Facing") != null ? f : Side(j);
+                    float strike = _r.Attack.Contains(n) ? Mathf.Clamp(v[(int)C.Main], -40f, 55f) * (first ? 0.42f : 0.2f) * ahead : 0f;
                     fr.Turn(j, twitch + strike - Mathf.Max(0f, v[(int)C.Knee]) * (first ? 0.2f : 0f) * Side(j));
                 }
 

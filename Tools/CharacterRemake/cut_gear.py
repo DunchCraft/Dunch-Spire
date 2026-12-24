@@ -1,7 +1,9 @@
-"""Cut each hero's held gear out of their painting, by outlines traced by hand, ready for image-to-3D.
+"""Cut each hero's (and enemy's) held gear out of their painting, by outlines traced by hand, ready for image-to-3D.
 
   python cut_gear.py KEY OUTDIR          KEY: hs_warrior, hs_mage, hs_rogue, hs_cleric, hs_shadow, hs_paladin, hs_dk,
-                                              hs_barbarian, hs_spellblade, hs_shaman, hs_warlock, hs_monk
+                                              hs_barbarian, hs_spellblade, hs_shaman, hs_warlock, hs_monk,
+                                              m_skel, m_goblin, m_ghoul, m_spore, bm_blood, bm_pox,
+                                              bm_crag, bm_frost, bm_ember, bm_einherjar, m_imp, bm_wraith
 
 Each piece is turned upright on a square transparent canvas. Where a painted hand, sleeve or boot covers part of a grip
 or shaft, a copy of a visible stretch fills it. The paintings are only read."""
@@ -809,16 +811,511 @@ def monk(p, out):
     healed(body, (light > 0.42) & inside, [view(0, 0, 1, [(0, 0), (1, 0), (0, 1)])]).save(os.path.join(out, 'Body.png'))
 
 
+# ------------------------------------------------------------------ common enemies
+
+def skel(p, out):
+    at = lambda points: view(153, 121, 1.0, points)
+    held = lambda points: view(1200, 1130, 3, points)             # the sword hand, enlarged
+    arm = lambda points: view(300, 940, 3, points)                # the shield hand, enlarged
+    shield = at([(262, 688), (300, 692), (345, 705), (375, 728), (388, 748), (415, 775), (440, 805), (458, 840),
+                 (478, 895), (488, 945), (494, 990), (500, 1040), (503, 1085), (500, 1130), (497, 1185), (480, 1240),
+                 (465, 1285), (440, 1325), (405, 1360), (370, 1378), (320, 1382), (285, 1378), (250, 1362),
+                 (215, 1342), (185, 1312), (168, 1296), (155, 1300), (132, 1304), (140, 1285), (148, 1262),
+                 (135, 1230), (115, 1200), (100, 1160), (90, 1120), (80, 1108), (52, 1096), (75, 1082), (86, 1070),
+                 (82, 1030), (82, 990), (86, 955), (92, 900), (95, 872), (65, 834), (105, 830), (122, 825),
+                 (128, 800), (150, 765), (175, 735), (205, 708), (232, 694)])
+    limb = [arm([(190, 690), (200, 650), (270, 620), (300, 640), (360, 670), (370, 620), (390, 540), (440, 510),
+                 (480, 540), (530, 560), (560, 590), (590, 650), (600, 720), (560, 780), (500, 830), (490, 890),
+                 (470, 930), (380, 960), (330, 970), (300, 920), (270, 890), (250, 840), (230, 810), (205, 780),
+                 (215, 730), (190, 710)]),
+            arm([(495, 505), (620, 430), (690, 450), (730, 520), (790, 540), (780, 600), (740, 680), (660, 720),
+                 (600, 760), (590, 640), (540, 560)]),
+            arm([(790, 320), (890, 200), (960, 200), (990, 240), (950, 300), (850, 380), (820, 375)]),
+            arm([(860, 450), (970, 290), (1040, 240), (1100, 300), (1000, 400), (880, 520)]),
+            arm([(910, 150), (1000, 50), (1100, 0), (1180, 0), (1190, 250), (1100, 300), (1000, 200), (915, 190)]),
+            arm([(640, 420), (820, 300), (960, 390), (800, 580), (690, 560)])]          # where the strap crosses
+    strap = arm([(530, 175), (630, 135), (670, 230), (730, 310), (800, 340), (850, 420), (885, 520), (890, 640),
+                 (850, 760), (880, 860), (800, 905), (770, 820), (760, 770), (800, 650), (790, 540), (760, 440),
+                 (690, 380), (620, 340), (580, 300), (540, 200)])
+    bone = np.array(mask(p.size, *limb)) > 120
+    across = np.array(mask(p.size, strap)) > 120
+
+    # The shield, seen from behind: the arm through it is painted out, wood carried across the gap.
+    face = cut(p, shield)
+    a = np.array(face).astype(np.float32)
+    gone = np.array(Image.fromarray(((bone & ~across) * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(25))) > 0
+    gone &= (np.array(mask(p.size, shield)) > 120) & ~across
+    continued(a, np.array(face.getchannel('A')).astype(np.float32), gone, gone)
+    save(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'), -5.0, os.path.join(out, 'Shield.png'))
+
+    blade = at([(578, 1545), (600, 1520), (640, 1475), (680, 1435), (740, 1390), (800, 1350), (845, 1322),
+                (860, 1310), (900, 1285), (960, 1245), (1020, 1210), (1080, 1175), (1120, 1150), (1150, 1200),
+                (1165, 1240), (1100, 1280), (1000, 1340), (900, 1400), (800, 1465), (720, 1505), (660, 1525),
+                (620, 1535), (590, 1547)])
+    guard = held([(90, 225), (110, 190), (175, 160), (200, 175), (240, 250), (300, 330), (350, 400), (390, 470),
+                  (430, 540), (470, 700), (500, 790), (530, 860), (510, 880), (470, 905), (410, 905), (400, 880),
+                  (400, 800), (370, 720), (330, 660), (300, 560), (270, 480), (230, 420), (190, 320), (150, 270),
+                  (100, 250)])
+    pommel = held([(850, 130), (890, 60), (950, 45), (1030, 80), (1045, 150), (1040, 230), (1000, 270),
+                   (920, 265), (910, 200), (860, 140)])
+    grip = held([(700, 240), (850, 135), (920, 230), (925, 260), (750, 370), (730, 300)])
+    neck = held([(340, 380), (420, 360), (480, 420), (470, 600), (440, 590), (380, 440)])
+    wrap = cut(p, held([(722, 232), (848, 142), (912, 240), (762, 352)]))
+    a0, b0 = held([(880, 190), (400, 460)])
+    sword = stack(*repeated(wrap, a0, b0, [55, 100]), *[cut(p, piece) for piece in (neck, grip, pommel, blade, guard)])
+    save(sword, 58.3, os.path.join(out, 'Sword.png'))
+
+    fist = held([(320, 330), (380, 230), (420, 180), (460, 130), (430, 60), (400, 0), (690, 0), (690, 130),
+                 (660, 200), (710, 280), (740, 360), (765, 400), (750, 460), (700, 520), (660, 570), (600, 600),
+                 (540, 640), (480, 640), (450, 600), (470, 520), (470, 430), (470, 330), (460, 300), (420, 360),
+                 (340, 380)])
+    # The shield is simply made clear (nothing of the body is behind it but the arm, which stays); the strap over the
+    # arm is painted out, and so is the sword, where it crosses the thigh and the cloth.
+    b = np.array(p)
+    around = np.array(Image.fromarray((bone * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9))) > 0
+    b[..., 3][(np.array(mask(p.size, shield).filter(ImageFilter.MaxFilter(15))) > 40) & ~around] = 0
+    hole = bone & across
+    hole |= np.array(mask(p.size, blade, guard, pommel, grip, neck)) > 40
+    hole &= np.array(mask(p.size, fist)) < 120
+    emptied(Image.fromarray(b, 'RGBA'), [], seed=(853, 761), grow=17, taken=Image.fromarray((hole * 255).astype(np.uint8)),
+            spare=[fist], smooth=True).save(os.path.join(out, 'Body.png'))
+
+
+def goblin(p, out):
+    at = lambda points: view(35, 419, 1.0, points)
+    blade = at([(56, 522), (75, 555), (105, 600), (140, 650), (165, 690), (170, 700), (210, 715), (245, 775),
+                (250, 800), (275, 810), (300, 840), (330, 865), (365, 910), (385, 935), (350, 975), (320, 1000),
+                (300, 980), (265, 962), (262, 935), (240, 905), (225, 900), (225, 890), (205, 865), (175, 830),
+                (170, 815), (150, 812), (135, 818), (120, 800), (95, 760), (72, 720), (68, 700), (72, 690),
+                (65, 685), (55, 640), (50, 560)])
+    guard = at([(262, 1022), (280, 1005), (295, 990), (320, 975), (350, 950), (372, 925), (385, 880), (392, 870),
+                (406, 875), (409, 888), (398, 905), (390, 930), (372, 950), (345, 975), (320, 1000), (300, 1030),
+                (295, 1043), (280, 1045), (265, 1033)])
+    pommel = at([(440, 1060), (470, 1050), (500, 1075), (515, 1090), (520, 1115), (512, 1140), (490, 1157),
+                 (465, 1152), (458, 1128), (462, 1100), (445, 1085)])
+    wrap = cut(p, at([(438, 1062), (468, 1052), (492, 1080), (462, 1095)]))
+    a0, b0 = at([(495, 1112), (335, 985)])
+    sword = stack(*repeated(wrap, a0, b0, [45, 85, 125]), cut(p, pommel), cut(p, blade), cut(p, guard))
+    save(sword, 144.7, os.path.join(out, 'Sword.png'))
+
+    shield = at([(1300, 740), (1330, 670), (1370, 628), (1400, 600), (1430, 592), (1465, 595), (1500, 605),
+                 (1520, 622), (1560, 665), (1580, 700), (1605, 740), (1625, 800), (1640, 860), (1642, 930),
+                 (1638, 980), (1642, 990), (1636, 1035), (1600, 1090), (1582, 1112), (1560, 1140), (1535, 1165),
+                 (1500, 1168), (1470, 1160), (1430, 1143), (1382, 1108), (1355, 1081), (1330, 1036), (1307, 969),
+                 (1290, 880), (1292, 800), (1296, 760), (1290, 745)])
+    save(cut(p, shield), 0, os.path.join(out, 'Shield.png'))
+
+    held = lambda points: view(300, 1280, 3, points)             # the sword hand, enlarged
+    fist = held([(390, 215), (460, 195), (580, 195), (650, 240), (700, 300), (720, 380), (700, 440), (710, 480),
+                 (660, 530), (620, 560), (600, 600), (560, 640), (520, 700), (470, 745), (420, 720), (340, 690),
+                 (300, 640), (240, 600), (200, 560), (160, 530), (160, 470), (200, 420), (260, 420), (320, 420),
+                 (330, 360), (340, 300)])
+    neck = held([(200, 380), (260, 260), (330, 190), (425, 185), (425, 225), (340, 300), (325, 420), (240, 445)])
+    under = held([(540, 640), (660, 560), (720, 660), (640, 700)])      # the grip below the fist
+    fingers = view(1240, 1300, 4, [(250, 700), (300, 480), (400, 350), (470, 540), (520, 640), (620, 800),
+                                   (720, 900), (760, 1000), (600, 1010), (500, 970), (400, 930), (330, 900),
+                                   (260, 760)])
+    # The left forearm runs on behind the shield to the hand: it is painted back in, or the hand would float off.
+    outline = at([(1212, 668), (1228, 760), (1248, 870), (1262, 960), (1268, 1015), (1342, 1005), (1346, 900),
+                  (1344, 780), (1330, 690), (1296, 640)])
+    skin = np.array(p.crop((1268, 1056, 1308, 1096)).convert('RGB')).reshape(-1, 3)
+    skin = np.median(skin, axis=0)
+    inner = mask(p.size, outline).filter(ImageFilter.MinFilter(17))
+    yy, xx = np.mgrid[0:p.height, 0:p.width]
+    left = np.interp(yy, [1087, 1179, 1289, 1434], [1247, 1263, 1283, 1303])         # its two sides, row by row
+    right = np.interp(yy, [1087, 1199, 1319, 1424], [1365, 1379, 1381, 1377])
+    across = np.clip((xx - left) / np.maximum(right - left, 1), 0, 1)
+    shade = (0.62 + 0.55 * np.sin(np.pi * across * 0.85))[..., None]
+    paint = np.zeros((p.height, p.width, 4), np.uint8)
+    paint[..., :3] = (28, 24, 14)
+    paint[..., 3] = np.array(mask(p.size, outline))
+    lit = np.array(inner) > 120
+    paint[lit, :3] = np.clip(skin * shade[lit], 0, 255)
+    b = np.array(p)
+    b[..., 3][(np.array(mask(p.size, shield).filter(ImageFilter.MaxFilter(15))) > 40)
+              & ~(np.array(mask(p.size, fingers)) > 120)] = 0
+    limb = Image.fromarray(paint, 'RGBA')
+    limb.alpha_composite(Image.fromarray(b, 'RGBA'))
+    emptied(limb, [blade, guard, pommel, neck, under], seed=(900, 1200), grow=11, spare=[fist, fingers],
+            smooth=True).save(os.path.join(out, 'Body.png'))
+
+
+def ghoul(p, out):
+    solid(p).save(os.path.join(out, 'Body.png'))
+
+
+def spore(p, out):
+    # The drifting spores and the glow are see-through or float free of the figure: both are dropped.
+    emptied(solid(p), [], seed=(850, 1100), grow=3).save(os.path.join(out, 'Body.png'))
+
+
+# ------------------------------------------------------------------ Boss minions
+
+def wiped(picture, polygons, spare=(), within=None):
+    """Make the traced areas simply clear (only inside `within`, when given), leaving `spare` outlines alone."""
+    gone = np.array(mask(picture.size, *polygons)) > 120
+    if within is not None:
+        gone &= np.array(mask(picture.size, within)) > 40
+    if spare:
+        gone &= np.array(mask(picture.size, *spare)) < 120
+    a = np.array(picture)
+    a[..., 3][gone] = 0
+    return Image.fromarray(a, 'RGBA')
+
+
+def softened(picture, where, times=1500):
+    """Let the colour round a wide patch spread evenly into it: better than streaks for paint that will hardly be seen."""
+    a = np.array(picture).astype(np.float32)
+    solid_ = (a[..., 3] > 110).astype(np.float32)
+    ys, xs = np.nonzero(where & (solid_ > 0))
+    y0, y1, x0, x1 = ys.min() - 2, ys.max() + 3, xs.min() - 2, xs.max() + 3
+    colour, inside, weight = a[y0:y1, x0:x1, :3], where[y0:y1, x0:x1], solid_[y0:y1, x0:x1]
+    inside = inside & (weight > 0)
+    for _ in range(times):
+        total, share = 0, 0
+        for axis, by in ((0, 1), (0, -1), (1, 1), (1, -1)):
+            total = total + np.roll(colour * weight[..., None], by, axis)
+            share = share + np.roll(weight, by, axis)
+        colour[inside] = (total / np.maximum(share, 1)[..., None])[inside]
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA')
+
+
+def alone(p, out, seed):
+    """A body that holds nothing: the mists and glows go, and so does anything left floating."""
+    emptied(solid(p), [], seed=seed, grow=3).save(os.path.join(out, 'Body.png'))
+
+
+def blood(p, out):
+    # The solid cores of the blood wisps would be built as red rods standing off the hands.
+    stub = view(320, 850, 2, [(276, 603), (328, 603), (328, 634), (276, 634)])
+    curl = view(130, 760, 1.6, [(150, 448), (212, 448), (212, 600), (162, 652), (146, 690), (98, 690), (94, 618),
+                                (150, 588), (174, 540), (148, 500)])
+    clot = view(1500, 780, 1.6, [(118, 398), (164, 398), (164, 562), (100, 562), (80, 542), (64, 526), (96, 478)])
+    alone(wiped(p, [stub, curl, clot]), out, (900, 800))
+
+
+def pox(p, out):
+    alone(p, out, (900, 1000))
+
+
+def crag(p, out):
+    alone(p, out, (900, 900))
+
+
+def frost(p, out):
+    at = lambda points: view(100, 500, 1.5, points)
+    blade = at([(52, 47), (100, 88), (208, 190), (250, 248), (300, 345), (312, 378), (308, 410), (332, 420), (370, 485),
+                (366, 518), (400, 535), (420, 570), (500, 700), (548, 765), (545, 800), (558, 830), (590, 870),
+                (598, 885), (520, 945), (500, 950), (470, 905), (435, 880), (405, 865), (402, 830), (390, 790),
+                (370, 745), (335, 715), (330, 790), (320, 790), (316, 720), (305, 660), (298, 610), (280, 580),
+                (262, 548), (228, 495), (222, 470), (190, 440), (180, 420), (165, 410), (157, 500), (147, 492),
+                (140, 390), (128, 355), (125, 310), (95, 262), (88, 210), (70, 140)])
+    guard = at([(372, 1050), (375, 1000), (385, 993), (420, 998), (470, 975), (505, 935), (520, 885), (545, 878),
+                (590, 888), (620, 862), (655, 820), (658, 798), (708, 812), (710, 862), (690, 868), (672, 855),
+                (650, 875), (625, 910), (600, 935), (570, 975), (540, 990), (500, 995), (468, 1010), (466, 1095),
+                (455, 1095), (445, 1045), (432, 1100), (420, 1192), (408, 1100), (395, 1062)])
+    above = at([(512, 990), (592, 950), (622, 1000), (550, 1045)])         # the grip between the guard and the fist
+    below = at([(626, 1140), (674, 1118), (737, 1215), (712, 1235), (688, 1240), (662, 1200)])
+    pommel = at([(690, 1232), (735, 1212), (782, 1240), (776, 1292), (764, 1302), (774, 1348), (752, 1345),
+                 (736, 1300), (700, 1295), (680, 1282)])
+    a, b = at([(545, 945), (710, 1215)])
+    wrap = cut(p, at(band((648, 1152), (698, 1233), 30)), 'no_glow')
+    sword = stack(*repeated(wrap, a, b, [-45, -90, -135]),
+                  *[cut(p, piece, 'no_glow') for piece in (below, pommel, blade, guard)])
+    save(sword, 150.7, os.path.join(out, 'Sword.png'))
+
+    fist = at([(505, 1010), (545, 1000), (578, 985), (600, 945), (645, 938), (685, 958), (722, 975), (732, 1080),
+               (700, 1096), (668, 1100), (652, 1150), (620, 1162), (590, 1140), (558, 1132), (520, 1100),
+               (498, 1040)])
+    scraps = [(385, 1080), (450, 1080), (500, 1100), (496, 1128), (455, 1140), (420, 1178), (385, 1170)]
+    foot = at([(626, 1140), (700, 1095), (745, 1215), (712, 1250), (650, 1215)])
+    taken = [np.array(mask(p.size, one).filter(ImageFilter.MaxFilter(11))) for one in (blade, guard, pommel, below, above)]
+    bare = np.array(solid(p))
+    bare[..., 3][(np.maximum.reduce(taken) > 40) & (np.array(mask(p.size, fist)) < 120)] = 0
+    bare = wiped(Image.fromarray(bare, 'RGBA'), [scraps, foot], spare=[fist])
+    emptied(bare, [], seed=(850, 900), grow=3).save(os.path.join(out, 'Body.png'))
+
+
+def ember(p, out):
+    at = lambda points: view(40, 950, 1.3, points)
+    head = at([(46, 292), (110, 253), (165, 208), (195, 204), (198, 168), (233, 122), (262, 108), (283, 76),
+               (376, 42), (358, 105), (355, 150), (364, 170), (402, 208), (424, 236), (444, 238), (450, 258),
+               (472, 278), (502, 290), (524, 308), (572, 343), (594, 353), (604, 376), (662, 405), (678, 430),
+               (674, 462), (662, 512), (632, 520), (605, 535), (580, 575), (566, 668), (538, 664), (480, 632),
+               (428, 602), (414, 570), (388, 542), (360, 550), (334, 548), (320, 580), (314, 612), (302, 602),
+               (296, 542), (274, 508), (254, 498), (253, 472), (232, 458), (208, 463), (198, 473), (148, 422),
+               (98, 362)])
+    pommel = at([(1232, 742), (1282, 748), (1335, 772), (1346, 800), (1334, 848), (1290, 854), (1236, 818)])
+    between = at(band((848, 574), (1000, 652), 46))
+    a, b = at([(660, 478), (1300, 805)])
+    stretch = cut(p, at(band((862, 581), (985, 644), 37)), 'no_glow')
+    axe = stack(*repeated(stretch, a, b, [-190, -100, 95, 190, 270]), stretch,
+                *[cut(p, piece, 'no_glow') for piece in (pommel, head)])
+    save(axe, 117.1, os.path.join(out, 'Axe.png'))
+
+    fists = [at([(636, 525), (658, 478), (680, 418), (720, 398), (792, 398), (852, 428), (882, 470), (874, 532),
+                 (854, 562), (852, 622), (804, 662), (740, 670), (688, 652), (658, 622), (628, 602), (622, 550)]),
+             at([(998, 640), (1028, 608), (1088, 598), (1128, 558), (1162, 566), (1182, 618), (1252, 658),
+                 (1262, 722), (1232, 732), (1204, 802), (1150, 834), (1090, 824), (1048, 794), (998, 772),
+                 (972, 722), (982, 668)])]
+    body = emptied(solid(p), [head, between, pommel], seed=(900, 900), grow=11, spare=fists, smooth=True)
+    through = lambda points: view(420, 1200, 2, points)       # where the haft crossed open ground
+    gaps = [through([(60, 140), (292, 140), (252, 200), (216, 300), (200, 400), (212, 460), (60, 460)]),
+            through([(586, 300), (668, 370), (650, 478), (590, 505), (548, 478), (578, 340)])]
+    wiped(body, gaps, spare=fists).save(os.path.join(out, 'Body.png'))
+
+
+def einherjar(p, out):
+    at = lambda points: view(40, 820, 1.2, points)
+    head = at([(36, 910), (90, 858), (140, 808), (185, 770), (240, 738), (275, 708), (297, 674), (318, 688),
+               (345, 686), (364, 668), (368, 652), (336, 642), (358, 622), (396, 619), (402, 640), (420, 648),
+               (444, 640), (456, 628), (472, 630), (500, 598), (522, 584), (542, 588), (556, 620), (550, 634),
+               (532, 638), (502, 652), (480, 674), (462, 682), (452, 682), (442, 700), (447, 716), (464, 724),
+               (448, 750), (432, 768), (408, 772), (414, 744), (398, 732), (380, 737), (364, 752), (362, 792),
+               (320, 804), (260, 822), (200, 853), (130, 888), (80, 903), (36, 912)])
+    butt = at([(1438, 76), (1464, 56), (1490, 58), (1534, 28), (1508, 62), (1498, 86), (1472, 94), (1448, 96)])
+    socket = at(band((535, 612), (668, 534), 15))
+    a, b = at([(545, 606), (1455, 75)])
+    plain = cut(p, at(band((558, 598), (644, 548), 14)), 'no_glow')
+    spear = stack(*repeated(plain, a, b, [65 * i for i in range(13, 0, -1)]), plain, cut(p, socket, 'no_glow'),
+                  cut(p, butt, 'faded'), cut(p, head, 'no_glow'))
+    save(spear, 59.6, os.path.join(out, 'Spear.png'))
+
+    side = lambda points: view(900, 880, 2, points)
+    shield = side([(300, 430), (320, 370), (345, 320), (375, 272), (410, 232), (450, 198), (500, 168), (560, 155),
+                   (610, 157), (662, 172), (712, 202), (758, 248), (794, 298), (818, 358), (834, 420), (843, 500),
+                   (846, 560), (841, 622), (828, 692), (802, 762), (772, 822), (737, 872), (696, 918), (651, 949),
+                   (600, 966), (550, 974), (508, 966), (468, 949), (428, 918), (388, 878), (347, 822), (317, 752),
+                   (297, 682), (286, 600), (284, 520), (289, 470)])
+    save(cut(p, shield), 0, os.path.join(out, 'Shield.png'))
+
+    # The shield arm is wholly behind the shield: the spear arm, mirrored, stands in for it (its elbow at 1150, 1040).
+    arm = lambda points: view(560, 920, 3.5, points)
+    limb = cut(p, arm([(450, 290), (470, 278), (500, 290), (520, 268), (560, 228), (585, 175), (702, 188), (762, 300),
+                       (772, 520), (760, 548), (722, 600), (662, 662), (652, 702), (600, 722), (542, 762),
+                       (482, 842), (470, 872), (432, 902), (402, 942), (382, 982), (302, 1050), (332, 1076),
+                       (362, 1090), (382, 1140), (362, 1200), (332, 1232), (292, 1252), (252, 1282), (202, 1292),
+                       (172, 1322), (132, 1312), (100, 1272), (110, 1240), (130, 1200), (90, 1162), (48, 1140),
+                       (40, 1080), (60, 1048), (100, 1008), (130, 938), (160, 906), (138, 890), (134, 868),
+                       (170, 838), (230, 768), (280, 678), (320, 588), (360, 498), (390, 418), (430, 328)]))
+    limb = shifted(limb.transpose(Image.FLIP_LEFT_RIGHT), 1150 - (p.width - 731), 1040 - 1091)
+
+    held = at(band((720, 494), (905, 386), 14))                # the shaft seen between the hand and the skirt
+    far = at(band((1168, 252), (1215, 222), 13))               # ... and above the shield
+    end = at(band((1385, 118), (1540, 26), 24))                # ... and its faded point
+    fist = arm([(40, 1080), (100, 1008), (160, 906), (300, 900), (400, 940), (380, 1000), (300, 1052), (380, 1100),
+                (370, 1200), (290, 1252), (170, 1320), (100, 1270), (130, 1200), (50, 1140)])
+    hidden = lambda points: view(940, 820, 2, points)
+    behind = hidden([(0, 180), (480, 180), (505, 280), (625, 330), (725, 420), (805, 560), (770, 622), (640, 590),
+                     (520, 540), (420, 500), (340, 500), (300, 540), (292, 620), (298, 720), (316, 840), (346, 940),
+                     (396, 1040), (420, 1120), (0, 1120)])         # the hips, the skirt and the cape
+    body = emptied(solid(p), [head, socket, held, far, end, butt, shield], seed=(850, 900), grow=11, spare=[fist],
+                   force=[behind])
+    under = np.array(mask(p.size, shield).filter(ImageFilter.MaxFilter(15))) > 40
+    under &= np.array(mask(p.size, behind)) < 120
+    a = np.array(body)
+    a[..., 3][under] = 0
+    covered = np.array(mask(p.size, shield).filter(ImageFilter.MaxFilter(15))) > 40
+    body = softened(Image.fromarray(a, 'RGBA'), covered)
+    pauldron = cut(p, view(940, 820, 2, [(60, 0), (420, 0), (445, 60), (452, 100), (432, 112), (482, 190),
+                                         (470, 202), (402, 192), (390, 236), (352, 216), (322, 242), (300, 212),
+                                         (262, 292), (240, 272), (228, 200), (198, 160), (188, 100), (100, 50)]),
+                   'no_glow')
+    body.alpha_composite(limb)
+    body.alpha_composite(pauldron)
+    body.save(os.path.join(out, 'Body.png'))
+
+
+def imp(p, out):
+    at = lambda points: view(130, 750, 1.5, points)
+    # The fire it holds would be built as a solid lump. Its licks in open air are cleared, as are the second flame's
+    # inside the near hand's curled fingers.
+    air = [at([(40, 40), (480, 40), (480, 560), (452, 605), (440, 645), (425, 590), (412, 530), (385, 480), (350, 452),
+               (320, 455), (322, 500), (332, 548), (345, 600), (300, 620), (230, 630), (185, 612), (172, 580),
+               (218, 540), (150, 545), (102, 570), (90, 600), (40, 600)]),
+           at([(440, 370), (660, 370), (660, 560), (610, 578), (575, 602), (545, 625), (505, 642), (472, 622),
+               (455, 655), (442, 640)]),
+           at([(592, 822), (660, 790), (722, 762), (748, 812), (702, 862), (640, 866), (595, 852)]),
+           at([(415, 858), (470, 870), (522, 905), (582, 932), (642, 938), (600, 978), (562, 958), (540, 978),
+               (498, 952), (462, 932), (440, 900), (415, 890)])]
+    near = at([(440, 765), (475, 790), (520, 830), (580, 865), (640, 865), (700, 860), (745, 830), (750, 790),
+               (735, 740), (700, 720), (660, 700), (610, 690), (625, 675), (690, 672), (760, 690), (830, 760),
+               (870, 830), (930, 870), (940, 1000), (860, 1010), (760, 1030), (640, 1095), (560, 1085), (470, 1020),
+               (420, 950), (400, 895), (420, 900), (470, 970), (540, 990), (600, 985), (655, 955), (640, 935),
+               (580, 930), (520, 900), (470, 860), (440, 800)])
+    flame = at([(120, 600), (230, 600), (322, 590), (312, 450), (380, 470), (432, 590), (460, 620), (560, 600),
+                (700, 640), (720, 780), (700, 860), (620, 960), (500, 960), (420, 900), (380, 870), (300, 900),
+                (200, 860), (130, 790), (110, 690)])
+    a = np.array(wiped(solid(p), air)).astype(np.float32)
+    r, g, b, alpha = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    lit = (np.array(mask(p.size, flame)) > 120) & (np.array(mask(p.size, near)) < 120) & (alpha > 0)
+    core = lit & (((g > 120) & (r > 180)) | ((g > 170) & (b < 160)))
+    core = np.array(Image.fromarray((core * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(5))) > 0
+    core &= lit
+    warm = lit & ~core                  # the far hand, lit orange by the fire: brought down to the colour of its skin
+    luma = 0.3 * r + 0.59 * g + 0.11 * b
+    skin = np.array([128.0, 68.0, 66.0])
+    for k in range(3):
+        a[..., k][warm] = np.clip(skin[k] * np.clip(luma[warm] / 105.0, 0.12, 1.25), 0, 255)
+        a[..., k][core] = skin[k]
+    body = softened(Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'), core, times=120)
+    emptied(body, [], seed=(1000, 1100), grow=3).save(os.path.join(out, 'Body.png'))
+
+
+def wraith(p, out):
+    at = lambda points: view(60, 420, 1.2, points)
+    blade = at([(118, 815), (95, 770), (70, 700), (50, 660), (47, 564), (56, 555), (92, 496), (126, 438), (160, 416),
+                (220, 392), (300, 380), (376, 369), (386, 408), (430, 453), (477, 469), (470, 495), (457, 517),
+                (474, 556), (486, 590), (499, 619), (474, 645), (458, 700), (468, 732), (496, 748), (520, 782),
+                (500, 800), (470, 815), (440, 810), (422, 790), (430, 775), (400, 745), (348, 742), (368, 715),
+                (392, 660), (400, 628), (392, 588), (380, 540), (356, 516), (320, 494), (304, 480), (264, 472),
+                (224, 480), (188, 500), (160, 524), (144, 538), (140, 556), (126, 580), (106, 630), (98, 700),
+                (104, 760)])
+    lower = at([(555, 880), (600, 900), (645, 935), (665, 945), (690, 955), (690, 1000), (670, 1015), (640, 1012),
+                (610, 990), (585, 975), (560, 935), (535, 900)])      # the grip below the fist, and the pommel ring
+    a, b = at([(478, 775), (620, 955)])
+    stretch = cut(p, at(band((470, 768), (505, 815), 27)), 'no_glow')
+    sickle = stack(*repeated(stretch, a, b, [38, 76, 100]), stretch,
+                   *[cut(p, piece, 'no_glow') for piece in (lower, blade)])
+    s = np.array(sickle).astype(np.float32)        # the ghost fire that licks across the blade goes back to metal:
+    teal = (s[..., 1] - s[..., 0] > 4) & (s[..., 3] > 0)                  # same light and shade, without the colour
+    luma = 0.3 * s[..., 0] + 0.59 * s[..., 1] + 0.11 * s[..., 2]
+    luma = np.where(luma > 100, 100 + (luma - 100) * 0.2, luma)
+    for k, tint in enumerate((1.06, 0.99, 0.93)):
+        s[..., k][teal] = luma[teal] * tint
+    save(Image.fromarray(np.clip(s, 0, 255).astype(np.uint8), 'RGBA'), 142, os.path.join(out, 'Sickle.png'))
+
+    fist = at([(495, 800), (520, 775), (560, 765), (590, 775), (620, 765), (650, 760), (680, 800), (630, 830),
+               (620, 860), (590, 870), (560, 900), (580, 935), (545, 945), (520, 930), (495, 915), (470, 905),
+               (455, 870), (440, 865), (430, 840), (450, 820), (480, 830)])
+    taken = [at([(0, 0), (640, 0), (640, 200), (700, 260), (720, 380), (660, 420), (640, 600), (600, 700), (580, 770),
+                 (540, 762), (520, 775), (500, 800), (470, 815), (440, 810), (420, 790), (400, 760), (340, 750),
+                 (0, 850)]),                                                                  # the blade and its fire
+             at([(520, 925), (600, 895), (650, 935), (695, 950), (695, 1000), (640, 1015), (590, 990), (555, 950)]),
+             at([(590, 960), (690, 940), (692, 1000), (680, 1040), (700, 1100), (722, 1138), (772, 1163), (802, 1170),
+                 (802, 1215), (740, 1218), (690, 1172), (660, 1112), (640, 1042), (615, 1010)]),       # its chain
+             at([(690, 100), (800, 100), (820, 200), (815, 300), (800, 360), (760, 370), (700, 340)])]
+    air = view(900, 250, 1.1, [(240, 90), (430, 90), (430, 400), (380, 425), (340, 400), (300, 350), (270, 340),
+                               (250, 300)])                                          # the flame off the left shoulder
+    bare = wiped(solid(p), taken + [air], spare=[fist])
+    emptied(bare, [], seed=(900, 1200), grow=3).save(os.path.join(out, 'Body.png'))
+
+
+def whelp(p, out):
+    at = lambda points: view(100, 800, 1.5, points)
+    # The breath drifting from its mouth would be built as a solid lump. The fire inside the jaws and along the cheek
+    # stays: it lies on the body and comes out as colour.
+    air = at([(60, 420), (235, 420), (240, 640), (262, 718), (300, 738), (345, 742), (384, 752), (386, 772), (360, 788),
+              (335, 796), (330, 860), (60, 860)])
+    emptied(wiped(p, [air]), [], seed=(794, 1308), grow=3).save(os.path.join(out, 'Body.png'))
+
+
+def shardling(p, out):
+    # Its mists and the chips floating round it would be built as blobs or lost: only what joins the eye is sent. The
+    # chips are made again in the rig.
+    emptied(solid(p), [], seed=(795, 930), grow=3).save(os.path.join(out, 'Body.png'))
+
+
 HEROES = {'hs_warrior': ('Warrior', warrior), 'hs_mage': ('Wizard', mage), 'hs_rogue': ('Rogue', rogue),
           'hs_cleric': ('Priest', cleric), 'hs_shadow': ('Shadow Priest', shadow),
           'hs_paladin': ('Paladin', paladin), 'hs_dk': ('Death Knight', death_knight),
           'hs_barbarian': ('Barbarian', barbarian), 'hs_spellblade': ('Spellblade', spellblade),
           'hs_shaman': ('Shaman', shaman), 'hs_warlock': ('Warlock', warlock), 'hs_monk': ('Monk', monk)}
+def spider(p, out):
+    at = lambda points: view(320, 850, 1.6, points)
+    # The venom strung from its fangs and claws would be built as solid rods.
+    venom = [at([(208, 385), (234, 392), (270, 424), (300, 428), (340, 394), (354, 410), (346, 432), (306, 450),
+                 (296, 492), (272, 492), (262, 455), (212, 405)]),
+             at([(183, 562), (232, 556), (226, 600), (224, 735), (188, 735), (192, 600)]),
+             at([(420, 618), (506, 612), (558, 600), (576, 620), (546, 662), (534, 702), (546, 1016), (496, 1016),
+                 (506, 700), (495, 650), (462, 640), (458, 678), (424, 672)]),
+             at([(494, 424), (514, 418), (528, 500), (514, 512), (498, 470)]),
+             at([(587, 590), (606, 590), (604, 662), (589, 662)])]
+    emptied(solid(p), venom, seed=(1352, 1459), grow=3).save(os.path.join(out, 'Body.png'))
+
+
+def hound(p, out):
+    at = lambda points: view(150, 820, 1.6, points)
+    # The flame trailing from one eye into open air, the drool and the whiskers would come out as solid strips. Where
+    # flame and drool lie on the body they stay, as colour.
+    air = [at([(0, 60), (134, 60), (136, 200), (126, 262), (100, 292), (90, 276), (80, 300), (62, 334), (0, 334)]),
+           at([(130, 640), (210, 690), (205, 760), (150, 760)]),
+           at([(344, 866), (384, 866), (390, 962), (342, 962)]),
+           at([(0, 420), (24, 440), (20, 600), (0, 600)])]
+    emptied(solid(p), air, seed=(826, 989), grow=3).save(os.path.join(out, 'Body.png'))
+
+
+def rat(p, out):
+    at = lambda points: view(0, 700, 0.8, points)
+    # One rat of the swarm, the front one, which nothing crosses. The other two are the same model in the game.
+    body = at([(180, 645), (196, 622), (230, 610), (256, 590), (262, 565), (300, 545), (316, 498), (334, 476),
+               (352, 462), (390, 452), (398, 480), (404, 500), (455, 500), (492, 478), (522, 468), (558, 470),
+               (580, 486), (592, 480), (602, 468), (640, 448), (662, 432), (692, 412), (722, 402), (762, 398),
+               (802, 402), (832, 410), (862, 418), (902, 438), (942, 468), (972, 488), (1002, 503), (1022, 523),
+               (1042, 558), (1062, 600), (1078, 612), (1102, 620), (1150, 624), (1184, 618), (1212, 604), (1236, 582),
+               (1244, 556), (1240, 528), (1222, 500), (1194, 470), (1170, 440), (1158, 400), (1166, 362), (1192, 342),
+               (1224, 328), (1250, 328), (1248, 342), (1218, 354), (1198, 372), (1194, 396), (1202, 420), (1230, 453),
+               (1270, 494), (1290, 540), (1292, 582), (1276, 624), (1238, 654), (1200, 672), (1150, 680), (1102, 676),
+               (1084, 672), (1090, 702), (1096, 740), (1122, 762), (1146, 780), (1156, 820), (1176, 870), (1196, 918),
+               (1212, 945), (1220, 980), (1196, 986), (1180, 965), (1164, 996), (1140, 996), (1132, 970), (1116, 1000),
+               (1096, 996), (1096, 962), (1072, 982), (1060, 968), (1076, 936), (1096, 920), (1100, 890), (1090, 852),
+               (1058, 836), (1000, 836), (962, 816), (952, 832), (944, 858), (968, 880), (966, 898), (952, 916),
+               (902, 916), (876, 896), (860, 862), (838, 836), (800, 848), (772, 862), (784, 904), (748, 928),
+               (702, 944), (652, 964), (614, 988), (604, 1012), (584, 1032), (580, 1088), (556, 1096), (542, 1070),
+               (522, 1084), (502, 1106), (486, 1080), (460, 1086), (436, 1078), (420, 1052), (416, 1036), (456, 1006),
+               (498, 980), (536, 956), (586, 926), (618, 898), (636, 876), (592, 880), (562, 866), (522, 876),
+               (492, 900), (468, 894), (440, 924), (422, 948), (394, 972), (380, 1004), (356, 996), (340, 990),
+               (302, 994), (272, 1016), (252, 994), (234, 1006), (228, 972), (258, 950), (298, 940), (338, 924),
+               (372, 905), (398, 877), (418, 852), (428, 820), (416, 804), (392, 818), (378, 862), (384, 884),
+               (358, 886), (338, 874), (298, 880), (282, 864), (258, 838), (258, 818), (278, 810), (288, 796),
+               (298, 782), (282, 764), (268, 748), (262, 778), (238, 782), (220, 762), (210, 736), (190, 722),
+               (176, 696)])
+    drool = [at([(256, 738), (286, 742), (282, 808), (254, 806)]), at([(352, 846), (386, 854), (390, 890), (362, 888)])]
+    piece = emptied(cut(solid(p), body), drool, seed=(875, 1575), grow=3)
+    save(piece, 0, os.path.join(out, 'Body.png'))
+
+
+def bat(p, out):
+    at = lambda points: view(0, 500, 0.75, points)
+    # One bat of the swarm, the front one, which nothing crosses. The other two are the same model in the game.
+    body = at([(98, 248), (112, 268), (134, 298), (192, 346), (268, 362), (304, 402), (348, 436), (450, 504),
+               (454, 548), (484, 578), (516, 602), (528, 594), (540, 590), (548, 620), (592, 612), (622, 556),
+               (636, 470), (642, 390), (634, 350), (650, 334), (662, 362), (698, 296), (788, 190), (900, 100),
+               (1018, 58), (1022, 72), (978, 90), (940, 190), (944, 232), (980, 274), (928, 280), (872, 346),
+               (880, 395), (878, 470), (892, 550), (872, 546), (842, 545), (778, 602), (778, 642), (750, 664),
+               (752, 720), (766, 788), (794, 808), (830, 824), (826, 866), (802, 866), (794, 876), (776, 852),
+               (756, 834), (746, 832), (740, 872), (750, 924), (716, 900), (690, 890), (668, 886), (656, 898),
+               (678, 914), (668, 938), (638, 936), (622, 908), (616, 888), (588, 876), (576, 850), (520, 846),
+               (462, 854), (438, 852), (416, 832), (424, 814), (400, 790), (382, 746), (372, 710), (360, 660),
+               (362, 618), (374, 616), (388, 640), (400, 612), (388, 602), (326, 548), (278, 524), (248, 520),
+               (218, 540), (210, 522), (244, 492), (186, 432), (140, 406), (108, 330)])
+    piece = emptied(cut(solid(p), body), [], seed=(800, 1500), grow=3)
+    save(piece, 0, os.path.join(out, 'Body.png'))
+
+
+def ooze(p, out):
+    at = lambda points: view(0, 900, 1.0, points)
+    # The splashes it flings would be built as blobs hanging in the air.
+    flung = [at([(60, 90), (422, 60), (408, 102), (342, 136), (330, 168), (302, 182), (296, 232), (252, 248),
+                 (242, 302), (60, 302)])]
+    emptied(solid(p), flung, seed=(1034, 1544), grow=3).save(os.path.join(out, 'Body.png'))
+
+
+MOBS = {'m_skel': ('Skeleton Warrior', skel), 'm_goblin': ('Goblin Raider', goblin),
+        'm_ghoul': ('Crypt Ghoul', ghoul), 'm_spore': ('Sporeling', spore), 'm_imp': ('Fel Imp', imp),
+        'm_spider': ('Crypt Spider', spider), 'm_hound': ('Shadow Hound', hound),
+        'm_rats': ('Plague Rat Swarm', rat), 'm_bats': ('Cave Bat Swarm', bat), 'm_ooze': ('Toxic Ooze', ooze)}
+MINIONS = {'bm_blood': ('Blood Thrall', blood), 'bm_pox': ('Plague Poxling', pox), 'bm_crag': ('Magma Cragling', crag),
+           'bm_frost': ('Frost Thrall', frost), 'bm_ember': ('Ember Thrall', ember),
+           'bm_einherjar': ('Fallen Einherjar', einherjar), 'bm_wraith': ('Lantern Wraith', wraith),
+           'bm_whelp': ('Obsidian Whelp', whelp), 'bm_shard': ('Void Shardling', shardling)}
 
 if __name__ == '__main__':
-    name, pieces = HEROES[sys.argv[1]]
+    key = sys.argv[1]
+    folder = ART if key in HEROES else os.path.join(os.path.dirname(ART), 'Normal Mobs' if key in MOBS else 'Boss Minions')
+    name, pieces = {**HEROES, **MOBS, **MINIONS}[key]
     os.makedirs(sys.argv[2], exist_ok=True)
-    painting = os.path.join(ART, name + '.png')
+    painting = os.path.join(folder, name + '.png')
     if not os.path.exists(painting):
-        painting = os.path.join(ART, name + '.webp')
+        painting = os.path.join(folder, name + '.webp')
     pieces(Image.open(painting).convert('RGBA'), sys.argv[2])

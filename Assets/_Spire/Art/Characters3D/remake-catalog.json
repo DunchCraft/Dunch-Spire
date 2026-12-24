@@ -225,6 +225,337 @@
           "mask": "hs_monk/hs_monk_MaskMap.png"
         }
       ]
+    },
+    {
+      "key": "m_skel",
+      "live": true,
+      "yaw": -45,
+      "model": "m_skel/m_skel.fbx",
+      "parts": [
+        {
+          "albedo": "m_skel/m_skel_Albedo.png",
+          "normal": "m_skel/m_skel_Normal.png",
+          "mask": "m_skel/m_skel_MaskMap.png"
+        },
+        {
+          "albedo": "m_skel/m_skel_Weapon_Albedo.png",
+          "normal": "m_skel/m_skel_Weapon_Normal.png",
+          "mask": "m_skel/m_skel_Weapon_MaskMap.png"
+        },
+        {
+          "albedo": "m_skel/m_skel_Shield_Albedo.png",
+          "normal": "m_skel/m_skel_Shield_Normal.png",
+          "mask": "m_skel/m_skel_Shield_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_goblin",
+      "live": true,
+      "yaw": -45,
+      "model": "m_goblin/m_goblin.fbx",
+      "parts": [
+        {
+          "albedo": "m_goblin/m_goblin_Albedo.png",
+          "normal": "m_goblin/m_goblin_Normal.png",
+          "mask": "m_goblin/m_goblin_MaskMap.png"
+        },
+        {
+          "albedo": "m_goblin/m_goblin_Weapon_Albedo.png",
+          "normal": "m_goblin/m_goblin_Weapon_Normal.png",
+          "mask": "m_goblin/m_goblin_Weapon_MaskMap.png"
+        },
+        {
+          "albedo": "m_goblin/m_goblin_Shield_Albedo.png",
+          "normal": "m_goblin/m_goblin_Shield_Normal.png",
+          "mask": "m_goblin/m_goblin_Shield_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_ghoul",
+      "live": true,
+      "yaw": -45,
+      "model": "m_ghoul/m_ghoul.fbx",
+      "parts": [
+        {
+          "albedo": "m_ghoul/m_ghoul_Albedo.png",
+          "normal": "m_ghoul/m_ghoul_Normal.png",
+          "mask": "m_ghoul/m_ghoul_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_spore",
+      "live": true,
+      "yaw": -45,
+      "model": "m_spore/m_spore.fbx",
+      "parts": [
+        {
+          "albedo": "m_spore/m_spore_Albedo.png",
+          "normal": "m_spore/m_spore_Normal.png",
+          "mask": "m_spore/m_spore_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_blood",
+      "live": true,
+      "yaw": -45,
+      "model": "bm_blood/bm_blood.fbx",
+      "parts": [
+        {
+          "albedo": "bm_blood/bm_blood_Albedo.png",
+          "normal": "bm_blood/bm_blood_Normal.png",
+          "mask": "bm_blood/bm_blood_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_pox",
+      "live": true,
+      "yaw": -45,
+      "model": "bm_pox/bm_pox.fbx",
+      "parts": [
+        {
+          "albedo": "bm_pox/bm_pox_Albedo.png",
+          "normal": "bm_pox/bm_pox_Normal.png",
+          "mask": "bm_pox/bm_pox_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_crag",
+      "live": true,
+      "yaw": -45,
+      "model": "bm_crag/bm_crag.fbx",
+      "parts": [
+        {
+          "albedo": "bm_crag/bm_crag_Albedo.png",
+          "normal": "bm_crag/bm_crag_Normal.png",
+          "mask": "bm_crag/bm_crag_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_frost",
+      "live": true,
+      "yaw": -45,
+      "model": "bm_frost/bm_frost.fbx",
+      "parts": [
+        {
+          "albedo": "bm_frost/bm_frost_Albedo.png",
+          "normal": "bm_frost/bm_frost_Normal.png",
+          "mask": "bm_frost/bm_frost_MaskMap.png"
+        },
+        {
+          "albedo": "bm_frost/bm_frost_Weapon_Albedo.png",
+          "normal": "bm_frost/bm_frost_Weapon_Normal.png",
+          "mask": "bm_frost/bm_frost_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_ember",
+      "live": true,
+      "yaw": -75,
+      "model": "bm_ember/bm_ember.fbx",
+      "parts": [
+        {
+          "albedo": "bm_ember/bm_ember_Albedo.png",
+          "normal": "bm_ember/bm_ember_Normal.png",
+          "mask": "bm_ember/bm_ember_MaskMap.png"
+        },
+        {
+          "albedo": "bm_ember/bm_ember_Weapon_Albedo.png",
+          "normal": "bm_ember/bm_ember_Weapon_Normal.png",
+          "mask": "bm_ember/bm_ember_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_einherjar",
+      "live": true,
+      "yaw": -45,
+      "model": "bm_einherjar/bm_einherjar.fbx",
+      "parts": [
+        {
+          "albedo": "bm_einherjar/bm_einherjar_Albedo.png",
+          "normal": "bm_einherjar/bm_einherjar_Normal.png",
+          "mask": "bm_einherjar/bm_einherjar_MaskMap.png"
+        },
+        {
+          "albedo": "bm_einherjar/bm_einherjar_Weapon_Albedo.png",
+          "normal": "bm_einherjar/bm_einherjar_Weapon_Normal.png",
+          "mask": "bm_einherjar/bm_einherjar_Weapon_MaskMap.png"
+        },
+        {
+          "albedo": "bm_einherjar/bm_einherjar_Shield_Albedo.png",
+          "normal": "bm_einherjar/bm_einherjar_Shield_Normal.png",
+          "mask": "bm_einherjar/bm_einherjar_Shield_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_whelp",
+      "live": true,
+      "yaw": -35,
+      "model": "bm_whelp/bm_whelp.fbx",
+      "parts": [
+        {
+          "albedo": "bm_whelp/bm_whelp_Albedo.png",
+          "normal": "bm_whelp/bm_whelp_Normal.png",
+          "mask": "bm_whelp/bm_whelp_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_shard",
+      "live": true,
+      "yaw": -45,
+      "model": "bm_shard/bm_shard.fbx",
+      "parts": [
+        {
+          "albedo": "bm_shard/bm_shard_Albedo.png",
+          "normal": "bm_shard/bm_shard_Normal.png",
+          "mask": "bm_shard/bm_shard_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "bm_wraith",
+      "live": true,
+      "yaw": -45,
+      "model": "bm_wraith/bm_wraith.fbx",
+      "parts": [
+        {
+          "albedo": "bm_wraith/bm_wraith_Albedo.png",
+          "normal": "bm_wraith/bm_wraith_Normal.png",
+          "mask": "bm_wraith/bm_wraith_MaskMap.png"
+        },
+        {
+          "albedo": "bm_wraith/bm_wraith_Weapon_Albedo.png",
+          "normal": "bm_wraith/bm_wraith_Weapon_Normal.png",
+          "mask": "bm_wraith/bm_wraith_Weapon_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_imp",
+      "live": true,
+      "yaw": -45,
+      "model": "m_imp/m_imp.fbx",
+      "parts": [
+        {
+          "albedo": "m_imp/m_imp_Albedo.png",
+          "normal": "m_imp/m_imp_Normal.png",
+          "mask": "m_imp/m_imp_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "pet_imp",
+      "live": true,
+      "yaw": 45,
+      "model": "m_imp/m_imp.fbx",
+      "parts": [
+        {
+          "albedo": "m_imp/m_imp_Albedo.png",
+          "normal": "m_imp/m_imp_Normal.png",
+          "mask": "m_imp/m_imp_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "pet_blight",
+      "live": true,
+      "yaw": 45,
+      "model": "m_imp/m_imp.fbx",
+      "parts": [
+        {
+          "albedo": "pet_blight/pet_blight_Albedo.png",
+          "normal": "m_imp/m_imp_Normal.png",
+          "mask": "m_imp/m_imp_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "pet_venom",
+      "live": true,
+      "yaw": 45,
+      "model": "m_imp/m_imp.fbx",
+      "parts": [
+        {
+          "albedo": "pet_venom/pet_venom_Albedo.png",
+          "normal": "m_imp/m_imp_Normal.png",
+          "mask": "m_imp/m_imp_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_spider",
+      "live": true,
+      "yaw": -45,
+      "model": "m_spider/m_spider.fbx",
+      "parts": [
+        {
+          "albedo": "m_spider/m_spider_Albedo.png",
+          "normal": "m_spider/m_spider_Normal.png",
+          "mask": "m_spider/m_spider_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_hound",
+      "live": true,
+      "yaw": -45,
+      "model": "m_hound/m_hound.fbx",
+      "parts": [
+        {
+          "albedo": "m_hound/m_hound_Albedo.png",
+          "normal": "m_hound/m_hound_Normal.png",
+          "mask": "m_hound/m_hound_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_rats",
+      "live": true,
+      "yaw": -45,
+      "model": "m_rats/m_rats.fbx",
+      "parts": [
+        {
+          "albedo": "m_rats/m_rats_Albedo.png",
+          "normal": "m_rats/m_rats_Normal.png",
+          "mask": "m_rats/m_rats_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_bats",
+      "live": true,
+      "yaw": -62,
+      "model": "m_bats/m_bats.fbx",
+      "parts": [
+        {
+          "albedo": "m_bats/m_bats_Albedo.png",
+          "normal": "m_bats/m_bats_Normal.png",
+          "mask": "m_bats/m_bats_MaskMap.png"
+        }
+      ]
+    },
+    {
+      "key": "m_ooze",
+      "live": true,
+      "yaw": 0,
+      "model": "m_ooze/m_ooze.fbx",
+      "parts": [
+        {
+          "albedo": "m_ooze/m_ooze_Albedo.png",
+          "normal": "m_ooze/m_ooze_Normal.png",
+          "mask": "m_ooze/m_ooze_MaskMap.png"
+        }
+      ]
     }
   ]
 }

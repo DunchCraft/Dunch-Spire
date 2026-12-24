@@ -87,7 +87,8 @@ namespace Spire.EditorTools
                 for (int j = 0; j < joints; j++)
                 {
                     var joint = rig.Order[j];
-                    var world = Quaternion.AngleAxis(frame.Y[j], Vector3.up) * Quaternion.AngleAxis(frame.Z[j], Vector3.forward);
+                    var world = Quaternion.AngleAxis(frame.Y[j], Vector3.up) * Quaternion.AngleAxis(frame.Z[j], Vector3.forward)
+                              * Quaternion.AngleAxis(frame.X[j], Vector3.right);
                     var q = Quaternion.Inverse(joint.ParentWorldRot) * world * joint.ParentWorldRot * joint.RestLocalRot;
                     if (i > 0)
                     {

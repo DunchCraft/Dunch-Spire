@@ -218,3 +218,32 @@ Plan: `SPIRE_UNITY_PLAN.md`. A step is ticked only after its gate has passed.
 **Checked before 1.0.1:** 203 EditMode and 29 PlayMode tests pass. The built game ran as a host and a guest in a
 local room with identical state, no resyncs and no errors, and the new Warrior and Priest models on screen. It was not
 run in an online room, and the other ten heroes were seen in the editor only.
+
+**First update through the launcher (2026-12-23):** Nwah Launcher offered 1.0.1 over the installed 1.0.0, downloaded
+and installed it. All 242 files match the release zip, and the installed copy played solo with no errors.
+
+**Character remake, batch 4a (2026-12-23):** the Skeleton Warrior, Goblin Raider, Crypt Ghoul and Sporeling are 3D
+models in the project, approved. Not committed or released. 203 EditMode and 30 PlayMode tests pass in the
+editor; no build was made or run.
+
+**Character remake, batch 4b (2026-12-23):** the Blood Thrall, Plague Poxling, Magma Cragling, Frost Thrall, Ember
+Thrall and Fallen Einherjar are 3D models in the project, approved. Not committed or released. 203
+EditMode and 32 PlayMode tests pass in the editor; no build was made or run.
+
+**Character remake, batch 4c, part 1 (2026-12-23):** the Fel Imp and the three imp pets are 3D models in the
+project, approved. Not committed or released. 203 EditMode and 34 PlayMode tests pass in the editor; no build was made or run.
+
+**Character remake, batch 4c, part 2 (2026-12-23):** the Lantern Wraith is a 3D model in the project,
+approved. This also fixed a Unity import fault that gave some skirt bones a wrong rest position (the Wraith's
+robe, and slightly the Frost and Ember Thralls'). Not
+committed or released. 203 EditMode and 35 PlayMode tests pass in the editor; no build was made or run.
+
+**Character remake, batch 4c, part 3 (2026-12-23):** the Obsidian Whelp and Void Shardling are 3D models in the
+project, approved (`Logs/review/bm_whelp.png`, `bm_shard.png`), which completes batch 4c. `rig.py` gained skeletons for a level
+winged body and a floating legless one; `Poser.cs` / `Baker.cs` can now beat a modelled flyer's wings up and down.
+Not committed or released. 203 EditMode and 36 PlayMode tests pass in the editor; no build was made or run.
+
+**Character remake, batch 4d (2026-12-23):** the Crypt Spider, Shadow Hound, Plague Rat Swarm, Cave Bat Swarm and Toxic
+Ooze are 3D models in the project, approved (`Logs/review/m_*.png`, `batch4d_fights.png`). This completes
+Phase 4. `rig.py` gained skeletons for creatures that are no biped, and swarms built from one model. Not
+committed or released. 203 EditMode and 38 PlayMode tests pass in the editor; no build was made or run.
