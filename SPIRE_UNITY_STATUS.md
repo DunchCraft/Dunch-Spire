@@ -247,3 +247,8 @@ Not committed or released. 203 EditMode and 36 PlayMode tests pass in the editor
 Ooze are 3D models in the project, approved (`Logs/review/m_*.png`, `batch4d_fights.png`). This completes
 Phase 4. `rig.py` gained skeletons for creatures that are no biped, and swarms built from one model. Not
 committed or released. 203 EditMode and 38 PlayMode tests pass in the editor; no build was made or run.
+
+**Release 1.0.2 (2026-12-23):** publishes Phase 4: the common enemies and the three imp pets as 3D models
+(`DunchSpire-Windows.zip`, 1,003 MB). Checked before publishing: 203 EditMode and 38 PlayMode tests pass, and the
+release zip, unzipped into an empty folder, ran as a host and a guest in a local room with 99 identical states, no
+resyncs and no errors. It was not run in an online room, and only some of the new enemies came up in that run.
